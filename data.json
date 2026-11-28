@@ -122117,5 +122117,43 @@
     "kaynak": "Sözcü",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://www.sozcu.com.tr/turistik-erzurum-kars-bolgesel-treni-icin-bilet-satislari-basliyor-p385067"
+  },
+  {
+    "id": "tarayici-191b6c297090",
+    "tip": "Ekolojik İhlal",
+    "ad": "Meteorolojiden İstanbul ve çevre iller için fırtına uyarısı - Anadolu Ajansı",
+    "il": "İstanbul",
+    "ilce": "",
+    "aciklama": "Meteorolojiden İstanbul ve çevre iller için fırtına uyarısı Anadolu Ajansı",
+    "koordinatlar": {
+      "lat": 41.0627,
+      "lng": 28.9473
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "28.11.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc3k3UG9hRHdwcGxrSnVHMEVZRHZWVm1Ud05IeUdnVlFMN1lxckhtTjlsS1dfaThqQ3VMYUZIdFFic3RGM2N3R243QkVfQzR2NmRFVVdabUJsbFF3RlpkTFJmOHRXUERCdi01TnlpV0NNeWEwTUxXYllPTE15WG1pMG1FSkhMYjlKZlFONUhFenIyU2JVbEI0ZUpMUXBveHY3?oc=5"
+  },
+  {
+    "id": "tarayici-721419a69e62",
+    "tip": "Ekolojik İhlal",
+    "ad": "COP31 Sırasında Antalya'da 6 Maden Ve Enerji Projesine ÇED Kararı - Turizm Gazetesi",
+    "il": "Antalya",
+    "ilce": "",
+    "aciklama": "COP31 Sırasında Antalya'da 6 Maden Ve Enerji Projesine ÇED Kararı Turizm Gazetesi",
+    "koordinatlar": {
+      "lat": 36.9262,
+      "lng": 30.6737
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "28.11.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb01uOHY1LXJfQ2xhc2gzdmJLakxzWjJIYmFOa2ZxV1oxMmRNaUdCM1p2R2xmRmFDOXJvN2pINVpMVkNDNlRrWWJGUFRGVGdjYnRzNXdnV2phYy1Pb0pJZjhaUGp1aEZGb19pOFBTMzJROURrZDR3UGZQM0lmLWQ5eElIS0ZfS1VzRXFZY012WEVVWnVoX3Vta25DZkYzNWtmZWNqVS1xTWJQZ0Vq?oc=5"
   }
 ]
