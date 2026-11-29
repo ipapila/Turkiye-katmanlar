@@ -1,6 +1,6 @@
 {
   "meta": {
-    "guncelleme": "2026-11-29T11:18:00.702922+00:00",
+    "guncelleme": "2026-11-29T19:46:28.122127+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6716,
     "haritaya_eklenen_yeni_kayit": 0,
@@ -11,6 +11,26 @@
     }
   },
   "haberler": [
+    {
+      "id": "caf51e087c00",
+      "baslik": "İngiltere'de haftanın maçında kazanan çıkmadı! Arsenal ve Manchester City puanları paylaştı",
+      "ozet": "İngiltere'de haftanın maçında kazanan çıkmadı! Arsenal ve Manchester City puanları paylaştı",
+      "url": "https://www.sozcu.com.tr/ingiltere-de-haftanin-macinda-kazanan-cikmadi-arsenal-ve-manchester-city-puanlari-paylasti-p385385",
+      "tarih": "2026-11-29T18:33:59+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "e46ed1782918",
+      "baslik": "Soğuk iklimiyle bilinen ülkede muz üretimi başladı: Karadeniz kıyısında ilk hasat yapıldı",
+      "ozet": "Soğuk iklimiyle bilinen ülkede muz üretimi başladı: Karadeniz kıyısında ilk hasat yapıldı",
+      "url": "https://www.sozcu.com.tr/soguk-iklimiyle-bilinen-ulkede-muz-uretimi-basladi-karadeniz-kiyisinda-ilk-hasat-yapildi-p385367",
+      "tarih": "2026-11-29T16:42:20+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "7472a230558d",
       "baslik": "Zehir tacirleri Akdeniz'de karaya oturdu: 600 milyon TL'lik kokain operasyonu!",
@@ -1989,26 +2009,6 @@
       "tarih": "2026-11-10T10:26:59+00:00",
       "kaynak": "Google News",
       "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "69f508ad9684",
-      "baslik": "Russell Brand'e 10 yıl 6 ay hapis cezası: Cinsel suçlardan mahkûm edildi",
-      "ozet": "Russell Brand'e 10 yıl 6 ay hapis cezası: Cinsel suçlardan mahkûm edildi",
-      "url": "https://www.sozcu.com.tr/russell-brand-e-10-yil-6-ay-hapis-cezasi-cinsel-suclardan-mahkum-edildi-p379869",
-      "tarih": "2026-11-10T09:03:03+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "6e1fc8a8c305",
-      "baslik": "Sanayinin Dönüşümü Ertelenemez",
-      "ozet": "SHURA’dan Yael Taranto, sanayinin ekonomik büyümenin temel itici güçlerinden biri olmasının yanı sıra enerji tüketimi ve karbon emisyonlarında da önemli bir paya sahip olduğunu hatırlatırken, “Bu nedenle dönüşümü ertelemek yerine, sanayinin rekabet gücünü ve çevresel sürdürülebil",
-      "url": "https://www.iklimhaber.org/sanayinin-donusumu-ertelenemez/",
-      "tarih": "2026-11-10T08:21:24+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
       "kaynak_turu": "rss"
     }
   ],
