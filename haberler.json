@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-11-28T19:24:55.003985+00:00",
+    "guncelleme": "2026-11-29T11:18:00.702922+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6716,
-    "haritaya_eklenen_yeni_kayit": 2,
+    "haritaya_eklenen_yeni_kayit": 0,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,26 @@
     }
   },
   "haberler": [
+    {
+      "id": "7472a230558d",
+      "baslik": "Zehir tacirleri Akdeniz'de karaya oturdu: 600 milyon TL'lik kokain operasyonu!",
+      "ozet": "Zehir tacirleri Akdeniz'de karaya oturdu: 600 milyon TL'lik kokain operasyonu!",
+      "url": "https://www.sozcu.com.tr/zehir-tacirleri-akdeniz-de-karaya-oturdu-600-milyon-tl-lik-kokain-operasyonu-p385308",
+      "tarih": "2026-11-29T10:35:09+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "37a9851ca278",
+      "baslik": "Maliye'ye borcu olanlar dikkat: Faiz hesabı baştan!",
+      "ozet": "Maliye'ye borcu olanlar dikkat: Faiz hesabı baştan!",
+      "url": "https://www.sozcu.com.tr/maliye-ye-borcu-olanlar-dikkat-faiz-hesabi-bastan-p385298",
+      "tarih": "2026-11-29T09:35:15+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "721419a69e62",
       "baslik": "COP31 Sırasında Antalya'da 6 Maden Ve Enerji Projesine ÇED Kararı - Turizm Gazetesi",
@@ -29,6 +49,16 @@
       "tarih": "2026-11-28T17:14:12+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "67cf44a9e163",
+      "baslik": "Maden ve enerji izinleri yangınları dörde katladı: Ormanlar kararnamelerle eriyor - Evrensel",
+      "ozet": "Maden ve enerji izinleri yangınları dörde katladı: Ormanlar kararnamelerle eriyor Evrensel",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTUIwa0NFZHJVUFRIVjhGcmxpSjhabXRlNlVpZkczQ2xzaW5rbWVwb3lzUmFHTkloRG4tb2x4aXVOQ2hnVFgycmNqdE03OFRQaGtDYkVhWlhNclRSY214ZmpBZHJERkJ6cHdQVXNCR05PdzdDOGI2eF9JOXJNelJFT1NId0Y0Nkd2bmNHbTZPUDJ3ZmFRSkNTYlVmbWNUWEZPT2tZQXo1MDBHbEpNZm05VHdXRER6a3BrS0xR?oc=5",
+      "tarih": "2026-11-28T09:40:00+00:00",
+      "kaynak": "Google News",
+      "kategori": "Orman / Maden",
       "kaynak_turu": "rss"
     },
     {
@@ -1977,36 +2007,6 @@
       "ozet": "SHURA’dan Yael Taranto, sanayinin ekonomik büyümenin temel itici güçlerinden biri olmasının yanı sıra enerji tüketimi ve karbon emisyonlarında da önemli bir paya sahip olduğunu hatırlatırken, “Bu nedenle dönüşümü ertelemek yerine, sanayinin rekabet gücünü ve çevresel sürdürülebil",
       "url": "https://www.iklimhaber.org/sanayinin-donusumu-ertelenemez/",
       "tarih": "2026-11-10T08:21:24+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "3e2c59879227",
-      "baslik": "Türkiye COP31’de İklim Finansmanı için “Köprü Görevi” Görecek",
-      "ozet": "COP31 ev sahibi Türkiye, iklim dostu projeleri finansmanla buluşturmayı hedefleyen İklim Uygulama Köprüsü’nü zirvenin gündemine taşıyacak. Girişimi değerlendiren Prof. Dr. Ayşe Uyduranoğlu, yatırımların çevreye gerçek katkısını değerlendiren Yeşil Taksonomilerin, Köprü’nün başarı",
-      "url": "https://www.iklimhaber.org/turkiye-cop31de-iklim-finansmani-icin-kopru-gorevi-gorecek/",
-      "tarih": "2026-11-10T07:32:56+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "3f760466051a",
-      "baslik": "ECO: Fosil Yakıtlardan Çıkış İçin Enerjimiz Hâlâ Yüksek!",
-      "ozet": "Climate Action Network tarafından yayımlanan ECO bültenleri İklim Haber’de: “Fosil yakıtlardan aşamalı çıkış olmadan iklim kriziyle mücadele edemeyiz ve 1,5°C sınırının aşılmasını sınırlayamayız.” Bugün Enerji Günü ve ECO, Tarafların üç yıl önce Dubai’de üzerinde uzlaştığı hedef ",
-      "url": "https://www.iklimhaber.org/eco-fosil-yakitlardan-cikis-icin-enerjimiz-hala-yuksek/",
-      "tarih": "2026-11-10T07:10:06+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "baed6fa75985",
-      "baslik": "İklim İnkârcılığı Sözlüğü-19: COP31’i Küreselci Güçler mi Düzenliyor?",
-      "ozet": "COP’lar gizemli, karanlık güçler, küreselci çeteler tarafından değil BM tarafından UNFCCC’ye taraf olan devletler ile düzenleniyor. Amaçları da insan kaynaklı iklim krizi ile mücadelede hedefleri gözden geçirmek ve gerekirse yeni hedefler ve amaçlar belirlemek. Bu sene Antalya’da",
-      "url": "https://www.iklimhaber.org/iklim-inkarciligi-sozlugu-19-cop31i-kureselci-gucler-mi-duzenliyor/",
-      "tarih": "2026-11-10T06:53:27+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
       "kaynak_turu": "rss"
