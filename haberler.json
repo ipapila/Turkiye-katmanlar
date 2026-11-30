@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-11-29T19:46:28.122127+00:00",
+    "guncelleme": "2026-11-30T12:44:29.929713+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6716,
-    "haritaya_eklenen_yeni_kayit": 0,
+    "harita_kayit_sayisi": 6718,
+    "haritaya_eklenen_yeni_kayit": 2,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,46 @@
     }
   },
   "haberler": [
+    {
+      "id": "f2eba279f0bc",
+      "baslik": "Küresel salgın Türkiye'ye de sıçradı! Vakalarda ilk 10 ayda patlama yaşandı",
+      "ozet": "Küresel salgın Türkiye'ye de sıçradı! Vakalarda ilk 10 ayda patlama yaşandı",
+      "url": "https://www.sozcu.com.tr/kuresel-salgin-turkiye-ye-de-sicradi-vakalarda-ilk-10-ayda-patlama-yasandi-p385591",
+      "tarih": "2026-11-30T11:11:05+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "9cb1b97c9aef",
+      "baslik": "Borsa günün ilk yarısında pozitif seyretti -30 Kasım 2026",
+      "ozet": "Borsa günün ilk yarısında pozitif seyretti -30 Kasım 2026",
+      "url": "https://www.sozcu.com.tr/borsa-gunun-ilk-yarisinda-pozitif-seyretti-30-kasim-2026-p385588",
+      "tarih": "2026-11-30T10:56:45+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "c20d2e040da5",
+      "baslik": "“COP31’deki Başarısızlık Aslında Bir Başarıdır”",
+      "ozet": "İsviçreli kâşif ve çevre aktivisti Bertrand Piccard, Antalya’daki COP31’in nihai metin üzerinde uzlaşma sağlanamadan bitmesini enerji dönüşümü için “olumlu bir dönüm noktası” olarak yorumladı. Fosil yakıtlara yer verilmeyen içi boşaltılmış metnin reddedilmesini başarı sayan Picca",
+      "url": "https://www.iklimhaber.org/cop31deki-basarisizlik-aslinda-bir-basaridir/",
+      "tarih": "2026-11-30T09:46:00+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "c221ffc03f90",
+      "baslik": "BM: Açlık Yaşanan Noktalar Arttı, Kıtlık Riski Yükseldi",
+      "ozet": "FAO’nun acil durumlar ve dayanıklılık ofisinde üst düzey bir yetkili olan Conor Elliott, en ağır açlık tehditleriyle karşı karşıya olan beş ülkeye yapılan yardımların 2022 ile 2025 yılları arasında üçte iki oranında düştüğünü söyledi. İki Birleşmiş Milletler kuruluşu, önümüzdeki ",
+      "url": "https://www.iklimhaber.org/bm-aclik-yasanan-noktalar-artti-kitlik-riski-yukseldi/",
+      "tarih": "2026-11-30T09:01:33+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "caf51e087c00",
       "baslik": "İngiltere'de haftanın maçında kazanan çıkmadı! Arsenal ve Manchester City puanları paylaştı",
@@ -939,6 +979,16 @@
       "tarih": "2026-11-19T08:00:15+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "5b9528ca3872",
+      "baslik": "Bakım nedeniyle kapatılan yolun sol şeridinden ilerleyip kural ihlali yapan sürücüler tepki çekti - Haber 26",
+      "ozet": "Bakım nedeniyle kapatılan yolun sol şeridinden ilerleyip kural ihlali yapan sürücüler tepki çekti Haber 26",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTGFBWlRzZlBMaExmQVhkU09zeEVqaEYzaWFOZTc4VkFXOVBkU29yekRIak13aER6WUg2cTllSXV2LThwRXY5Z1Y2YXg5U1NjSjI4T1pRQ3V4NXBvSjRoZUs0YXB4SlVXZFdybXh3NXF0akdCSHdpenVKY1l5Tkk5Y2Y5Yk9zaTdHTUhEYnVpV2hDc0JDSEdPUWFyZDF4SElXdE9xTkxISGIzcUdsMnY4ZlBWVlg2ajhiQlZmRHVWOWNZR19kRVVuOA?oc=5",
+      "tarih": "2026-11-19T08:00:00+00:00",
+      "kaynak": "Google News",
+      "kategori": "Çevre İhlali",
       "kaynak_turu": "rss"
     },
     {
@@ -1959,56 +2009,6 @@
       "tarih": "2026-11-10T12:40:10+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "e1619a7fe983",
-      "baslik": "Aliağa’daki Demir Çelik Fabrikasında Patlama: 17 Can Kaybı, 13 Yaralı",
-      "ozet": "İzmir’in Aliağa ilçesindeki HABAŞ Demir Çelik Fabrikası’nda 9 Kasım’da meydana gelen patlama ve ardından çıkan yangında, en az 17 işçi hayatını kaybetti, biri ağır 13 işçi yaralandı. İzmir’in Aliağa ilçesindeki HABAŞ Demir Çelik fabrikasında, 9 Kasım’da meydana gelen patlamanın a",
-      "url": "https://www.iklimhaber.org/aliagadaki-demir-celik-fabrikasinda-patlama-17-can-kaybi-13-yarali/",
-      "tarih": "2026-11-10T12:30:57+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "b93d35ccd4d9",
-      "baslik": "Electrify Now Finansman Koalisyonu COP31’de Hayata Geçti",
-      "ozet": "Gelişmekte olan ülkelerde temiz elektrifikasyon yatırımlarının önünü açmak için COP31’de yeni bir küresel finans koalisyonu kuruldu. COP31 Başkanlığı ve COP32’ye ev sahipliği yapacak olan Etiyopya tarafından desteklenen yeni “Electrify Now” Finansman Koalisyonu hayata geçirildi. ",
-      "url": "https://www.iklimhaber.org/electrify-now-finansman-koalisyonu-cop31de-hayata-gecti/",
-      "tarih": "2026-11-10T12:05:20+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "b4518700afee",
-      "baslik": "Küresel Fosil Yakıt Emisyonlarının Bu Yıl Düşmesi Bekleniyor",
-      "ozet": "Yeni yayımlanan Küresel Karbon Bütçesi raporuna göre, İran’a yönelik savaş yenilenebilir enerjiye yönelişi hızlandırdı ve bunun neticesinde fosil yakıt kaynaklı karbon emisyonlarında bu yıl sınırlı da olsa bir düşüş görüldü. Ancak COP31’de sunulacak kapsamlı değerlendirme raporun",
-      "url": "https://www.iklimhaber.org/kuresel-fosil-yakit-emisyonlarinin-bu-yil-dusmesi-bekleniyor/",
-      "tarih": "2026-11-10T11:12:02+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "dd3a5586f53c",
-      "baslik": "“Elektrifikasyonu Hızlandırmak için Destek Arıyoruz”",
-      "ozet": "Başkanlığın hedefi birçokları tarafından takdir edilse de elektrifikasyonun iklim değişikliği açısından fayda sağlaması fosil yakıtlardan çıkış ve yenilenebilir enerji kapasitesinin artırılması ile doğrudan bağlantılı. Ülkeler, şirketler ve yatırımcılar yıllık BM İklim Zirvesi’nd",
-      "url": "https://www.iklimhaber.org/elektrifikasyonu-hizlandirmak-icin-destek-ariyoruz/",
-      "tarih": "2026-11-10T10:30:36+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "084855af0275",
-      "baslik": "Güney Çevre Yolu’nda yapım çalışmaları sürüyor - Bölgenin Sesi Gazetesi",
-      "ozet": "Güney Çevre Yolu’nda yapım çalışmaları sürüyor Bölgenin Sesi Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObUJrNmtMdUxxWFdsY1FZWkxHRnpteThCSGNURXFSRmJXN1FJVzhncUw4cTJlOXpsNTlYQmlDWmlYS1Y3NU44NGZ3Y21ZYzhKNjZ5WlBKTnZ5TkVndjFUZU0tZkR0Zy04X1ZsdzdobkFfSzBFVWd0SHFGYnlkQmxaSDJDUHBOQQ?oc=5",
-      "tarih": "2026-11-10T10:26:59+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
       "kaynak_turu": "rss"
     }
   ],
@@ -96034,6 +96034,34 @@
       "ozet": "COP31 Sırasında Antalya'da 6 Maden Ve Enerji Projesine ÇED Kararı Turizm Gazetesi",
       "lat": 36.9262,
       "lng": 30.6737,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-d40a17e274d1",
+      "baslik": "Kampanya · Antalya'daki acele kamulaştırma kararı iptal edilsin - Antalya, Türkiye - Change.org",
+      "konum": "Antalya",
+      "kategori": "Acele Kamulaştırma",
+      "siddet": "Takip Ediliyor",
+      "tarih": "30.11.2026",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2dGaTI1QzFwRnNDOUdHS0VuMDVOWGtiSkg4ZUloZmtTbWt5TVZYSjAzang4Mjk3N0dVcjJIaDJUbzZTTGk1TnBDVnhzdjY5N1pRUUd0cHlXalpvcFRGaXVLTENyS3QyN2U5MTFWMmQycTQzRmZ0Wi1mMlVFdjdDTlFQUjNscFFKVlQ1RldwSkU0LVk3Vmdj?oc=5",
+      "ozet": "Kampanya · Antalya'daki acele kamulaştırma kararı iptal edilsin - Antalya, Türkiye Change.org",
+      "lat": 36.8958,
+      "lng": 30.7023,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-c20d2e040da5",
+      "baslik": "“COP31’deki Başarısızlık Aslında Bir Başarıdır”",
+      "konum": "Antalya",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "30.11.2026",
+      "url": "https://www.iklimhaber.org/cop31deki-basarisizlik-aslinda-bir-basaridir/",
+      "ozet": "İsviçreli kâşif ve çevre aktivisti Bertrand Piccard, Antalya’daki COP31’in nihai metin üzerinde uzlaşma sağlanamadan bitmesini enerji dönüşümü için “olumlu bir dönüm noktası” olarak yorumladı. Fosil yakıtlara yer verilmeyen içi boşaltılmış metnin reddedilmesini başarı sayan Picca",
+      "lat": 36.8087,
+      "lng": 30.5982,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
