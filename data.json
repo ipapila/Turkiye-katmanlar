@@ -122193,5 +122193,24 @@
     "kaynak": "İklim Haber",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://www.iklimhaber.org/cop31deki-basarisizlik-aslinda-bir-basaridir/"
+  },
+  {
+    "id": "tarayici-42443180c1af",
+    "tip": "İklim Olayları",
+    "ad": "Elazığ’ın Maden ilçesinde orman yangını - Haberton",
+    "il": "Elazığ",
+    "ilce": "",
+    "aciklama": "Elazığ’ın Maden ilçesinde orman yangını Haberton",
+    "koordinatlar": {
+      "lat": 38.7349,
+      "lng": 39.3165
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "01.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTVDBNbTFabXpTeXZ4ZUNWbU5RaXdPMFQwRXI3a1lNeE1PV295WmJUdjV4dzF4cnZ4SWJXZGdyeDRQX3NRR1BrQ1ktNFQxR0V4bk9MbzBsNEdHWkFidC04Qmt4UlhfMDJlTGtwUQ?oc=5"
   }
 ]

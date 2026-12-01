@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-11-30T12:44:29.929713+00:00",
+    "guncelleme": "2026-12-01T05:20:59.917428+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6718,
-    "haritaya_eklenen_yeni_kayit": 2,
+    "harita_kayit_sayisi": 6719,
+    "haritaya_eklenen_yeni_kayit": 1,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,76 @@
     }
   },
   "haberler": [
+    {
+      "id": "71e8d1531921",
+      "baslik": "57 Barselona büyüklüğünde buzdağı koptu: 1000 tanesi altından çıktı",
+      "ozet": "57 Barselona büyüklüğünde buzdağı koptu: 1000 tanesi altından çıktı",
+      "url": "https://www.sozcu.com.tr/57-barselona-buyuklugunde-buzdagi-koptu-1000-tanesi-altindan-cikti-p385734",
+      "tarih": "2026-12-01T05:12:59+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "298f6bf3a3cb",
+      "baslik": "Borsada yukarı yönlü devre kesici dönemi 6 yıl sonra yeniden başladı",
+      "ozet": "Borsada yukarı yönlü devre kesici dönemi 6 yıl sonra yeniden başladı",
+      "url": "https://www.sozcu.com.tr/borsada-yukari-yonlu-devre-kesici-donemi-6-yil-sonra-yeniden-basladi-p385729",
+      "tarih": "2026-12-01T04:56:53+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "6fecf5f52a26",
+      "baslik": "Peru'da doğal gaz kazısında bin yıllık iki mezar bulundu",
+      "ozet": "Peru'da doğal gaz kazısında bin yıllık iki mezar bulundu",
+      "url": "https://www.sozcu.com.tr/dogal-gaz-kazisinda-bin-yillik-iki-mezar-bulundu-p385723",
+      "tarih": "2026-12-01T02:38:51+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "fd323cd4f133",
+      "baslik": "İspanya’da olası koalisyonun gündemi: Göç, Ukrayna ve Brüksel",
+      "ozet": "İspanya’da olası koalisyonun gündemi: Göç, Ukrayna ve Brüksel",
+      "url": "https://www.sozcu.com.tr/ispanyada-olasi-koalisyonun-gundemi-goc-ukrayna-ve-bruksel-p385721",
+      "tarih": "2026-12-01T00:45:08+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "ce04e6fc7b57",
+      "baslik": "Ece Üner'e ev hapsi, Deniz Bayramoğlu'na imza yükümlülüğü",
+      "ozet": "Ece Üner'e ev hapsi, Deniz Bayramoğlu'na imza yükümlülüğü",
+      "url": "https://www.sozcu.com.tr/ece-unere-ev-hapsi-deniz-bayramogluna-imza-yukumlulugu-p385719",
+      "tarih": "2026-11-30T23:27:57+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "b21b6cacfab8",
+      "baslik": "Depremle sarsılan Los Angeles'ta sel alarmı: Zorunlu tahliye başladı",
+      "ozet": "Depremle sarsılan Los Angeles'ta sel alarmı: Zorunlu tahliye başladı",
+      "url": "https://www.sozcu.com.tr/depremle-sarsilan-los-angelesta-sel-alarmi-zorunlu-tahliye-basladi-p385716",
+      "tarih": "2026-11-30T23:10:35+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "7e3b3a25285b",
+      "baslik": "Akaryakıta vergi zammı: Motorinin litresi bazı şehirlerde 90 lirayı aştı",
+      "ozet": "Akaryakıta vergi zammı: Motorinin litresi bazı şehirlerde 90 lirayı aştı",
+      "url": "https://www.sozcu.com.tr/akaryakita-vergi-zammi-motorinin-litresi-bazi-sehirlerde-90-lirayi-asti-p385717",
+      "tarih": "2026-11-30T22:53:08+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "f2eba279f0bc",
       "baslik": "Küresel salgın Türkiye'ye de sıçradı! Vakalarda ilk 10 ayda patlama yaşandı",
@@ -69,6 +139,16 @@
       "tarih": "2026-11-29T16:42:20+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "425734e776a1",
+      "baslik": "Trakya’da acele kamulaştırma uyarısı: Tarım, su kaynakları ve halk sağlığı risk altında - dokuz8HABER",
+      "ozet": "Trakya’da acele kamulaştırma uyarısı: Tarım, su kaynakları ve halk sağlığı risk altında dokuz8HABER",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYUc4N21BQkd1Slk0NDNVSVBDTlBndllOWndkVnRRNERuMENHeFNPMW9GWERVUGxHcFVvYWlnRDZncGNQNkxnNlJPVk53UUJ1RmFzejhLMm9jNWdaRDEtd0RUWHlpWUpSanUtb1VvbGJ4bUVyX0wxSDFDTzJ5UEpZN0tMZGVUelR4Zkxua0FKYlNKY3B4cGF4ZlpQMGE2WDk0OThnT1p0Y0oxb0ZyZkU4LUFn0gGyAUFVX3lxTE5hRzg3bUFCR3VKWTQ0M1VJUENOUGd2WU5ad2RWdFE0RG4wQ0d4U08xb0ZYRFVQbEdwVW9haWdENmdwY1A2TGc2Uk9WTndRQnVGYXN6OEsyb2M1Z1pEMS13RFRYeWlZSlJqdS1vVW9sYnhtRXJfTDFIMUNPMnlQSlk3S0xkZVR6VHhmTG5rQUpiU0pjcHhwYXhmWlAwYTZYOTQ5OGdPWnRjSjFvRnJmRTgtQWc?oc=5",
+      "tarih": "2026-11-29T14:53:34+00:00",
+      "kaynak": "Google News",
+      "kategori": "Kamulaştırma",
       "kaynak_turu": "rss"
     },
     {
@@ -1927,86 +2007,6 @@
       "ozet": "Dünya liderleri bugünden itibaren COP31’de konuşmaya başlayacak. Türkiye ise konferansa katılan hükümet temsilcilerini, nihai anlaşmanın merkezine elektrifikasyon hedefini yerleştirmeye çağırırken, söz konusu hedefte yeni elektrik üretiminin temiz enerji kaynaklarından sağlanması",
       "url": "https://www.iklimhaber.org/turkiye-elektrifikasyon-hedefi-icin-bastiriyor/",
       "tarih": "2026-11-11T08:12:11+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "dbbef16f5d1b",
-      "baslik": "COP31 Başkanı Türkiye’nin İklim Performansı Sınıfta Kaldı",
-      "ozet": "Türkiye’nin performansına yönelik eleştiriler arasında, fosil yakıtlardan çıkışa yönelik bir politikasının olmaması öne çıktı. Çalışmada, “Yenilenebilir enerjide rekor büyümeye ve yeni Emisyon Ticaret Sistemi’ne karşın kömür, petrol ve gaz arama devam ediyor” dendi. Germanwatch v",
-      "url": "https://www.iklimhaber.org/cop31-baskani-turkiyenin-iklim-performansi-sinifta-kaldi/",
-      "tarih": "2026-11-11T07:04:58+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "429447d4a036",
-      "baslik": "COP’ların Ötesinde İklim, Ekoloji ve İnsan Hakları Hareketlerine Bir Vizyon ve Söylem Önerisi: Yeni Yaşamı Kurma Hakkı",
-      "ozet": "COP’ların ve ötesinin havanda su dövmesine ve kaynak israfını sürdürmesine karşı insan hakları ve ekoloji hareketlerinin “iyi yaşam” perspektifiyle kuracağı haklar temelli bir söylemi tartışmaya özlediğimiz yeni yaşamı kurma hakkı önermesiyle başlayabiliriz.  YAZI: Ali Alper Akyü",
-      "url": "https://www.iklimhaber.org/coplarin-otesinde-iklim-ekoloji-ve-insan-haklari-hareketlerine-bir-vizyon-ve-soylem-onerisi-yeni-yasami-kurma-hakki/",
-      "tarih": "2026-11-11T06:37:24+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "027162c929ca",
-      "baslik": "ECO: El Nino Burada!",
-      "ozet": "1972 yılından beri sivil toplum grupları tarafından UNFCCC’den gelişmeleri ve sivil toplumun sesini aktarmak için Climate Action Network tarafından yayımlanan ECO’nun yeni bülteni yayında. Halkın sevgili seçilmiş temsilcileri, Antalya’ya hoş geldiniz! Bir dakika, yoksa burada değ",
-      "url": "https://www.iklimhaber.org/eco-el-nino-burada/",
-      "tarih": "2026-11-11T06:27:19+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "6d1032385b14",
-      "baslik": "Hanoi: Çevre hijyen yönetmeliklerini ihlal eden inşaat projelerine yönelik denetimleri yoğunlaştırıyor, cezalar uyguluyor ve projeleri kararlılıkla askıya alıyor. - Vietnam.vn",
-      "ozet": "Hanoi: Çevre hijyen yönetmeliklerini ihlal eden inşaat projelerine yönelik denetimleri yoğunlaştırıyor, cezalar uyguluyor ve projeleri kararlılıkla askıya alıyor. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRGtrc3FnOFBER1F2YUMtYTc5OEVYQVB1YW1xM2xpcE9Ob2FqbGltN05SWVFwR21BWFd6TkpEY19hTFQxZ0JCandtVVhUZzFFOGttblJrcTdzeGNRUUZ1bEs0MkVTRTRIRmMybl9DcGM3S3FNdWotZndVQlZNOTNPemhocHBGQkJCSE5acmtfZ1Z1c21UcnlSVENOdGtucmdWX1hiVEhzZnZkdzNfSHh5ZkJXWVhnZU80aG5aVTI1VnpKOTFLU0E?oc=5",
-      "tarih": "2026-11-11T03:46:06+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "0020cb43dceb",
-      "baslik": "Süper Lig'de teknik direktör kıyımı! 11 haftada 8 takım hoca değiştirdi",
-      "ozet": "Süper Lig'de teknik direktör kıyımı! 11 haftada 8 takım hoca değiştirdi",
-      "url": "https://www.sozcu.com.tr/super-lig-de-teknik-direktor-kiyimi-11-haftada-8-takim-hoca-degistirdi-p380042",
-      "tarih": "2026-11-10T18:29:38+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "698f71b437d7",
-      "baslik": "Erdoğan'ın ziyareti sonrası Aliyev'den Türkiye adımı",
-      "ozet": "Erdoğan'ın ziyareti sonrası Aliyev'den Türkiye adımı",
-      "url": "https://www.sozcu.com.tr/aliyev-cop31-icin-antalyaya-geldi-p380018",
-      "tarih": "2026-11-10T16:07:47+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "3c54555dec29",
-      "baslik": "Petrol Sahası “Müjdeleyen” COP31 Başkanı Türkiye’nin İklim Liderliği Ne Olacak?",
-      "ozet": "Türkiye bir yandan COP31’e ev sahipliği yapıyor ve iklim liderliği iddiasında bulunuyor, bir yandan da devletin en üst kademesinden fosil yakıt keşif açıklamaları geliyor. Yeni paylaşılan Enerji Milli Planı’nda fosil yakıtlara yatırım yapılmaya devam edileceği açıklanırken, Cumhu",
-      "url": "https://www.iklimhaber.org/petrol-sahasi-mujdeleyen-cop31-baskani-turkiyenin-iklim-liderligi-ne-olacak/",
-      "tarih": "2026-11-10T15:45:59+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "8fbfa5d55f5f",
-      "baslik": "BM Genel Sekreteri Guterres: “COP31 Başkanlığı Fosil Yakıtlardan Uzaklaşma Planı için Çalışmalı”",
-      "ozet": "Brezilya’nın COP30 Başkanlığı Antalya’da fosil yakıtlardan uzaklaşma yol haritasını sundu. BM Genel Sekreteri Guterres, Türkiye ve Avustralya’ya yol haritası geliştirme çalışmalarını sürdürme çağrısında bulundu. Brezilya’da geçen yıl düzenlenen COP30’un başkanı kıdemli Brezilyalı",
-      "url": "https://www.iklimhaber.org/bm-genel-sekreteri-guterres-cop31-baskanligi-fosil-yakitlardan-uzaklasma-plani-icin-calismali/",
-      "tarih": "2026-11-10T12:40:10+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
       "kaynak_turu": "rss"
@@ -96062,6 +96062,20 @@
       "ozet": "İsviçreli kâşif ve çevre aktivisti Bertrand Piccard, Antalya’daki COP31’in nihai metin üzerinde uzlaşma sağlanamadan bitmesini enerji dönüşümü için “olumlu bir dönüm noktası” olarak yorumladı. Fosil yakıtlara yer verilmeyen içi boşaltılmış metnin reddedilmesini başarı sayan Picca",
       "lat": 36.8087,
       "lng": 30.5982,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-42443180c1af",
+      "baslik": "Elazığ’ın Maden ilçesinde orman yangını - Haberton",
+      "konum": "Elazığ",
+      "kategori": "İklim Olayları",
+      "siddet": "Takip Ediliyor",
+      "tarih": "01.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTVDBNbTFabXpTeXZ4ZUNWbU5RaXdPMFQwRXI3a1lNeE1PV295WmJUdjV4dzF4cnZ4SWJXZGdyeDRQX3NRR1BrQ1ktNFQxR0V4bk9MbzBsNEdHWkFidC04Qmt4UlhfMDJlTGtwUQ?oc=5",
+      "ozet": "Elazığ’ın Maden ilçesinde orman yangını Haberton",
+      "lat": 38.7349,
+      "lng": 39.3165,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
