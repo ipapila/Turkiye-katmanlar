@@ -1,8 +1,8 @@
 {
   "meta": {
-    "guncelleme": "2026-12-01T05:20:59.917428+00:00",
+    "guncelleme": "2026-12-02T00:49:27.178773+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6719,
+    "harita_kayit_sayisi": 6720,
     "haritaya_eklenen_yeni_kayit": 1,
     "kaynaklar": {
       "rss": 9,
@@ -11,6 +11,26 @@
     }
   },
   "haberler": [
+    {
+      "id": "8e1f53db49ae",
+      "baslik": "İklim Mücadelesinin Bilimsel Rehberi Gecikme Riskiyle Karşı Karşıya",
+      "ozet": "Hükümetlerarası İklim Değişikliği Paneli’nin Yedinci Değerlendirme Raporu’nun yayımlanma takvimi konusunda ülkeler arasında yaşanan görüş ayrılığı, küresel iklim mücadelesinin bilimsel yol haritasını belirsizliğe sürüklüyor. Onlarca ülke raporların 2028’deki Küresel Durum Değerle",
+      "url": "https://www.iklimhaber.org/iklim-mucadelesinin-bilimsel-rehberi-gecikme-riskiyle-karsi-karsiya/",
+      "tarih": "2026-12-01T10:43:41+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "492246d9bc2d",
+      "baslik": "İspanya’daki Seçimler İklim Politikalarını Tehlikeye Attı",
+      "ozet": "İspanya’da pazar günü gerçekleşen genel seçimlerden sağ blok zaferle ayrıldı. Muhafazakâr Halk Partisi en az 132, aşırı sağcı Vox ise 52 milletvekilliği kazandı. İki parti parlamentoda çoğunluğu sağlayacak sayıya ulaştı. İki parti de iklim politikalarına karşı duruşlarıyla dikkat",
+      "url": "https://www.iklimhaber.org/ispanyadaki-secimler-iklim-politikalarini-tehlikeye-atti/",
+      "tarih": "2026-12-01T08:01:19+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "71e8d1531921",
       "baslik": "57 Barselona büyüklüğünde buzdağı koptu: 1000 tanesi altından çıktı",
@@ -139,6 +159,16 @@
       "tarih": "2026-11-29T16:42:20+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "96e409e15215",
+      "baslik": "TPAO’dan çevre kirliliği iddialarına ilişkin açıklama: Çevre güvenliği ve temizliği önceliğimizdir - Batman Gazetesi",
+      "ozet": "TPAO’dan çevre kirliliği iddialarına ilişkin açıklama: Çevre güvenliği ve temizliği önceliğimizdir Batman Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTk96OS1YTEFZMExmbVlXdjlTOUMtU0JhVndNWXpuc1lzMmVfQ2FFTUNWZVV4TmdHMTh4M3puNUtQaWNxRXpYYXdhX05UejR3eFhkN0hPenJNTGtvalBRZ3hNRl83a1dyLS1RZHpCcWFHS09tQ29RUHdPYXJkaEh1T3QyWFVocXllY0x4MTk4VW9CeTF4QzlEdUF1MmI1UGJlQUoxX1pzRjFQSUE3aUZxNTZ1MUxwZ05DZHFCUEZaWTJqV2FRYmQyVER4YnozcjJrRDlCclkwUW8tTmpDRTVyOEF3?oc=5",
+      "tarih": "2026-11-29T15:51:00+00:00",
+      "kaynak": "Google News",
+      "kategori": "Çevre İhlali",
       "kaynak_turu": "rss"
     },
     {
@@ -1979,36 +2009,6 @@
       "tarih": "2026-11-11T09:56:58+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "8054d7457772",
-      "baslik": "Konser başına 2 milyon TL kazanıyor: Yatırımda geleneksel yöntemden şaşmıyor",
-      "ozet": "Konser başına 2 milyon TL kazanıyor: Yatırımda geleneksel yöntemden şaşmıyor",
-      "url": "https://www.sozcu.com.tr/konser-basina-2-milyon-tl-kazaniyor-yatirimda-geleneksel-yontemden-sasmiyor-p380259",
-      "tarih": "2026-11-11T09:32:06+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "93ab291d653b",
-      "baslik": "Borsanın devler ligi belli oldu: İşte Türkiye'nin en değerli şirketleri",
-      "ozet": "Borsanın devler ligi belli oldu: İşte Türkiye'nin en değerli şirketleri",
-      "url": "https://www.sozcu.com.tr/borsanin-devler-ligi-belli-oldu-ilk-10-da-kimler-var-p380237",
-      "tarih": "2026-11-11T09:21:35+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "c92315cb1464",
-      "baslik": "Türkiye Elektrifikasyon Hedefi İçin Bastırıyor",
-      "ozet": "Dünya liderleri bugünden itibaren COP31’de konuşmaya başlayacak. Türkiye ise konferansa katılan hükümet temsilcilerini, nihai anlaşmanın merkezine elektrifikasyon hedefini yerleştirmeye çağırırken, söz konusu hedefte yeni elektrik üretiminin temiz enerji kaynaklarından sağlanması",
-      "url": "https://www.iklimhaber.org/turkiye-elektrifikasyon-hedefi-icin-bastiriyor/",
-      "tarih": "2026-11-11T08:12:11+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
       "kaynak_turu": "rss"
     }
   ],
@@ -96076,6 +96076,20 @@
       "ozet": "Elazığ’ın Maden ilçesinde orman yangını Haberton",
       "lat": 38.7349,
       "lng": 39.3165,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-96e409e15215",
+      "baslik": "TPAO’dan çevre kirliliği iddialarına ilişkin açıklama: Çevre güvenliği ve temizliği önceliğimizdir - Batman Gazetesi",
+      "konum": "Batman",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "02.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTk96OS1YTEFZMExmbVlXdjlTOUMtU0JhVndNWXpuc1lzMmVfQ2FFTUNWZVV4TmdHMTh4M3puNUtQaWNxRXpYYXdhX05UejR3eFhkN0hPenJNTGtvalBRZ3hNRl83a1dyLS1RZHpCcWFHS09tQ29RUHdPYXJkaEh1T3QyWFVocXllY0x4MTk4VW9CeTF4QzlEdUF1MmI1UGJlQUoxX1pzRjFQSUE3aUZxNTZ1MUxwZ05DZHFCUEZaWTJqV2FRYmQyVER4YnozcjJrRDlCclkwUW8tTmpDRTVyOEF3?oc=5",
+      "ozet": "TPAO’dan çevre kirliliği iddialarına ilişkin açıklama: Çevre güvenliği ve temizliği önceliğimizdir Batman Gazetesi",
+      "lat": 37.9458,
+      "lng": 41.1111,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
