@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-02T00:49:27.178773+00:00",
+    "guncelleme": "2026-12-03T01:23:46.134055+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6720,
-    "haritaya_eklenen_yeni_kayit": 1,
+    "harita_kayit_sayisi": 6722,
+    "haritaya_eklenen_yeni_kayit": 2,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,96 @@
     }
   },
   "haberler": [
+    {
+      "id": "02fe59ddcf59",
+      "baslik": "Kerkük'te sel: Evler, iş yerleri ve araçlar sular altında",
+      "ozet": "Kerkük'te sel: Evler, iş yerleri ve araçlar sular altında",
+      "url": "https://www.sozcu.com.tr/kerkukte-sel-evler-is-yerleri-ve-araclar-sular-altinda-p386278",
+      "tarih": "2026-12-02T23:33:55+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "66aa83cfea42",
+      "baslik": "Vergi borçlarına 72 aya kadar taksit: Son başvuru 5 Şubat",
+      "ozet": "Vergi borçlarına 72 aya kadar taksit: Son başvuru 5 Şubat",
+      "url": "https://www.sozcu.com.tr/vergi-borclarina-72-aya-kadar-taksit-son-basvuru-5-subat-p386274",
+      "tarih": "2026-12-02T22:58:24+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "434ed1402e1f",
+      "baslik": "Manchester United yine kazanamadı! Hasret 11 maça çıktı",
+      "ozet": "Manchester United yine kazanamadı! Hasret 11 maça çıktı",
+      "url": "https://www.sozcu.com.tr/manchester-united-yine-kazanamadi-hasret-11-maca-cikti-p386268",
+      "tarih": "2026-12-02T22:26:57+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "e7d157ced286",
+      "baslik": "Suriye’den İran ve Rusya’ya rest: Ortalığı karıştıracak karar",
+      "ozet": "Suriye’den İran ve Rusya’ya rest: Ortalığı karıştıracak karar",
+      "url": "https://www.sozcu.com.tr/suriye-den-iran-ve-rusya-ya-rest-ortaligi-karistiracak-karar-p386266",
+      "tarih": "2026-12-02T21:56:24+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "ce0d25dfefa1",
+      "baslik": "Hull City sahasında Nottingham Forest ile berabere kaldı: Yenilmezlik serisi 3 maça çıktı",
+      "ozet": "Hull City sahasında Nottingham Forest ile berabere kaldı: Yenilmezlik serisi 3 maça çıktı",
+      "url": "https://www.sozcu.com.tr/hull-city-sahasinda-nottingham-forest-ile-berabere-kaldi-yenilmezlik-serisi-3-maca-cikti-p386263",
+      "tarih": "2026-12-02T21:43:07+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "60fcd2d037d8",
+      "baslik": "Trakya’da Acele Kamulaştırma Kararına uzmanlardan kaya gazı ve deprem uyarısı - Medya Keşan",
+      "ozet": "Trakya’da Acele Kamulaştırma Kararına uzmanlardan kaya gazı ve deprem uyarısı Medya Keşan",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHVXeDZoSTYxVDlwWER0ZXhfUFpTUVFIWkZqNEF0OFE5Y194QWplWUF3RDZBOE01WTR6aE9UeVJBSGJXclk5dU5MaVhKTkVfaVlua1YwWXhCNHpLck9VdXh3ZEJWbXdRVnhNU3JiN2xsTGk0M1hBVWp3b0I5Z0FsYWhnWEFqZGRNNHhLczVZMTFBbTJpbEFTWEtxX3VwbzdrcGlv?oc=5",
+      "tarih": "2026-12-02T18:25:00+00:00",
+      "kaynak": "Google News",
+      "kategori": "Kamulaştırma",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "43fbf5627ca9",
+      "baslik": "Küresel Isınma El Niño’yu 6 Kat Daha Olası ve Şiddetli Hale Getirdi",
+      "ozet": "Yeni araştırmaya göre, sanayi öncesi dönemde yaklaşık 2 bin yılda bir görülmesi beklenen mevcut El Nino benzeri bir olay, küresel ısınma nedeniyle bugün yaklaşık 300 yılda bir gerçekleşebilir ve daha şiddetli bir hal alıyor. Yeni bir araştırmaya göre iklim krizi, El Nino hava ola",
+      "url": "https://www.iklimhaber.org/kuresel-isinma-el-ninoyu-6-kat-daha-olasi-ve-siddetli-hale-getirdi/",
+      "tarih": "2026-12-02T10:18:01+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "1bb1d75e75ca",
+      "baslik": "Denizcilikte Karbon Vergisi Çıkmazı: ABD Karşı Çıkıyor, AB Zorunlu Vergi İstiyor",
+      "ozet": "ABD IMO’ya sunduğu bildiri ile küresel ölçekteki herhangi bir karbon vergisini reddettiğini belirtirken, AB üyeleri ve bazı Pasifik Adaları’nın da aralarında bulunduğu diğer ülkeler ise denizcilik sektörünün enerji dönüşümünü ve iklim değişikliğinden en çok etkilenen ülkeleri des",
+      "url": "https://www.iklimhaber.org/denizcilikte-karbon-vergisi-cikmazi-abd-karsi-cikiyor-ab-zorunlu-vergi-istiyor/",
+      "tarih": "2026-12-02T08:42:27+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "3d5defb2aa88",
+      "baslik": "Mahkeme Marmara Gölü’nün Tarıma Açılmasına “Dur” Dedi",
+      "ozet": "Manisa 1. İdare Mahkemesi, Marmara Gölü’nün TİGEM eliyle tarıma açılması için verilen “ÇED Gerekli Değildir” kararını iptal etti. Ulusal Öneme Haiz Sulak Alan statüsünde bulunan ve hatalı su politikaları sebebiyle kuruyan Marmara Gölü’nün, Tarım İşletmeleri Genel Müdürlüğü (TİGEM",
+      "url": "https://www.iklimhaber.org/mahkeme-marmara-golunun-tarima-acilmasina-dur-dedi/",
+      "tarih": "2026-12-02T07:52:21+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "8e1f53db49ae",
       "baslik": "İklim Mücadelesinin Bilimsel Rehberi Gecikme Riskiyle Karşı Karşıya",
@@ -1917,96 +2007,6 @@
       "ozet": "Halkbank, Fenerbahçe Medicana'yı eleyerek yarı finale yükseldi",
       "url": "https://www.sozcu.com.tr/halkbank-fenerbahce-medicanayi-eleyerek-yari-finale-yukseldi-p380392",
       "tarih": "2026-11-11T16:57:36+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "07649452363a",
-      "baslik": "Erdoğan Geleneği Sürdürdü: Liderler Zirvesi’nde Fosil Yakıtlara Değinmedi",
-      "ozet": "Cumhurbaşkanı Erdoğan, COP31’de Türkiye’nin “2053 Net Sıfır Emisyon” hedefi doğrultusunda Yeşil Kalkınma yolculuğunu kararlılıkla sürdürdüğünden bahsederken, daha önceki konuşmalarına benzer şekilde, iklim krizinin ana sorumlusu olan fosil yakıtlara dair en ufak bir gönderme dahi",
-      "url": "https://www.iklimhaber.org/erdogan-gelenegi-surdurdu-liderler-zirvesinde-fosil-yakitlara-deginmedi/",
-      "tarih": "2026-11-11T12:49:57+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "62aa545902c8",
-      "baslik": "Lula: Brezilya Fosil Yakıtlardan Çıkış Yol Haritası Konusunda Üzerine Düşeni Yapacak",
-      "ozet": "Liderler Zirvesi’nde konuşan Avustralya Başbakanı Albenese fosil yakıt kelimesini dahi kullanmadı. Brezilya Devlet Başkanı Lula ise, ülkesinin, Brezilya Dönem Başkanlığı’nın türünün ilk örneği niteliğindeki bir çıktısı olan fosil yakıtların ve ormansızlaşmanın sonlandırılmasına y",
-      "url": "https://www.iklimhaber.org/lula-brezilya-fosil-yakitlardan-cikis-yol-haritasi-konusunda-uzerine-duseni-yapacak/",
-      "tarih": "2026-11-11T12:11:25+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "5a02b1799fec",
-      "baslik": "Karabük'te iki ayrı trafik ihlali kamerada - Bölgenin Sesi Gazetesi",
-      "ozet": "Karabük'te iki ayrı trafik ihlali kamerada Bölgenin Sesi Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLUpGR09CRG5TQ002ZG1EQnpXMkg2UXNjc3lYWlZodHRiMzhIVkJRMzlPdHJqNGRWcGpaVzM1T2MtcDF2aUl5dS1NLW93MHR4MDd0T1lxdld4X09HcUZGeGxydjYyeWI4UVEzc0I1bnRCQzhlN0VyVUF2ekpqdzBPbQ?oc=5",
-      "tarih": "2026-11-11T11:36:11+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "4ea5d2a1eb4f",
-      "baslik": "BM Genel Sekreteri Guterres: “Fosil Yakıtlar Tarihe Karışmalı”",
-      "ozet": "Dünya Liderleri Zirvesi’nin açılış konuşmasını yapan BM Genel Sekreteri Guterres, dünyanın fosil yakıtlara olan bağımlılığının yalnızca iklimi değil, ekonomileri de sarstığını belirtirken, “Fosil yakıtlar da tıpkı dinozorlar gibi tarihe karışmalı. Ve bu kendi kendine olmayacak. D",
-      "url": "https://www.iklimhaber.org/bm-genel-sekreteri-guterres-fosil-yakitlar-tarihe-karismali/",
-      "tarih": "2026-11-11T11:10:58+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "fa472b2c500c",
-      "baslik": "Trafik ışığı beklemek yerine şerit ihlali yapan maganda kamerada - dikGAZETE.com",
-      "ozet": "Trafik ışığı beklemek yerine şerit ihlali yapan maganda kamerada dikGAZETE.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVktqVzMwNTR3LWU2S3kxZHFFRTBIT0N2cmgzS21SM0d4dS1vd3FCS09wUlJzR2hFVEhUTzY5NW5lRjV6SGZoLTRhVVZDTkR0X3VlMHY1b1Z1Q3loeGZDVG1iVk1BdHJSamF1YmpqRW9IN0h1LWNXQ1kwN1ZTU3RPb2hTUzU4aGNlbl9PSGZKRnJ1c1ZYenhfazZWZmZfcXJfMjV1YzJzUXlZN2JJZFE?oc=5",
-      "tarih": "2026-11-11T11:10:33+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "8f46864c0f86",
-      "baslik": "Fotoğraf Güzel Ama Eksik",
-      "ozet": "COP31 Liderler Zirvesi başladı. Resmi açılış sonrasında konferansa katılan ülke liderleri aile fotoğrafı verdi. Ancak fotoğrafa bakınca COP 31’e katılan ülke liderleri kadar katılmayan ülke liderleri de dikkat çekiyor. COP 31 Liderler zirvesi BM Genel Sekreteri Antonio Guterres v",
-      "url": "https://www.iklimhaber.org/fotograf-guzel-ama-eksik/",
-      "tarih": "2026-11-11T10:45:57+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "a4c1e1839321",
-      "baslik": "Greta Thunberg COP31’de: COP Zirveleri Yeşil Aklama Sirkine Dönüştü",
-      "ozet": "2021’de İskoçya’nın Glasgow kentinde düzenlenen COP 26 zirvesinden bu yana konferanslara katılmayan Greta Thunberg, COP 31 için Antalya’ya geldi. Greta’nın basın mensuplarına yaptığı açıklama ise hayli sertti: “COP zirveleri yeşil aklamayla süslenmiş sirklere dönüştü. Gerçek bu.”",
-      "url": "https://www.iklimhaber.org/greta-thunberg-cop31de-cop-zirveleri-yesil-aklama-sirkine-donustu/",
-      "tarih": "2026-11-11T10:30:17+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "86a185813f9e",
-      "baslik": "Antalya'nın 'alıngan' lideri: Rum lider Erdoğan'ı AB'ye şikayet etti",
-      "ozet": "Antalya'nın 'alıngan' lideri: Rum lider Erdoğan'ı AB'ye şikayet etti",
-      "url": "https://www.sozcu.com.tr/rum-lider-erdogan-i-karsilamadi-diye-von-der-leyen-e-sikayet-etti-p380263",
-      "tarih": "2026-11-11T10:06:16+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "dbd6871c0ba8",
-      "baslik": "Erdoğan COP31'e katılan liderleri karşıladı: 'Good morning, maşallah'",
-      "ozet": "Erdoğan COP31'e katılan liderleri karşıladı: 'Good morning, maşallah'",
-      "url": "https://www.sozcu.com.tr/erdogan-cop31-e-katilan-liderleri-karsiladi-good-morning-masallah-p380248",
-      "tarih": "2026-11-11T09:56:58+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
@@ -96090,6 +96090,34 @@
       "ozet": "TPAO’dan çevre kirliliği iddialarına ilişkin açıklama: Çevre güvenliği ve temizliği önceliğimizdir Batman Gazetesi",
       "lat": 37.9458,
       "lng": 41.1111,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-200660a13fd2",
+      "baslik": "Kampanya · Yanan Ormanımızda Maden Ocağı İstemiyoruz! - Bursa, Türkiye - Change.org",
+      "konum": "Bursa",
+      "kategori": "Maden Ocağı",
+      "siddet": "Takip Ediliyor",
+      "tarih": "03.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3h6SHNtd05kWC1YcHJPYjVkSkFWcnJ0eWVYVF9MSklLdmdIN29BMWt5dGs2LWRWZm9nWHJTdFBsRWMtZUtNNFBId1U4aTlBek5rYUZJVkpWNVFrOHdCNVZkYzF2VDQyUXlJY3R4aXVHRTdNOElJbVdnZjZFYjJScWZpT0lKX1BEd1pFbTVZNy05UXMtWWVn?oc=5",
+      "ozet": "Kampanya · Yanan Ormanımızda Maden Ocağı İstemiyoruz! - Bursa, Türkiye Change.org",
+      "lat": 40.234,
+      "lng": 28.9892,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-3d5defb2aa88",
+      "baslik": "Mahkeme Marmara Gölü’nün Tarıma Açılmasına “Dur” Dedi",
+      "konum": "Manisa",
+      "kategori": "Sulak Alan",
+      "siddet": "Takip Ediliyor",
+      "tarih": "03.12.2026",
+      "url": "https://www.iklimhaber.org/mahkeme-marmara-golunun-tarima-acilmasina-dur-dedi/",
+      "ozet": "Manisa 1. İdare Mahkemesi, Marmara Gölü’nün TİGEM eliyle tarıma açılması için verilen “ÇED Gerekli Değildir” kararını iptal etti. Ulusal Öneme Haiz Sulak Alan statüsünde bulunan ve hatalı su politikaları sebebiyle kuruyan Marmara Gölü’nün, Tarım İşletmeleri Genel Müdürlüğü (TİGEM",
+      "lat": 38.515,
+      "lng": 27.4391,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
