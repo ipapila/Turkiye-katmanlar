@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-03T01:23:46.134055+00:00",
+    "guncelleme": "2026-12-04T03:46:50.000304+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6722,
-    "haritaya_eklenen_yeni_kayit": 2,
+    "haritaya_eklenen_yeni_kayit": 0,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,86 @@
     }
   },
   "haberler": [
+    {
+      "id": "96143f94103a",
+      "baslik": "DKMP 406 personel alacak: Bazı kadrolarda KPSS barajı 50",
+      "ozet": "DKMP 406 personel alacak: Bazı kadrolarda KPSS barajı 50",
+      "url": "https://www.sozcu.com.tr/dkmp-406-personel-alacak-bazi-kadrolarda-kpss-baraji-50-p386574",
+      "tarih": "2026-12-03T23:16:23+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "d9edaa7fc911",
+      "baslik": "Hakim ve savcı atamaları Resmi Gazete'de",
+      "ozet": "Hakim ve savcı atamaları Resmi Gazete'de",
+      "url": "https://www.sozcu.com.tr/101-hakim-ve-savci-adayinin-atama-kararlari-resmi-gazetede-p386569",
+      "tarih": "2026-12-03T21:54:11+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "05978de67600",
+      "baslik": "Kış öncesi doğal gaz kriziyle karşı karşıyalar: Açtıkları ihaleye teklif veren bile olmadı",
+      "ozet": "Kış öncesi doğal gaz kriziyle karşı karşıyalar: Açtıkları ihaleye teklif veren bile olmadı",
+      "url": "https://www.sozcu.com.tr/kis-oncesi-dogal-gaz-kriziyle-karsi-karsiyalar-actiklari-ihaleye-teklif-veren-bile-olmadi-p386565",
+      "tarih": "2026-12-03T21:18:47+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "1ef247adc72a",
+      "baslik": "Site yönetiminden akılalmaz ceza yöntemi: Ödemeyene doğal gaz yok!",
+      "ozet": "Site yönetiminden akılalmaz ceza yöntemi: Ödemeyene doğal gaz yok!",
+      "url": "https://www.sozcu.com.tr/site-yonetiminden-akilalmaz-ceza-p386552",
+      "tarih": "2026-12-03T19:35:17+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "3a080db33dee",
+      "baslik": "Plastik Anlaşması Taslağı Plastik Lobisinden Yana",
+      "ozet": "Plastik kirliliğine son vermeyi amaçlayan küresel anlaşma için hazırlanan yeni müzakere belgesi, plastik üretiminin ve plastiklerin büyük bölümünü oluşturan hidrokarbon türevlerinin kapsam dışında bırakılması nedeniyle çevre kuruluşlarının tepkisini çekti. Taslak, plastik kirlili",
+      "url": "https://www.iklimhaber.org/plastik-anlasmasi-taslagi-plastik-lobisinden-yana/",
+      "tarih": "2026-12-03T11:15:37+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "546ac3a60e28",
+      "baslik": "Türkiye’de Toprak Erozyon Nedeniyle Doğal Oluşumundan 48 Kat Daha Hızlı Kayboluyor",
+      "ozet": "Günümüzde topraklar erozyon, kirlilik ve kontrolsüz yapılaşma nedeniyle yok oluyor. Türkiye’de erozyonla kaybedilen toprağın yaklaşık %40’ı ekili tarım arazilerinden gidiyor. Dünyada da tablo farklı değil; erozyon yüzünden her yıl kaybedilen ürün miktarı, 60 milyondan fazla insan",
+      "url": "https://www.iklimhaber.org/turkiyede-toprak-erozyon-nedeniyle-dogal-olusumundan-48-kat-daha-hizli-kayboluyor/",
+      "tarih": "2026-12-03T10:19:10+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "6ae817eaf986",
+      "baslik": "Kasım 2026 2 Derece Eşiğinin Aşıldığı İlk Ay Oldu",
+      "ozet": "Kasım 2026, küresel ısınmanın sanayi öncesi dönem ortalamasına göre 2 dereceyi aştığı ilk ay olarak kayıtlara geçti. Copernicus İklim Değişikliği Servisi’nin öncü verilerine göre, geçen ay küresel sıcaklık artışı sanayi öncesi dönem ortalamasına göre 2,05 dereceyi gördü. Böylece,",
+      "url": "https://www.iklimhaber.org/kasim-2026-2-derece-esiginin-asildigi-ilk-ay-oldu/",
+      "tarih": "2026-12-03T09:01:25+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "c79ea45b282b",
+      "baslik": "OpenAI hakkında BM'ye ilk iklim şikâyeti: insan hakları ihlali iddiası - Euronews.com",
+      "ozet": "OpenAI hakkında BM'ye ilk iklim şikâyeti: insan hakları ihlali iddiası Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWkc1SWJBeG9qQm5aXzE2WlFtWmtDYVQtc1Y0dlgwb0gtUjBtMGNWT1dFSXVWcXlBWkFXUWpvZVNubXJPMjY2cExfRks2NUpnWXdiZS1QM1RYaUEtQk5WTEtTVzFaNnhmRklVajBuNmlXZjlONXVTY3VsTFBZWlplY181Zi15aXhVOWRZdl95Y1o3RW5iaHhXYW1hTkRLcHc3eXhKNFdB?oc=5",
+      "tarih": "2026-12-03T05:02:12+00:00",
+      "kaynak": "Google News",
+      "kategori": "Çevre İhlali",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "02fe59ddcf59",
       "baslik": "Kerkük'te sel: Evler, iş yerleri ve araçlar sular altında",
@@ -1929,86 +2009,6 @@
       "tarih": "2026-11-12T09:53:02+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "bae47e1bc8e0",
-      "baslik": "İklim Finansmanında Belirsizlik Devam Ediyor",
-      "ozet": "Zengin ülkelerin birçoğu henüz iklim finansmanı hedeflerini açıklamayı erteliyor. Bu durum da kaynak alıcısı ülkelerin planlama yapmasını ve özel yatırımları çekmesini zorlaştırıyor be bu ülkeleri belirsizlik içinde bırakıyor. Gelişmekte olan ülkeler, dünyanın en büyük ekonomiler",
-      "url": "https://www.iklimhaber.org/iklim-finansmaninda-belirsizlik-devam-ediyor/",
-      "tarih": "2026-11-12T08:52:59+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "5a815670c7e4",
-      "baslik": "Merkez Bankası enflasyon hedefini yükseltti: Emekli, asgari ücret ve memur maaşında hesaplar sil baştan değişti",
-      "ozet": "Merkez Bankası enflasyon hedefini yükseltti: Emekli, asgari ücret ve memur maaşında hesaplar sil baştan değişti",
-      "url": "https://www.sozcu.com.tr/merkez-bankasi-enflasyon-hedefini-yukseltti-emekli-asgari-ucret-ve-memur-maasinda-hesaplar-sil-p380611",
-      "tarih": "2026-11-12T08:43:22+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "b74b0d444a95",
-      "baslik": "Türkiye ve Asya Altyapı Yatırım Bankası 1,6 Milyar Dolarlık Rekor İklim Anlaşmasına İmza Attı",
-      "ozet": "Finansman, sürdürülebilir finansmanın ölçeğini büyütmeye, karbonsuzlaşmayı hızlandırmaya ve iklim direncini artırma çabalarını desteklemeye yardımcı olacak. Asya Altyapı Yatırım Bankası (AIIB), iklim hedeflerine ulaşmak için ihtiyaç duyduğu bir dizi politika reformunu desteklemek",
-      "url": "https://www.iklimhaber.org/turkiye-ve-asya-altyapi-yatirim-bankasi-16-milyar-dolarlik-rekor-iklim-anlasmasina-imza-atti/",
-      "tarih": "2026-11-12T07:22:53+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "faae5f4c815e",
-      "baslik": "CAT: Dünya Küresel Sıcaklık Eşiklerinde “Geri Döndürülemez bir Aşıma” Doğru İlerliyor",
-      "ozet": "CAT, aşımı hâlâ ulaşılabilir olan en düşük seviyede tutmak için eylem hızının zamanla artması gerektiğini hesapladı: 2030 yılına kadar yıllık yaklaşık %4’lük emisyon azaltımından, 2030’ların ilk yarısında yıllık %7’ye ve 2035–2050 döneminde yıllık %9’a çıkılması gerekiyor. Climat",
-      "url": "https://www.iklimhaber.org/cat-dunya-kuresel-sicaklik-esiklerinde-geri-dondurulemez-bir-asima-dogru-ilerliyor/",
-      "tarih": "2026-11-12T06:31:30+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "adaf5adfe6ba",
-      "baslik": "İran ABD'yi adres vererek tehdit etti: Avrupa'daki üsleri vurabiliriz",
-      "ozet": "İran ABD'yi adres vererek tehdit etti: Avrupa'daki üsleri vurabiliriz",
-      "url": "https://www.sozcu.com.tr/iran-abd-yi-adres-vererek-tehdit-etti-avrupa-daki-usleri-vurabiliriz-p380416",
-      "tarih": "2026-11-11T18:37:01+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "577110be6707",
-      "baslik": "Galatasaray set vermeden Dörtlü Final'e yükseldi",
-      "ozet": "Galatasaray set vermeden Dörtlü Final'e yükseldi",
-      "url": "https://www.sozcu.com.tr/galatasaray-set-vermeden-dortlu-finale-yukseldi-p380409",
-      "tarih": "2026-11-11T18:08:52+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "971c92a17df1",
-      "baslik": "Galatasaray set vermeden Dörtlü Final'e yükseldi",
-      "ozet": "Galatasaray set vermeden Dörtlü Final'e yükseldi",
-      "url": "https://www.sozcu.com.tr/galatasaray-set-vermeden-dortlu-finale-yukseldi-p380403",
-      "tarih": "2026-11-11T17:55:45+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "1f1929f64215",
-      "baslik": "Halkbank, Fenerbahçe Medicana'yı eleyerek yarı finale yükseldi",
-      "ozet": "Halkbank, Fenerbahçe Medicana'yı eleyerek yarı finale yükseldi",
-      "url": "https://www.sozcu.com.tr/halkbank-fenerbahce-medicanayi-eleyerek-yari-finale-yukseldi-p380392",
-      "tarih": "2026-11-11T16:57:36+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
       "kaynak_turu": "rss"
     }
   ],
