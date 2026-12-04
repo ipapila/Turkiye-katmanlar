@@ -122269,5 +122269,24 @@
     "kaynak": "İklim Haber",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://www.iklimhaber.org/mahkeme-marmara-golunun-tarima-acilmasina-dur-dedi/"
+  },
+  {
+    "id": "tarayici-bc8b06d84e94",
+    "tip": "Ekolojik İhlal",
+    "ad": "Somer Sivrioğlu restoranındaki Adana kebabının fiyatını açıkladı: Sokak dönercisiyle kıyaslaması dikkat çekti",
+    "il": "Adana",
+    "ilce": "",
+    "aciklama": "Somer Sivrioğlu restoranındaki Adana kebabının fiyatını açıkladı: Sokak dönercisiyle kıyaslaması dikkat çekti",
+    "koordinatlar": {
+      "lat": 36.8822,
+      "lng": 35.2299
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "04.12.2026",
+    "kaynak": "Sözcü",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://www.sozcu.com.tr/somer-sivrioglu-restoranindaki-adana-kebabinin-fiyatini-acikladi-sokak-donercisiyle-kiyaslamasi-p386795"
   }
 ]

@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-04T03:46:50.000304+00:00",
+    "guncelleme": "2026-12-04T14:09:45.788855+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6722,
-    "haritaya_eklenen_yeni_kayit": 0,
+    "harita_kayit_sayisi": 6723,
+    "haritaya_eklenen_yeni_kayit": 1,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,56 @@
     }
   },
   "haberler": [
+    {
+      "id": "943547263126",
+      "baslik": "Avrupa Yakası'nda yıllar sonra başlayan tartışma: Gülse Birsel'den Peker Açıkalın'ın sözlerine tek cümlelik yanıt",
+      "ozet": "Avrupa Yakası'nda yıllar sonra başlayan tartışma: Gülse Birsel'den Peker Açıkalın'ın sözlerine tek cümlelik yanıt",
+      "url": "https://www.sozcu.com.tr/avrupa-yakasi-nda-yillar-sonra-baslayan-tartisma-gulse-birsel-den-peker-acikalin-in-sozlerine-tek-p386804",
+      "tarih": "2026-12-04T13:53:36+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "bc8b06d84e94",
+      "baslik": "Somer Sivrioğlu restoranındaki Adana kebabının fiyatını açıkladı: Sokak dönercisiyle kıyaslaması dikkat çekti",
+      "ozet": "Somer Sivrioğlu restoranındaki Adana kebabının fiyatını açıkladı: Sokak dönercisiyle kıyaslaması dikkat çekti",
+      "url": "https://www.sozcu.com.tr/somer-sivrioglu-restoranindaki-adana-kebabinin-fiyatini-acikladi-sokak-donercisiyle-kiyaslamasi-p386795",
+      "tarih": "2026-12-04T13:19:02+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "acc638f912d7",
+      "baslik": "Avrupa’da 2026 Yazının Ekonomik Bilançosu Çıktı: Yaklaşık 112 Milyar Euro’luk Kayıp",
+      "ozet": "2026 yazında yaşanan aşırı hava olayları, Avrupa Birliği’nde yıllık ekonomik üretimi 112 milyar euro azaltmış olabilir. 2025’e kıyasla %160’lık bir artış ifade eden bu miktarın başlıca nedeni olarak sıcak hava dalgaları işaret ediliyor. Mannheim Üniversitesi’nden ekonomist Dr. Se",
+      "url": "https://www.iklimhaber.org/avrupada-2026-yazinin-ekonomik-bilancosu-cikti-yaklasik-112-milyar-euroluk-kayip/",
+      "tarih": "2026-12-04T07:57:26+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "b624b0229fe4",
+      "baslik": "AB’nin Veri Merkezlerini Genişletme Planı Fosil Yakıtlara Bağımlılığını Derinleştirebilir",
+      "ozet": "AB’nin veri merkezi kapasitesini üç katına çıkarma planı 2027-2032 yılları arasında elektrik şebekesi maliyetlerinde 28,8 milyar avro, fosil gaz maliyetlerinde ise 44,76 milyar avro ek yük yaratabilir. Analiz, bu genişlemenin yaratacağı enerji talebini karşılamanın Avrupa’nın fos",
+      "url": "https://www.iklimhaber.org/abnin-veri-merkezlerini-genisletme-plani-fosil-yakitlara-bagimliligini-derinlestirebilir/",
+      "tarih": "2026-12-04T07:37:13+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "8f98a286fc96",
+      "baslik": "COP31 Krizinin Ardından BM İklim Müzakerelerinde Reforma Gidiyor",
+      "ozet": "COP31’in başarısızlıkla sonlanmasının ardından BM, COP sürecinde reforma gidiyor. UNFCCC sekreteryası başkanlıklara danışmanlık yapma konusunda daha güçlü bir rol üstlenecek. BM İklim Değişikliği Çerçeve Sözleşmesi (UNFCCC) İcra Sekreteri Simon Stiell, küresel ısınmanın etkileri ",
+      "url": "https://www.iklimhaber.org/cop31-krizinin-ardindan-bm-iklim-muzakerelerinde-reforma-gidiyor/",
+      "tarih": "2026-12-04T07:10:31+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "96143f94103a",
       "baslik": "DKMP 406 personel alacak: Bazı kadrolarda KPSS barajı 50",
@@ -1959,56 +2009,6 @@
       "tarih": "2026-11-12T13:11:19+00:00",
       "kaynak": "Google News",
       "kategori": "Kamulaştırma",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "ab75ccffdf0d",
-      "baslik": "BM İklim Şefi: “Metan Emisyonu Azaltımı Dünyaya Zaman Kazandırabilir”",
-      "ozet": "UNFCCC İcra Sekreteri Simon Stiell, metan gibi süper kirleticilerin emisyonlarının azaltımında dünyanın önünde devasa bir fırsat olduğunu söylerken, “Üstelik iklim, ekonomiler ve insan sağlığı için kolayca ulaşılabilecek bir hedeften söz ediyoruz” dedi. 2021’de başlatılan Küresel",
-      "url": "https://www.iklimhaber.org/bm-iklim-sefi-metan-emisyonu-azaltimi-dunyaya-zaman-kazandirabilir/",
-      "tarih": "2026-11-12T12:33:41+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "47c74fb6703c",
-      "baslik": "COP31’de Çerçeve Karar Çıkacak mı?",
-      "ozet": "COP31’in dördüncü, Liderler Zirvesi’nin ikinci gününde konferans yoğun bir gündemle devam ediyor. Liderler ve ekipleri finansmandan elektrifikasyona kadar birçok konuyu yuvarlak masa toplantıları ve ikili görüşmelerde ele alacak. Gözlerin çevrildiği yer bir başka nokta ise Başkan",
-      "url": "https://www.iklimhaber.org/cop31de-cerceve-karar-cikacak-mi/",
-      "tarih": "2026-11-12T11:38:42+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "fba8174919bb",
-      "baslik": "Barajgölü kıyısındaki şüpheli ölümün izleri sürülüyor: 3 gün kiminle görüştü?",
-      "ozet": "Barajgölü kıyısındaki şüpheli ölümün izleri sürülüyor: 3 gün kiminle görüştü?",
-      "url": "https://www.sozcu.com.tr/barajgolu-kiyisindaki-supheli-olumun-izleri-suruluyor-3-gun-kiminle-gorustu-p380628",
-      "tarih": "2026-11-12T10:05:11+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "b14e5d83cfe2",
-      "baslik": "Çin ve Türkiye Arasında 15 Milyar Dolarlık Yenilenebilir Enerji Anlaşması",
-      "ozet": "İşbirliğinin Türkiye’de sadece yenilenebilir enerji kapasitesini artırmakla kalmayacağını belirten Bayraktar “Aynı zamanda teknoloji transferini sağlayarak rüzgâr türbini ekipmanlarının ülkemizde üretilmesine ve yerli sanayimizin gelişimine de çok güçlü bir katkı sunacak” ifadele",
-      "url": "https://www.iklimhaber.org/cin-ve-turkiye-arasinda-15-milyar-dolarlik-yenilenebilir-enerji-anlasmasi/",
-      "tarih": "2026-11-12T09:58:05+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "f3e089cc6266",
-      "baslik": "Greta Thunberg: “Gezegeni Kimin Öldürdüğünü Biliyoruz”",
-      "ozet": "Greta Thunberg, Antalya’da düzenlenen COP31 iklim müzakerelerinde yaptığı çarpıcı konuşmada gezegenin “ölmediğini, öldürüldüğünü ve bunu kimin yaptığını bildiklerini” söyledi. COP31 iklim müzakereleri Antalya’da devam ederken, Greta Thunberg gazetecilerle bir araya geldi. Thunber",
-      "url": "https://www.iklimhaber.org/greta-thunberg-gezegeni-kimin-oldurdugunu-biliyoruz/",
-      "tarih": "2026-11-12T09:53:02+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
       "kaynak_turu": "rss"
     }
   ],
@@ -96118,6 +96118,20 @@
       "ozet": "Manisa 1. İdare Mahkemesi, Marmara Gölü’nün TİGEM eliyle tarıma açılması için verilen “ÇED Gerekli Değildir” kararını iptal etti. Ulusal Öneme Haiz Sulak Alan statüsünde bulunan ve hatalı su politikaları sebebiyle kuruyan Marmara Gölü’nün, Tarım İşletmeleri Genel Müdürlüğü (TİGEM",
       "lat": 38.515,
       "lng": 27.4391,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-bc8b06d84e94",
+      "baslik": "Somer Sivrioğlu restoranındaki Adana kebabının fiyatını açıkladı: Sokak dönercisiyle kıyaslaması dikkat çekti",
+      "konum": "Adana",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "04.12.2026",
+      "url": "https://www.sozcu.com.tr/somer-sivrioglu-restoranindaki-adana-kebabinin-fiyatini-acikladi-sokak-donercisiyle-kiyaslamasi-p386795",
+      "ozet": "Somer Sivrioğlu restoranındaki Adana kebabının fiyatını açıkladı: Sokak dönercisiyle kıyaslaması dikkat çekti",
+      "lat": 36.8822,
+      "lng": 35.2299,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
