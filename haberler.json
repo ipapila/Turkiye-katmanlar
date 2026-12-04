@@ -1,8 +1,8 @@
 {
   "meta": {
-    "guncelleme": "2026-12-04T14:09:45.788855+00:00",
+    "guncelleme": "2026-12-04T22:16:22.925062+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6723,
+    "harita_kayit_sayisi": 6724,
     "haritaya_eklenen_yeni_kayit": 1,
     "kaynaklar": {
       "rss": 9,
@@ -96132,6 +96132,20 @@
       "ozet": "Somer Sivrioğlu restoranındaki Adana kebabının fiyatını açıkladı: Sokak dönercisiyle kıyaslaması dikkat çekti",
       "lat": 36.8822,
       "lng": 35.2299,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-69b4445c16c3",
+      "baslik": "İstanbul Barosu yeni adli yılı Sazlıdere'de karşıladı: 'Kesilecek her çalı geriye götürülmezlik ilkesini ihlal etmektedir' - Evrensel",
+      "konum": "İstanbul",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "04.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRjFpR2M3N1JhTWFWN294YVNqQm01OWd1SmNxU2xIUHhYOENreDNRQ3NNRExNTDBra2k2dVdsQnpDeHNXUjhKZjVBcDlHaWRlNG5KMlU5dUZfa1U2YVZpZTJPMDU4V2pmNlBRR0dVZUtkWVlpeXZkTkJiWFRyMVZmX3lmN3Rjdlp3ekplWnphaEZCYnlfTEMtS3V2dzlHdzBuRkpBRGUyaEVvVG5KMUh6c3kxckxZaWRfY2c3SmFnYXJvTGdtNnBmZ1dTcG5xT3RUQW80MVJvUTg0M0d4ZnV1c1pBVDVTcDFsVFJBdQ?oc=5",
+      "ozet": "İstanbul Barosu yeni adli yılı Sazlıdere'de karşıladı: 'Kesilecek her çalı geriye götürülmezlik ilkesini ihlal etmektedir' Evrensel",
+      "lat": 40.9439,
+      "lng": 28.8736,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
