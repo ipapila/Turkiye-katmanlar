@@ -1,8 +1,8 @@
 {
   "meta": {
-    "guncelleme": "2026-12-05T11:23:20.285175+00:00",
+    "guncelleme": "2026-12-05T19:43:45.154499+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6725,
+    "harita_kayit_sayisi": 6726,
     "haritaya_eklenen_yeni_kayit": 1,
     "kaynaklar": {
       "rss": 9,
@@ -11,6 +11,36 @@
     }
   },
   "haberler": [
+    {
+      "id": "76cbde4e3202",
+      "baslik": "Manchester United aylar sonra kazandı! Derin bir nefes aldı",
+      "ozet": "Manchester United aylar sonra kazandı! Derin bir nefes aldı",
+      "url": "https://www.sozcu.com.tr/manchester-united-aylar-sonra-kazandi-derin-bir-nefes-aldi-p387043",
+      "tarih": "2026-12-05T18:45:25+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "e223043cb99a",
+      "baslik": "Hull City durdurulamıyor! Acun Ilıcalı’nın takımı yükselişe geçti",
+      "ozet": "Hull City durdurulamıyor! Acun Ilıcalı’nın takımı yükselişe geçti",
+      "url": "https://www.sozcu.com.tr/hull-city-durdurulamiyor-acun-ilicali-nin-takimi-yukselise-gecti-p387032",
+      "tarih": "2026-12-05T17:00:58+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "c8b70cf78b30",
+      "baslik": "Ev sahibinin şüphesi doğru çıktı: Gizli kamera her şeyi ortaya çıkardı",
+      "ozet": "Ev sahibinin şüphesi doğru çıktı: Gizli kamera her şeyi ortaya çıkardı",
+      "url": "https://www.sozcu.com.tr/ev-sahibinin-suphesi-dogru-cikti-gizli-kamera-her-seyi-ortaya-cikardi-p387026",
+      "tarih": "2026-12-05T16:31:01+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "c0051b9c70ae",
       "baslik": "Devran dönünce tüm borçları reddetmişlerdi: Türkiye'nin iki komşusu birbirine girdi",
@@ -1979,36 +2009,6 @@
       "tarih": "2026-11-13T12:56:21+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "8e3e8bfeef73",
-      "baslik": "COP29, Azerbaycan’da iklim finansmanı için yol ayrımında",
-      "ozet": "",
-      "url": "https://yesilgazete.org/cop29-azerbaycanda-iklim-finansmani-icin-yol-ayriminda/",
-      "tarih": "2026-11-13T10:23:42.706806+00:00",
-      "kaynak": "Yeşil Gazete",
-      "kategori": "Çevre Medyası",
-      "kaynak_turu": "web"
-    },
-    {
-      "id": "71226f880efe",
-      "baslik": "Erdoğan'ın eski metin yazarı: \"Klikler birbirlerine operasyon çekiyor\"",
-      "ozet": "Erdoğan'ın eski metin yazarı: \"Klikler birbirlerine operasyon çekiyor\"",
-      "url": "https://www.sozcu.com.tr/erdogan-in-eski-metin-yazari-klikler-birbirlerine-operasyon-cekiyor-p381015",
-      "tarih": "2026-11-13T10:23:05+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "342ec6919b45",
-      "baslik": "Borsa günün ilk yarısında pozitif seyretti -13 Kasım 2026",
-      "ozet": "Borsa günün ilk yarısında pozitif seyretti -13 Kasım 2026",
-      "url": "https://www.sozcu.com.tr/borsa-gunun-ilk-yarisinda-pozitif-seyretti-13-kasim-2026-p381021",
-      "tarih": "2026-11-13T10:22:18+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
       "kaynak_turu": "rss"
     }
   ],
@@ -96160,6 +96160,20 @@
       "ozet": "İstanbul'daki baraj tamamen doldu: Kontrollü tahliye ve uzak durun uyarısı",
       "lat": 41.0059,
       "lng": 28.9224,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-81215fe34ef5",
+      "baslik": "Adana'da orman yangını: Ekipler müdahale ediyor - Son Dakika Türkiye Haberleri - Cumhuriyet",
+      "konum": "Adana",
+      "kategori": "İklim Olayları",
+      "siddet": "Takip Ediliyor",
+      "tarih": "05.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWF9ZRFEyS2E5YkVuSFBpN0xfWGpJTVdSekJYazQ2UG5rTGRCazRGVFV3Y1BRTEMyWjdPRVNoMUYtSm9xcDVKT3prTlhkR2V2LUdCWXdJOS1mMFpLeXQ2V3d6bTYzUDg2b2FucVlXa3R4VmIzYkdwWnFkampwZ0wwTXY2bUVuanM3OUNMRF9ZcDQyc0YwTHFV?oc=5",
+      "ozet": "Adana'da orman yangını: Ekipler müdahale ediyor - Son Dakika Türkiye Haberleri Cumhuriyet",
+      "lat": 37.0456,
+      "lng": 35.2584,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }

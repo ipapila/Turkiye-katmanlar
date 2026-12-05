@@ -122326,5 +122326,24 @@
     "kaynak": "Sözcü",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://www.sozcu.com.tr/istanbuldaki-baraj-tamamen-doldu-kontrollu-tahliye-ve-uzak-durun-uyarisi-p386941"
+  },
+  {
+    "id": "tarayici-81215fe34ef5",
+    "tip": "İklim Olayları",
+    "ad": "Adana'da orman yangını: Ekipler müdahale ediyor - Son Dakika Türkiye Haberleri - Cumhuriyet",
+    "il": "Adana",
+    "ilce": "",
+    "aciklama": "Adana'da orman yangını: Ekipler müdahale ediyor - Son Dakika Türkiye Haberleri Cumhuriyet",
+    "koordinatlar": {
+      "lat": 37.0456,
+      "lng": 35.2584
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "05.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWF9ZRFEyS2E5YkVuSFBpN0xfWGpJTVdSekJYazQ2UG5rTGRCazRGVFV3Y1BRTEMyWjdPRVNoMUYtSm9xcDVKT3prTlhkR2V2LUdCWXdJOS1mMFpLeXQ2V3d6bTYzUDg2b2FucVlXa3R4VmIzYkdwWnFkampwZ0wwTXY2bUVuanM3OUNMRF9ZcDQyc0YwTHFV?oc=5"
   }
 ]
