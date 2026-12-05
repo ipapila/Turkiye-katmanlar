@@ -1,8 +1,8 @@
 {
   "meta": {
-    "guncelleme": "2026-12-04T22:16:22.925062+00:00",
+    "guncelleme": "2026-12-05T11:23:20.285175+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6724,
+    "harita_kayit_sayisi": 6725,
     "haritaya_eklenen_yeni_kayit": 1,
     "kaynaklar": {
       "rss": 9,
@@ -11,6 +11,56 @@
     }
   },
   "haberler": [
+    {
+      "id": "c0051b9c70ae",
+      "baslik": "Devran dönünce tüm borçları reddetmişlerdi: Türkiye'nin iki komşusu birbirine girdi",
+      "ozet": "Devran dönünce tüm borçları reddetmişlerdi: Türkiye'nin iki komşusu birbirine girdi",
+      "url": "https://www.sozcu.com.tr/devran-donunce-tum-borclari-reddetmislerdi-turkiye-nin-iki-komsusu-birbirine-girdi-p386957",
+      "tarih": "2026-12-05T11:22:11+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "f46ae802c984",
+      "baslik": "Cumhurbaşkanı Erdoğan’ı duygulandıran Meryem’in hikayesi",
+      "ozet": "Cumhurbaşkanı Erdoğan’ı duygulandıran Meryem’in hikayesi",
+      "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-i-duygulandiran-meryem-in-hikayesi-p386960",
+      "tarih": "2026-12-05T10:22:56+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "1295bb58ad20",
+      "baslik": "Kanadalı maden devine şok saldırı: 30 işçi rehin alındı... Yerin altından ilk görüntüler",
+      "ozet": "Kanadalı maden devine şok saldırı: 30 işçi rehin alındı... Yerin altından ilk görüntüler",
+      "url": "https://www.sozcu.com.tr/kanadali-maden-devine-sok-saldiri-30-isci-rehin-alindi-yerin-altindan-ilk-goruntuler-p386961",
+      "tarih": "2026-12-05T10:14:11+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "dc7a47ab34df",
+      "baslik": "Cumhurbaşkanı Erdoğan: \"Türkiye küresel ekonominin aktörlerinden biri olacak\"",
+      "ozet": "Cumhurbaşkanı Erdoğan: \"Türkiye küresel ekonominin aktörlerinden biri olacak\"",
+      "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-turkiye-kuresel-ekonominin-aktorlerinden-biri-olacak-p386958",
+      "tarih": "2026-12-05T09:50:27+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "1a87a65e04c0",
+      "baslik": "İstanbul'daki baraj tamamen doldu: Kontrollü tahliye ve uzak durun uyarısı",
+      "ozet": "İstanbul'daki baraj tamamen doldu: Kontrollü tahliye ve uzak durun uyarısı",
+      "url": "https://www.sozcu.com.tr/istanbuldaki-baraj-tamamen-doldu-kontrollu-tahliye-ve-uzak-durun-uyarisi-p386941",
+      "tarih": "2026-12-05T09:09:11+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "943547263126",
       "baslik": "Avrupa Yakası'nda yıllar sonra başlayan tartışma: Gülse Birsel'den Peker Açıkalın'ın sözlerine tek cümlelik yanıt",
@@ -129,6 +179,16 @@
       "tarih": "2026-12-03T09:01:25+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "2d30151cdcc2",
+      "baslik": "OpenAI hakkında BM'ye ilk iklim şikâyeti: insan hakları ihlali iddiası - Euronews",
+      "ozet": "OpenAI hakkında BM'ye ilk iklim şikâyeti: insan hakları ihlali iddiası Euronews",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWkc1SWJBeG9qQm5aXzE2WlFtWmtDYVQtc1Y0dlgwb0gtUjBtMGNWT1dFSXVWcXlBWkFXUWpvZVNubXJPMjY2cExfRks2NUpnWXdiZS1QM1RYaUEtQk5WTEtTVzFaNnhmRklVajBuNmlXZjlONXVTY3VsTFBZWlplY181Zi15aXhVOWRZdl95Y1o3RW5iaHhXYW1hTkRLcHc3eXhKNFdB?oc=5",
+      "tarih": "2026-12-03T05:02:12+00:00",
+      "kaynak": "Google News",
+      "kategori": "Çevre İhlali",
       "kaynak_turu": "rss"
     },
     {
@@ -1949,66 +2009,6 @@
       "tarih": "2026-11-13T10:22:18+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "e4dd1bfb5b02",
-      "baslik": "İklim STK’ları: Fosil Yakıtlar Militarizasyonun Yaygınlaşmasına Olanak Sağladı",
-      "ozet": "Filistin’de devam eden soykırımı gündeme taşıyan İklim STK’ları, soykırım sürerken gerçekleşen 4. COP’ta, soykırımı körükleyen sistemin iklim krizini körükleyen sistemle aynı olduğunu vurguladı. YAZI: Bulut BAGATIR Climate Action Network’ün COP31’deki bugünkü basın toplantısının ",
-      "url": "https://www.iklimhaber.org/iklim-stklari-fosil-yakitlar-militarizasyonun-yayginlasmasina-olanak-sagladi/",
-      "tarih": "2026-11-13T10:17:13+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "c77d784cb686",
-      "baslik": "COP31’in İlk Haftası Nasıl Geçiyor?",
-      "ozet": "İPM’den Dr. Ümit Şahin, ülkelerin pozisyonlarının belirginleşmeye başladığını söyledi. COP31 Başkanı Murat Kurum’un resmi konuşma metinlerinin zayıf olduğunu ancak basın toplantılarında daha ilerici söylemlerde bulunduğuna dikkat çeken Şahin, elektrifikasyon metninin ise fosil ya",
-      "url": "https://www.iklimhaber.org/cop31in-ilk-haftasi-nasil-geciyor/",
-      "tarih": "2026-11-13T09:16:07+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "5201a0d6eaf2",
-      "baslik": "Çin COP33 Adaylığında Geri Adım Attı",
-      "ozet": "Kararın, dünyanın en büyük seragazı emisyonu kaynağı olan Çin’in uluslararası sahnede liderlik üstlenmesini bekleyen çok sayıda ülkeyi ve iklim uzmanını hayal kırıklığına uğratacağı düşünülüyor. Çin, aylar süren değerlendirmelerin ardından 2028 yılında düzenlenecek Birleşmiş Mill",
-      "url": "https://www.iklimhaber.org/cin-cop33-adayliginda-geri-adim-atti/",
-      "tarih": "2026-11-13T09:00:04+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "bc8c005ae866",
-      "baslik": "COP31’de Alınacak Kararların Odağında Sağlık Olmalı",
-      "ozet": "Küresel İklim ve Sağlık İttifakı (Global Climate and Health Alliance) öncülüğündeki sağlık ve iklim kuruluşları, COP31’e katılan tüm ülkelere sağlığı koruyan kararlar alma çağrısı yaptı. Küresel İklim ve Sağlık İttifakı (Global Climate and Health Alliance – GCHA) öncülüğündeki sa",
-      "url": "https://www.iklimhaber.org/cop31de-alinacak-kararlarin-odaginda-saglik-olmali/",
-      "tarih": "2026-11-13T06:53:42+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "f7849cf5f5da",
-      "baslik": "Uçurumun kıyısında süzülen trenler imkansızı başarıyor",
-      "ozet": "Uçurumun kıyısında süzülen trenler imkansızı başarıyor",
-      "url": "https://www.sozcu.com.tr/ucurumun-kiyisinda-suzulen-trenler-imkansizi-basariyor-p380768",
-      "tarih": "2026-11-12T17:53:53+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "5168eb537eac",
-      "baslik": "Edirne’de “Acele Kamulaştırma Paneli” Düzenlenecek - Batı Ekspres",
-      "ozet": "Edirne’de “Acele Kamulaştırma Paneli” Düzenlenecek Batı Ekspres",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV3d2cFVzYWJSRkVCSFEwcHI2cVZ1SG1VU3N2bGl1b012OURrNzRINEUyTGhFaDM4Mm1udGxMNjRSWkxPTDZneDB5WWVJYlp0bHBycmhSb2VuVHJjSmhKOWQ4dmw5SDJsQUl2ZXlBNzgxUmVVTU1Wb3dPSmJXV1VySHRxTHRwSWRDWjVCaWpjN3hVak5a?oc=5",
-      "tarih": "2026-11-12T13:11:19+00:00",
-      "kaynak": "Google News",
-      "kategori": "Kamulaştırma",
       "kaynak_turu": "rss"
     }
   ],
@@ -96146,6 +96146,20 @@
       "ozet": "İstanbul Barosu yeni adli yılı Sazlıdere'de karşıladı: 'Kesilecek her çalı geriye götürülmezlik ilkesini ihlal etmektedir' Evrensel",
       "lat": 40.9439,
       "lng": 28.8736,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-1a87a65e04c0",
+      "baslik": "İstanbul'daki baraj tamamen doldu: Kontrollü tahliye ve uzak durun uyarısı",
+      "konum": "İstanbul",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "05.12.2026",
+      "url": "https://www.sozcu.com.tr/istanbuldaki-baraj-tamamen-doldu-kontrollu-tahliye-ve-uzak-durun-uyarisi-p386941",
+      "ozet": "İstanbul'daki baraj tamamen doldu: Kontrollü tahliye ve uzak durun uyarısı",
+      "lat": 41.0059,
+      "lng": 28.9224,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
