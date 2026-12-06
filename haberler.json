@@ -1,8 +1,8 @@
 {
   "meta": {
-    "guncelleme": "2026-12-05T19:43:45.154499+00:00",
+    "guncelleme": "2026-12-06T11:14:55.754069+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6726,
+    "harita_kayit_sayisi": 6727,
     "haritaya_eklenen_yeni_kayit": 1,
     "kaynaklar": {
       "rss": 9,
@@ -11,6 +11,26 @@
     }
   },
   "haberler": [
+    {
+      "id": "ef1c96bb7a8b",
+      "baslik": "İstanbul'da yangın paniği! 4 katlı binada mahsur kalan 17 kişi kurtarıldı",
+      "ozet": "İstanbul'da yangın paniği! 4 katlı binada mahsur kalan 17 kişi kurtarıldı",
+      "url": "https://www.sozcu.com.tr/avcilar-da-yangin-panigi-4-katli-binada-mahsur-kalan-17-kisi-kurtarildi-p387199",
+      "tarih": "2026-12-06T10:56:56+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "e9c65d9493c3",
+      "baslik": "Sahilde koşturulan at bir anda durunca binicisi denize uçtu!",
+      "ozet": "Sahilde koşturulan at bir anda durunca binicisi denize uçtu!",
+      "url": "https://www.sozcu.com.tr/sahilde-kosturulan-at-bir-anda-durunca-binicisi-denize-uctu-p387185",
+      "tarih": "2026-12-06T10:30:05+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "76cbde4e3202",
       "baslik": "Manchester United aylar sonra kazandı! Derin bir nefes aldı",
@@ -1989,26 +2009,6 @@
       "tarih": "2026-11-13T15:46:19+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "022c54686830",
-      "baslik": "Galatasaray'da istifa depremi! Resmi siteden açıklandı",
-      "ozet": "Galatasaray'da istifa depremi! Resmi siteden açıklandı",
-      "url": "https://www.sozcu.com.tr/galatasaray-da-istifa-depremi-resmi-siteden-aciklandi-p381113",
-      "tarih": "2026-11-13T15:14:15+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "5883cca29bda",
-      "baslik": "Fınancial Times: Fon Krizi Türkiye’nin İklim Finansmanı Arayışını Etkileyebilir",
-      "ozet": "Financial Times gazetesi Türkiye’yi sarsan fon skandalıyla ilgili hazırladığı haber yorumda, ülkedeki finans sistemine karşı oluşan güvensizlik ortamının iklim krizi ile mücadele için aranan kaynak arayışlarını da olumsuz etkileyeceğini yazdı. Londra merkezli Financial Times gaze",
-      "url": "https://www.iklimhaber.org/financial-times-fon-krizi-turkiyenin-iklim-finansmani-arayisini-etkileyebilir/",
-      "tarih": "2026-11-13T12:56:21+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
       "kaynak_turu": "rss"
     }
   ],
@@ -96174,6 +96174,20 @@
       "ozet": "Adana'da orman yangını: Ekipler müdahale ediyor - Son Dakika Türkiye Haberleri Cumhuriyet",
       "lat": 37.0456,
       "lng": 35.2584,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-ef1c96bb7a8b",
+      "baslik": "İstanbul'da yangın paniği! 4 katlı binada mahsur kalan 17 kişi kurtarıldı",
+      "konum": "İstanbul",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "06.12.2026",
+      "url": "https://www.sozcu.com.tr/avcilar-da-yangin-panigi-4-katli-binada-mahsur-kalan-17-kisi-kurtarildi-p387199",
+      "ozet": "İstanbul'da yangın paniği! 4 katlı binada mahsur kalan 17 kişi kurtarıldı",
+      "lat": 40.9086,
+      "lng": 29.0095,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }

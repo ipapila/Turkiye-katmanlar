@@ -122345,5 +122345,24 @@
     "kaynak": "Google News",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWF9ZRFEyS2E5YkVuSFBpN0xfWGpJTVdSekJYazQ2UG5rTGRCazRGVFV3Y1BRTEMyWjdPRVNoMUYtSm9xcDVKT3prTlhkR2V2LUdCWXdJOS1mMFpLeXQ2V3d6bTYzUDg2b2FucVlXa3R4VmIzYkdwWnFkampwZ0wwTXY2bUVuanM3OUNMRF9ZcDQyc0YwTHFV?oc=5"
+  },
+  {
+    "id": "tarayici-ef1c96bb7a8b",
+    "tip": "Ekolojik İhlal",
+    "ad": "İstanbul'da yangın paniği! 4 katlı binada mahsur kalan 17 kişi kurtarıldı",
+    "il": "İstanbul",
+    "ilce": "",
+    "aciklama": "İstanbul'da yangın paniği! 4 katlı binada mahsur kalan 17 kişi kurtarıldı",
+    "koordinatlar": {
+      "lat": 40.9086,
+      "lng": 29.0095
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "06.12.2026",
+    "kaynak": "Sözcü",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://www.sozcu.com.tr/avcilar-da-yangin-panigi-4-katli-binada-mahsur-kalan-17-kisi-kurtarildi-p387199"
   }
 ]
