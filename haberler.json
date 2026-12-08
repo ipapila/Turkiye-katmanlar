@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-08T03:55:06.428055+00:00",
+    "guncelleme": "2026-12-08T17:30:05.817877+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6728,
-    "haritaya_eklenen_yeni_kayit": 1,
+    "harita_kayit_sayisi": 6730,
+    "haritaya_eklenen_yeni_kayit": 2,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,66 @@
     }
   },
   "haberler": [
+    {
+      "id": "d2b2bd127fca",
+      "baslik": "Arteta'dan Mourinho yanıtı: 'Mesele onu yenmek değil'",
+      "ozet": "Arteta'dan Mourinho yanıtı: 'Mesele onu yenmek değil'",
+      "url": "https://www.sozcu.com.tr/artetadan-mourinho-yaniti-mesele-onu-yenmek-degil-p387906",
+      "tarih": "2026-12-08T16:17:20+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "5e2871d7cf13",
+      "baslik": "Cumhurbaşkanı Erdoğan, Suriye Cumhurbaşkanı Şara ile görüştü",
+      "ozet": "Cumhurbaşkanı Erdoğan, Suriye Cumhurbaşkanı Şara ile görüştü",
+      "url": "https://www.sozcu.com.tr/recep-tayyip-erdogan-ahmed-sara-gorusmesi-8-aralik-2026-p387894",
+      "tarih": "2026-12-08T15:08:35+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "f4c99245d4f1",
+      "baslik": "Prof. Dr. Gündoğdu: “Plastik Yönetmeliği Ölü Doğdu”",
+      "ozet": "Tek Kullanımlık Plastik Yönetmeliği’nin ölü doğduğunu belirten Prof. Dr. Gündoğdu, “Keşke hiç çıkmasaydı. En azından yasal düzenlememiz yok derdik. Şimdi, ‘Biz tek kullanımları yasakladık’ diye bir bahane olacak” dedi.   YAZI: Bulut BAGATIR Tek kullanımlık plastik ürünlerin kulla",
+      "url": "https://www.iklimhaber.org/prof-dr-gundogdu-plastik-yonetmeligi-olu-dogdu/",
+      "tarih": "2026-12-08T10:56:44+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "200c3a880ddc",
+      "baslik": "Yine Maden Ocağı Yine Patlama: 46 İşçi Tahliye Edildi",
+      "ozet": "Bartın’da Hattat Holding’e ait Hema Madenciliğin maden ocağında meydana gelen patlama sonucunda göçükte mahsur kalan 46 madenci tahliye edildi. Yaralanan 16 kişinin tedavileri ise hastanede sürüyor. Bartın’ın Amasra ilçesine bağlı Tarlaağzı köyü mevkisinde faaliyet gösteren Hatta",
+      "url": "https://www.iklimhaber.org/yine-maden-ocagi-yine-patlama-46-isci-tahliye-edildi/",
+      "tarih": "2026-12-08T09:20:05+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "6a0576d4c12e",
+      "baslik": "Fosil Yakıtlar Mercan Ada Ülkelerinin Tüm Yaşanabilir Topraklarını Yok Edebilir",
+      "ozet": "Çalışmaya göre, şu andan itibaren başlayacak hızlı ve sürdürülebilir emisyon azaltımları yüzyılın ikinci yarısında fayda sağlayarak 2100 yılına kadar kaybedilecek kara alanını %45’ten %35’e düşürebilir. Yeni bir araştırmaya göre, Pasifik ve Hint Okyanuslarındaki mercan adalarının",
+      "url": "https://www.iklimhaber.org/fosil-yakitlar-mercan-ada-ulkelerinin-tum-yasanabilir-topraklarini-yok-edebilir/",
+      "tarih": "2026-12-08T06:54:53+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "b2ca7e8ee5db",
+      "baslik": "Denizciliğin Net Sıfır Çerçevesi Bir Yıl Daha Ertelendi",
+      "ozet": "Uzlaşma olmadan sona eren COP31’in ardından, denizcilik emisyonlarının azaltılması için kritik önemdeki IMO toplantısı da sonuçsuz kaldı. Nisan 2025’te onaylanan Net Sıfır Çerçevesi’nin onaylanması bir sene daha ertelenerek 2027’ye bırakıldı. ABD ve petrol üreticisi Körfez ülkele",
+      "url": "https://www.iklimhaber.org/denizciligin-net-sifir-cercevesi-bir-yil-daha-ertelendi/",
+      "tarih": "2026-12-08T06:15:44+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "88fb0118916b",
       "baslik": "Mercedes’in sendikayla anlaşması otomotiv hisselerini yükseltti",
@@ -1949,66 +2009,6 @@
       "tarih": "2026-11-15T08:41:23+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "0bfb0e4e394c",
-      "baslik": "Zelenskiy resti çekti, Trump’ın teklifini reddetti",
-      "ozet": "Zelenskiy resti çekti, Trump’ın teklifini reddetti",
-      "url": "https://www.sozcu.com.tr/zelenskiy-resti-cekti-trump-in-teklifini-reddetti-p381381",
-      "tarih": "2026-11-14T20:27:50+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "c71cc988fef0",
-      "baslik": "Doğadan toplayıp yedi, hayatını kaybetti",
-      "ozet": "Doğadan toplayıp yedi, hayatını kaybetti",
-      "url": "https://www.sozcu.com.tr/dogadan-toplayip-yedi-hayatini-kaybetti-p381353",
-      "tarih": "2026-11-14T16:36:52+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "5db35d96eed2",
-      "baslik": "COP31'de gençlik ve eğitim günü | Milli Eğitim Bakanı Tekin: ''Çocuklarımıza çevre bilincini aşılıyoruz'' - CNN Türk",
-      "ozet": "COP31'de gençlik ve eğitim günü | Milli Eğitim Bakanı Tekin: ''Çocuklarımıza çevre bilincini aşılıyoruz'' CNN Türk",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQakdjMnl0V1ZiTGk2aUZVQm9vZFZ1alExSVlXbWkwT0kzVXdmb2J3WS1HZ2pMVHdpNGtFMlF6MC04cFM3cFRSOHlId05UT01ZLURMZ3Bxb3VHX0xRci1QUlNKM2U0TzY5WExMbTFNYjMxZkFxZW5weEVvOF9oTU1ScGdKdVBCZzZRbXVreDE4TWZ2ZkQza2tpeDBhNUhMZmxMS3l6dlU0MUVsVkxUeV96N1RDMmt6VHp0OEhPcE9CT1VDTDlHMWNMNi1Mc3E5QjBvZmRtUjllMnluanM?oc=5",
-      "tarih": "2026-11-14T15:43:00+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "e25d8f6f9f3b",
-      "baslik": "COP31’de Fosil Yakıtlarla Bağlantılı 100’den Fazla Şirket Temsil Ediliyor",
-      "ozet": "Bağımsız kurum Kick Big Polluters Out Coalition’un yaptığı incelemeye göre, fosil yakıt şirketlerinin çıkarlarını savunan ve fosil yakıt endüstrisiyle bağlantılı toplam 103 grup COP31’e katılım sağladı. Antalya’da düzenlenen COP31, kayıt yaptıran 92.000’den fazla katılımcıyla ins",
-      "url": "https://www.iklimhaber.org/cop31de-fosil-yakitlarla-baglantili-100den-fazla-sirket-temsil-ediliyor/",
-      "tarih": "2026-11-14T14:49:51+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "3f4bd4a99759",
-      "baslik": "BM İklim Şefi Stiell: “Ülkeler Süreci Yavaşlatan Hamlelerden Kaçınmalı”",
-      "ozet": "COP31’de birinci hafta geride kalırken, UNFCCC İcra sekreteri Simon Stiell, ülkeleri en zorlu konulara hızla geçmeye ve taktiksel gecikmelerden kaçınmaya davet etti. COP31’in ilk haftasını değerlendiren BM İklim Değişikliği Çerçeve Sözleşmesi İcra Sekreteri Simon Stiell, zirvenin",
-      "url": "https://www.iklimhaber.org/bm-iklim-sefi-stiell-ulkeler-sureci-yavaslatan-hamlelerden-kacinmali/",
-      "tarih": "2026-11-14T09:17:30+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "9a2e07cbcebe",
-      "baslik": "COP31 İklim Taahhütlerini Eyleme Dönüştürmek için Finansmanı Harekete Geçirmeye Çalışıyor",
-      "ozet": "Şili, Lübnan, Meksika ve Zambiya, ulusal iklim önceliklerini yatırıma hazır projelere dönüştürmek üzere diğer beş ülkeye katıldı. Amaç, iklim finansmanı ve yatırımlarının önündeki engelleri hedef almak. COP31, dün hükümetleri, finans kuruluşlarını ve işletmeleri iklim eyleminin u",
-      "url": "https://www.iklimhaber.org/cop31-iklim-taahhutlerini-eyleme-donusturmek-icin-finansmani-harekete-gecirmeye-calisiyor/",
-      "tarih": "2026-11-14T08:36:11+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
       "kaynak_turu": "rss"
     }
   ],
@@ -96202,6 +96202,34 @@
       "ozet": "Türkiye’nin önde gelen sanayi kuruluşlarından Koç Holding, madencilik sektöründeki önemli iştiraklerinden Demir Export’u devretti. 1957’de kurulan şirketin Balıkesir’deki Sarıalan Altın Madeni Projesi’nin lisansı, yaklaşık 18,5 milyon Euro (yaklaşık 900 milyon Instagram",
       "lat": 39.5312,
       "lng": 27.8298,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-6a109954565c",
+      "baslik": "Antalya'da orman yangını! (08 Eylül 2024) - Cumhuriyet",
+      "konum": "Antalya",
+      "kategori": "İklim Olayları",
+      "siddet": "Takip Ediliyor",
+      "tarih": "08.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwd3NaVVd3ZTVzNkdhRm4yQkdYME9pS04tVEJIMGFUYzhfdG5FeGtlcmFSYi1HMVdRUWJLQlU0c29RcGZYSVNKcXlodDF6cnEydVFRY1F6V2FzaWhNWkFSdjRfNjBfMTFyelFUTUFaYzhqa3BKc2haVA?oc=5",
+      "ozet": "Antalya'da orman yangını! (08 Eylül 2024) Cumhuriyet",
+      "lat": 36.8811,
+      "lng": 30.7974,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-200c3a880ddc",
+      "baslik": "Yine Maden Ocağı Yine Patlama: 46 İşçi Tahliye Edildi",
+      "konum": "Bartın",
+      "kategori": "Maden Ocağı",
+      "siddet": "Takip Ediliyor",
+      "tarih": "08.12.2026",
+      "url": "https://www.iklimhaber.org/yine-maden-ocagi-yine-patlama-46-isci-tahliye-edildi/",
+      "ozet": "Bartın’da Hattat Holding’e ait Hema Madenciliğin maden ocağında meydana gelen patlama sonucunda göçükte mahsur kalan 46 madenci tahliye edildi. Yaralanan 16 kişinin tedavileri ise hastanede sürüyor. Bartın’ın Amasra ilçesine bağlı Tarlaağzı köyü mevkisinde faaliyet gösteren Hatta",
+      "lat": 41.6965,
+      "lng": 32.2486,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }

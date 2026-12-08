@@ -122383,5 +122383,43 @@
     "kaynak": "Google News",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ObmpGVkpjd1Q5c2w0cVpFSkY2ekRpc0FfdzZlQnlUdUhDVHV4OERtem80YnI0UXhJWVJPd1gwUm15WmQ4UUFmdExSdnVaMzRFZ0E?oc=5"
+  },
+  {
+    "id": "tarayici-6a109954565c",
+    "tip": "İklim Olayları",
+    "ad": "Antalya'da orman yangını! (08 Eylül 2024) - Cumhuriyet",
+    "il": "Antalya",
+    "ilce": "",
+    "aciklama": "Antalya'da orman yangını! (08 Eylül 2024) Cumhuriyet",
+    "koordinatlar": {
+      "lat": 36.8811,
+      "lng": 30.7974
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "08.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwd3NaVVd3ZTVzNkdhRm4yQkdYME9pS04tVEJIMGFUYzhfdG5FeGtlcmFSYi1HMVdRUWJLQlU0c29RcGZYSVNKcXlodDF6cnEydVFRY1F6V2FzaWhNWkFSdjRfNjBfMTFyelFUTUFaYzhqa3BKc2haVA?oc=5"
+  },
+  {
+    "id": "tarayici-200c3a880ddc",
+    "tip": "Maden Ocağı",
+    "ad": "Yine Maden Ocağı Yine Patlama: 46 İşçi Tahliye Edildi",
+    "il": "Bartın",
+    "ilce": "",
+    "aciklama": "Bartın’da Hattat Holding’e ait Hema Madenciliğin maden ocağında meydana gelen patlama sonucunda göçükte mahsur kalan 46 madenci tahliye edildi. Yaralanan 16 kişinin tedavileri ise hastanede sürüyor. Bartın’ın Amasra ilçesine bağlı Tarlaağzı köyü mevkisinde faaliyet gösteren Hatta",
+    "koordinatlar": {
+      "lat": 41.6965,
+      "lng": 32.2486
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "08.12.2026",
+    "kaynak": "İklim Haber",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://www.iklimhaber.org/yine-maden-ocagi-yine-patlama-46-isci-tahliye-edildi/"
   }
 ]
