@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-07T12:27:41.141040+00:00",
+    "guncelleme": "2026-12-08T03:55:06.428055+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6727,
-    "haritaya_eklenen_yeni_kayit": 0,
+    "harita_kayit_sayisi": 6728,
+    "haritaya_eklenen_yeni_kayit": 1,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -96188,6 +96188,20 @@
       "ozet": "İstanbul'da yangın paniği! 4 katlı binada mahsur kalan 17 kişi kurtarıldı",
       "lat": 40.9086,
       "lng": 29.0095,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-0bd29da06290",
+      "baslik": "Türkiye’nin önde gelen sanayi kuruluşlarından Koç Holding, madencilik sektöründeki önemli iştiraklerinden Demir Export’u devretti. 1957’de kurulan şirketin Balıkesir’deki Sarıalan Altın Madeni Projesi",
+      "konum": "Balıkesir",
+      "kategori": "Maden Ocağı",
+      "siddet": "Takip Ediliyor",
+      "tarih": "08.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ObmpGVkpjd1Q5c2w0cVpFSkY2ekRpc0FfdzZlQnlUdUhDVHV4OERtem80YnI0UXhJWVJPd1gwUm15WmQ4UUFmdExSdnVaMzRFZ0E?oc=5",
+      "ozet": "Türkiye’nin önde gelen sanayi kuruluşlarından Koç Holding, madencilik sektöründeki önemli iştiraklerinden Demir Export’u devretti. 1957’de kurulan şirketin Balıkesir’deki Sarıalan Altın Madeni Projesi’nin lisansı, yaklaşık 18,5 milyon Euro (yaklaşık 900 milyon Instagram",
+      "lat": 39.5312,
+      "lng": 27.8298,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
