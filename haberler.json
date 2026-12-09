@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-09T03:06:46.374299+00:00",
+    "guncelleme": "2026-12-09T19:46:47.268792+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6732,
-    "haritaya_eklenen_yeni_kayit": 2,
+    "haritaya_eklenen_yeni_kayit": 0,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,86 @@
     }
   },
   "haberler": [
+    {
+      "id": "000a6968e151",
+      "baslik": "Çin'den sıra dışı ulaşım aracı: Denizin 1 metre üzerinde saatte 180 kilometre hızla ilerleyecek",
+      "ozet": "Çin'den sıra dışı ulaşım aracı: Denizin 1 metre üzerinde saatte 180 kilometre hızla ilerleyecek",
+      "url": "https://www.sozcu.com.tr/cin-den-sira-disi-ulasim-araci-denizin-1-metre-uzerinde-saatte-180-kilometre-hizla-ilerleyecek-p388251",
+      "tarih": "2026-12-09T19:17:53+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "331cb9561899",
+      "baslik": "Rusya’dan dikkat çeken hamle: Denize indirilme talimatını bizzat Putin verdi",
+      "ozet": "Rusya’dan dikkat çeken hamle: Denize indirilme talimatını bizzat Putin verdi",
+      "url": "https://www.sozcu.com.tr/rusya-dan-dikkat-ceken-hamle-denize-indirilme-talimatini-bizzat-putin-verdi-p388245",
+      "tarih": "2026-12-09T18:09:38+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "f541bbc337b2",
+      "baslik": "Bekir Bozdağ paylaşımlarına soruşturma; 69 hesaba erişim engeli",
+      "ozet": "Bekir Bozdağ paylaşımlarına soruşturma; 69 hesaba erişim engeli",
+      "url": "https://www.sozcu.com.tr/bekir-bozdag-paylasimlarina-sorusturma-p388236",
+      "tarih": "2026-12-09T17:49:48+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "65e20593b690",
+      "baslik": "‘Batık köy’ yine sular altında kaldı",
+      "ozet": "‘Batık köy’ yine sular altında kaldı",
+      "url": "https://www.sozcu.com.tr/batik-koy-yine-sular-altinda-kaldi-p388230",
+      "tarih": "2026-12-09T16:29:37+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "2fc0abf7949b",
+      "baslik": "Aşırı Yağışlarda İklim Değişikliğinin Parmağı Var",
+      "ozet": "İklim değişikliği ile aşırı yağışlar arasındaki bağa odaklanan yeni bir araştırmanın dünya genelinde incelediği 147 aşırı yağış olayının %45’inin iklim değişikliği nedeniyle daha şiddetli hale geldiği görüldü. İklim değişikliğinin ayrıca, aşırı yağışların %35’inin meydana gelme o",
+      "url": "https://www.iklimhaber.org/asiri-yagislarda-iklim-degisikliginin-parmagi-var/",
+      "tarih": "2026-12-09T10:02:23+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "3a1848800bb7",
+      "baslik": "Fransa Nükleere Yönelirken Karar Pek Çok Soru İşaretini de Beraberinde Getiriyor",
+      "ozet": "Karar ile ülke için onlarca yıl sürecek maliyetli bir inşaat dönemi başlıyor. Santralların soğutulmasında büyük ölçüde nehir suyunun kullanılması da iklim değişikliği koşullarında projelerin uygulanabilirliğini sınayacak. Nükleer santrallerin neden olduğu riskler bununla da sınır",
+      "url": "https://www.iklimhaber.org/fransa-nukleere-yonelirken-karar-pek-cok-soru-isaretini-de-beraberinde-getiriyor/",
+      "tarih": "2026-12-09T09:48:19+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "6f8a4c0cc45b",
+      "baslik": "El Nino İhtiyaçları Artırdı; BM 2027 Yılı Yardım Çağrısını 37 Milyar Dolara Yükseltti",
+      "ozet": "BM açıklamasında, “İnsani yardımlar, Afrika’da şiddetlenen Ebola salgını ve önümüzdeki yıl daha fazla iklim felaketine yol açması beklenen El Nino nedeniyle, pek çok kişi için hayati önem taşımaya devam edecek” ifadelerine yer verildi. BM yardım birimi yaptığı açıklamada, doğu Ko",
+      "url": "https://www.iklimhaber.org/el-nino-ihtiyaclari-artirdi-bm-2027-yili-yardim-cagrisini-37-milyar-dolara-yukseltti/",
+      "tarih": "2026-12-09T08:09:34+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "4641f8d61d77",
+      "baslik": "BM SU Konferansı Başladı: Küresel Su Krizine Çözüm İçin Uluslararası İşbirliği Çağrısı",
+      "ozet": "Dünyadaki büyük yeraltı su rezervlerinin yaklaşık %70’i uzun vadeli su kaybı belirtileri gösterirken, sulak alanların yarısından fazlası ise 1900’den bu yana yok oldu. Abu Dabi’de bu hafta başlayan BM Su Konferansı’nda, su krizine karşı doğal ekosistemlerin korunması, restorasyon",
+      "url": "https://www.iklimhaber.org/bm-su-konferansi-basladi-kuresel-su-krizine-cozum-icin-uluslararasi-isbirligi-cagrisi/",
+      "tarih": "2026-12-09T06:27:21+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "5f5d2918dcc9",
       "baslik": "Kadıköy'de 14 katlı apartmanda yangın: 23 kişi tahliye edildi",
@@ -1927,86 +2007,6 @@
       "ozet": "Yenilenebilir enerjiye dayalı elektrifikasyon, Türkiye’nin 2053 net sıfır hedefinin omurgasını oluşturuyor. Elektrifikasyon ve yenilenebilir enerjinin birlikte ilerlemesinin önemine dikkat çeken Electrify Türkiye, Milli Enerji 2040’ı esas alarak 35×35 hedefi çerçevesinde güncelle",
       "url": "https://www.iklimhaber.org/electrify-turkiye-girisimi-elektrifikasyon-hedefini-desteklemek-icin-harekete-gecti/",
       "tarih": "2026-11-16T14:27:44+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "a103686dafb7",
-      "baslik": "Antalya Yapay Zeka Taahhüdü Başlatıldı: “İçi Boş Bir Dikkat Dağıtıcı ile Karşı Karşıyayız”",
-      "ozet": "COP31’de bugün Antalya Yapay Zeka Taahhüdü başlatılırken, STK’lar taahhüdü veri merkezlerine adeta kırmızı halı seren politikaları düzeltmeye yönelik gerçek eylemlerden uzaklaştıran boş bir dikkat dağıtıcı olarak nitelendirdi. COP31’deki üst düzey bir etkinlikte Antalya Yapay Zek",
-      "url": "https://www.iklimhaber.org/antalya-yapay-zeka-taahhudu-baslatildi-ici-bos-bir-dikkat-dagitici-ile-karsi-karsiyayiz/",
-      "tarih": "2026-11-16T11:36:08+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "2fde2f8a073f",
-      "baslik": "Müzakerelerdeki İlerleme Yeterince Hızlı Değil: “COP31 Başkanlıkları Nerede?”",
-      "ozet": "COP31’in ikinci haftası başlarken, gündemdeki maddeler üzerindeki ilerleme yeterince hızlı değil. Uzmanlar, COP31 Başkanı Türkiye ile Müzakereler Başkanı Avustralya’nın bir an önce sorumluluk alması gerektiğini dile getiriyor. YAZI: Bulut BAGATIR COP31’in ilk haftası, ülkelerin 1",
-      "url": "https://www.iklimhaber.org/muzakerelerdeki-ilerleme-yeterince-hizli-degil-cop31-baskanliklari-nerede/",
-      "tarih": "2026-11-16T10:32:12+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "e221e3a10917",
-      "baslik": "Liderler Zirvesi’nin ikinci gününden nükleer ve 21 milyar dolarlık anlaşma çıktı",
-      "ozet": "",
-      "url": "https://yesilgazete.org/liderler-zirvesinin-ikinci-gununden-nukleer-ve-21-milyar-dolarlik-anlasma-cikti/",
-      "tarih": "2026-11-16T10:25:55.102305+00:00",
-      "kaynak": "Yeşil Gazete",
-      "kategori": "Çevre Medyası",
-      "kaynak_turu": "web"
-    },
-    {
-      "id": "9ef2a3f465f8",
-      "baslik": "İlk hafta sonundan: Resmi zirve parayı, Halkların Zirvesi adaleti çağırıyor",
-      "ozet": "",
-      "url": "https://yesilgazete.org/ilk-hafta-sonundan-iceride-kaynak-yaratma-cabalari-disarida-halklarin-zirvesinden-adalet-cagrilari/",
-      "tarih": "2026-11-16T10:25:55.102173+00:00",
-      "kaynak": "Yeşil Gazete",
-      "kategori": "Çevre Medyası",
-      "kaynak_turu": "web"
-    },
-    {
-      "id": "5a0a83b4d98d",
-      "baslik": "Beşiktaş'a Agbadou şoku: Resmen duyurdular",
-      "ozet": "Beşiktaş'a Agbadou şoku: Resmen duyurdular",
-      "url": "https://www.sozcu.com.tr/besiktasa-agbadou-soku-resmen-duyurdular-p381836",
-      "tarih": "2026-11-16T09:13:26+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "0b372f57fdd1",
-      "baslik": "Prof. Dr. Varol: “COP31 ile Sağlığı Önceleyen bir Uygulamaya Geçmeliyiz”",
-      "ozet": "Türkiye’den ve dünyanın dört bir yanından sağlık uzmanları, Türkiye ve Avustralya’ya COP31 kararlarında halk sağlığına öncelik verme çağrısı yaptı. THHP Yürütme Kurulu Üyesi Prof. Dr. Gamze Varol, dünyanın zamanının kalmadığından söz ederken, “Sağlığı önceleyen bir uygulamaya geç",
-      "url": "https://www.iklimhaber.org/prof-dr-varol-cop31-ile-sagligi-onceleyen-bir-uygulamaya-gecmeliyiz/",
-      "tarih": "2026-11-16T08:13:45+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "21db70adcda3",
-      "baslik": "Barbados Başbakanı Metan Emisyonlarının Azaltılmasına Yönelik İmza Kampanyası Başlattı",
-      "ozet": "Barbados Başbakanı, COP31 zirvesinde dünya vatandaşlarını metan emisyonlarının azaltılmasını talep etmeye çağırdı. Barbados Başbakanı Mia Mottley, metan emisyonları konusunda harekete geçmenin, dünyaya karbonsuzlaşma için zaman kazandıracak acil durum freni olabileceğini söylerke",
-      "url": "https://www.iklimhaber.org/barbados-basbakani-metan-emisyonlarinin-azaltilmasina-yonelik-imza-kampanyasi-baslatti/",
-      "tarih": "2026-11-16T08:01:32+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "a612fe978559",
-      "baslik": "İklim İnkarcılığı Sözlüğü-20: COP31 Neden Türkiye’de?",
-      "ozet": "COP zirveleri, gizemli şeytani güçlerin, küresel elitlerin bir araya gelip acımasız planlarını konuştuğu yerler değil aksine devletlerin, kurumların ve sivil toplum kuruluşlarının insan kaynaklı iklim kriziyle mücadele için fikir alışverişinde bulunduğu ve politikalar ürettikleri",
-      "url": "https://www.iklimhaber.org/iklim-inkarciligi-sozlugu-20-cop31-neden-turkiyede/",
-      "tarih": "2026-11-16T07:45:57+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
       "kaynak_turu": "rss"
