@@ -1,8 +1,8 @@
 {
   "meta": {
-    "guncelleme": "2026-12-08T17:30:05.817877+00:00",
+    "guncelleme": "2026-12-09T03:06:46.374299+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6730,
+    "harita_kayit_sayisi": 6732,
     "haritaya_eklenen_yeni_kayit": 2,
     "kaynaklar": {
       "rss": 9,
@@ -11,6 +11,46 @@
     }
   },
   "haberler": [
+    {
+      "id": "5f5d2918dcc9",
+      "baslik": "Kadıköy'de 14 katlı apartmanda yangın: 23 kişi tahliye edildi",
+      "ozet": "Kadıköy'de 14 katlı apartmanda yangın: 23 kişi tahliye edildi",
+      "url": "https://www.sozcu.com.tr/kadikoyde-14-katli-apartmanda-yangin-23-kisi-tahliye-edildi-p387969",
+      "tarih": "2026-12-09T02:08:50+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "faa658b3f1af",
+      "baslik": "Sakarya'da sebze ve meyve halinde yangın",
+      "ozet": "Sakarya'da sebze ve meyve halinde yangın",
+      "url": "https://www.sozcu.com.tr/sakaryada-sebze-ve-meyve-halinde-yangin-p387956",
+      "tarih": "2026-12-08T22:09:40+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "d15ad266702e",
+      "baslik": "ABD Kongresi'nde İsrail planına itiraz: Maddeler siliniyor",
+      "ozet": "ABD Kongresi'nde İsrail planına itiraz: Maddeler siliniyor",
+      "url": "https://www.sozcu.com.tr/abd-kongresi-nde-israil-planina-itiraz-maddeler-siliniyor-p387948",
+      "tarih": "2026-12-08T20:43:20+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "0a02484e2544",
+      "baslik": "Trafoda yangın çıktı, kent karanlığa büründü",
+      "ozet": "Trafoda yangın çıktı, kent karanlığa büründü",
+      "url": "https://www.sozcu.com.tr/kutahya-da-trafoda-yangin-cikti-elektrikler-kesildi-p387934",
+      "tarih": "2026-12-08T19:38:48+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "d2b2bd127fca",
       "baslik": "Arteta'dan Mourinho yanıtı: 'Mesele onu yenmek değil'",
@@ -1969,46 +2009,6 @@
       "tarih": "2026-11-16T07:45:57+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "9f60285ac03c",
-      "baslik": "ECO: Göz Boyayan Gündemlerin Somut Müzakere Sonuçlarının Yerini Almasına İzin Vermeyin",
-      "ozet": "1972 yılından beri sivil toplum grupları tarafından UNFCCC’den gelişmeleri ve sivil toplumun sesini aktarmak için Climate Action Network tarafından yayımlanan ECO’nun yeni bülteni yayında. COP31’in ikinci haftasına girerken COP Başkanlıkları, özellikle de müzakerelerden sorumlu ",
-      "url": "https://www.iklimhaber.org/eco-goz-boyayan-gundemlerin-somut-muzakere-sonuclarinin-yerini-almasina-izin-vermeyin/",
-      "tarih": "2026-11-16T07:26:14+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "91a7f3004890",
-      "baslik": "Evleri birer birer orman yuttu",
-      "ozet": "Evleri birer birer orman yuttu",
-      "url": "https://www.sozcu.com.tr/evleri-birer-birer-orman-yuttu-p381639",
-      "tarih": "2026-11-15T17:48:08+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "fe3d73fd5a1c",
-      "baslik": "Şarkıcı Göksel'in Avrupa konserlerinde vize engeli: Orkestrasız sahne aldı",
-      "ozet": "Şarkıcı Göksel'in Avrupa konserlerinde vize engeli: Orkestrasız sahne aldı",
-      "url": "https://www.sozcu.com.tr/sarkici-goksel-almanya-belcika-vize-sorunu-p381617",
-      "tarih": "2026-11-15T15:44:01+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "976626d54035",
-      "baslik": "Erdoğan kapıları kapattı kimseyle görüşmüyor",
-      "ozet": "Erdoğan kapıları kapattı kimseyle görüşmüyor",
-      "url": "https://www.sozcu.com.tr/erdogan-kapilari-kapatti-kimseyle-gorusmuyor-p381516",
-      "tarih": "2026-11-15T08:41:23+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
       "kaynak_turu": "rss"
     }
   ],
@@ -96230,6 +96230,34 @@
       "ozet": "Bartın’da Hattat Holding’e ait Hema Madenciliğin maden ocağında meydana gelen patlama sonucunda göçükte mahsur kalan 46 madenci tahliye edildi. Yaralanan 16 kişinin tedavileri ise hastanede sürüyor. Bartın’ın Amasra ilçesine bağlı Tarlaağzı köyü mevkisinde faaliyet gösteren Hatta",
       "lat": 41.6965,
       "lng": 32.2486,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-765c554d0312",
+      "baslik": "Karabük'te orman yangını! - Cumhuriyet",
+      "konum": "Karabük",
+      "kategori": "İklim Olayları",
+      "siddet": "Takip Ediliyor",
+      "tarih": "09.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05cGQ5VTY1M1J2VjFzbmwwSFhtaWdzd1l4TDNQWk9mVXREcV9EVWQ2RF9nNW1lY214Ql94ZGl4bTRZRWNsUnJFMEp5WGZMd1FsRnNKQmZqTHVnSUpna2FueS1EQ05YbHRFZjJOY1UzMTdtVE9wd3FZMm53?oc=5",
+      "ozet": "Karabük'te orman yangını! Cumhuriyet",
+      "lat": 41.3046,
+      "lng": 32.6776,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-faa658b3f1af",
+      "baslik": "Sakarya'da sebze ve meyve halinde yangın",
+      "konum": "Sakarya",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "09.12.2026",
+      "url": "https://www.sozcu.com.tr/sakaryada-sebze-ve-meyve-halinde-yangin-p387956",
+      "ozet": "Sakarya'da sebze ve meyve halinde yangın",
+      "lat": 40.8085,
+      "lng": 30.2804,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }

@@ -122421,5 +122421,43 @@
     "kaynak": "İklim Haber",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://www.iklimhaber.org/yine-maden-ocagi-yine-patlama-46-isci-tahliye-edildi/"
+  },
+  {
+    "id": "tarayici-765c554d0312",
+    "tip": "İklim Olayları",
+    "ad": "Karabük'te orman yangını! - Cumhuriyet",
+    "il": "Karabük",
+    "ilce": "",
+    "aciklama": "Karabük'te orman yangını! Cumhuriyet",
+    "koordinatlar": {
+      "lat": 41.3046,
+      "lng": 32.6776
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "09.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05cGQ5VTY1M1J2VjFzbmwwSFhtaWdzd1l4TDNQWk9mVXREcV9EVWQ2RF9nNW1lY214Ql94ZGl4bTRZRWNsUnJFMEp5WGZMd1FsRnNKQmZqTHVnSUpna2FueS1EQ05YbHRFZjJOY1UzMTdtVE9wd3FZMm53?oc=5"
+  },
+  {
+    "id": "tarayici-faa658b3f1af",
+    "tip": "Ekolojik İhlal",
+    "ad": "Sakarya'da sebze ve meyve halinde yangın",
+    "il": "Sakarya",
+    "ilce": "",
+    "aciklama": "Sakarya'da sebze ve meyve halinde yangın",
+    "koordinatlar": {
+      "lat": 40.8085,
+      "lng": 30.2804
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "09.12.2026",
+    "kaynak": "Sözcü",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://www.sozcu.com.tr/sakaryada-sebze-ve-meyve-halinde-yangin-p387956"
   }
 ]
