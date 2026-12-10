@@ -122459,5 +122459,24 @@
     "kaynak": "Sözcü",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://www.sozcu.com.tr/sakaryada-sebze-ve-meyve-halinde-yangin-p387956"
+  },
+  {
+    "id": "tarayici-0869370dad0c",
+    "tip": "Ekolojik İhlal",
+    "ad": "Samsun'da Çevre Kanunu'nu ihlal eden kişiye 699 bin TL ceza - Samsun Haber",
+    "il": "Samsun",
+    "ilce": "",
+    "aciklama": "Samsun'da Çevre Kanunu'nu ihlal eden kişiye 699 bin TL ceza Samsun Haber",
+    "koordinatlar": {
+      "lat": 41.1866,
+      "lng": 36.2829
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "10.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbHpKWnZlQ3pOakZ3OGFvTXd5bUdDd0h1UDYyYWl4cnhHa05zdG1PejM0Tmo4anR5Z3dibFVBOVFNajN1eXpkdXE4dWs4OXhFWnFYT2VoQlNNY1ZXTkJWcUZfSnZ2NjZJS2dIeXFIYUYybm5NazBJXzdjSWhTTTdnc0pvSGV0THFUWmh5aFp3?oc=5"
   }
 ]

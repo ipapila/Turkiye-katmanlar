@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-09T19:46:47.268792+00:00",
+    "guncelleme": "2026-12-10T17:32:41.578409+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6732,
-    "haritaya_eklenen_yeni_kayit": 0,
+    "harita_kayit_sayisi": 6733,
+    "haritaya_eklenen_yeni_kayit": 1,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,86 @@
     }
   },
   "haberler": [
+    {
+      "id": "724875e5315b",
+      "baslik": "ABD Başkanı Trump'tan Erdoğan'a övgü: Büyük bir hayranıyım",
+      "ozet": "ABD Başkanı Trump'tan Erdoğan'a övgü: Büyük bir hayranıyım",
+      "url": "https://www.sozcu.com.tr/abd-baskani-trump-tan-erdogan-a-ovgu-buyuk-bir-hayraniyim-p388530",
+      "tarih": "2026-12-10T17:12:17+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "a4722ba8525e",
+      "baslik": "Köyü denizden korumak için kıyıya 90 bin ton kaya yığacaklar",
+      "ozet": "Köyü denizden korumak için kıyıya 90 bin ton kaya yığacaklar",
+      "url": "https://www.sozcu.com.tr/koyu-denizden-korumak-icin-kiyiya-90-bin-ton-kaya-yigacaklar-p388552",
+      "tarih": "2026-12-10T16:48:43+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "bc4c96adedfd",
+      "baslik": "Dalgalar sahili yutunca harekete geçtiler: Kıyıdaki yolu söküp 18 metre içeri taşıyacaklar",
+      "ozet": "Dalgalar sahili yutunca harekete geçtiler: Kıyıdaki yolu söküp 18 metre içeri taşıyacaklar",
+      "url": "https://www.sozcu.com.tr/dalgalar-sahili-yutunca-harekete-gectiler-kiyidaki-yolu-sokup-18-metre-iceri-tasiyacaklar-p388533",
+      "tarih": "2026-12-10T14:43:20+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "b5de21f5df1a",
+      "baslik": "Çölleriyle bilinen ülkede tropikal orman kurdular: 5 milyon metrekarelik alana 100 bin bitki dikildi",
+      "ozet": "Çölleriyle bilinen ülkede tropikal orman kurdular: 5 milyon metrekarelik alana 100 bin bitki dikildi",
+      "url": "https://www.sozcu.com.tr/colleriyle-bilinen-ulkede-tropikal-orman-kurdular-5-milyon-metrekarelik-alana-100-bin-bitki-dikildi-p388528",
+      "tarih": "2026-12-10T14:25:19+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "fc0ebf0a934a",
+      "baslik": "Küresel Karbon Emisyonlarında Yeni Rekor Kırıldı",
+      "ozet": "Paris Anlaşması’nın imzalandığı 2015 yılından bu yana fosil yakıtlardan kaynaklanan emisyonlar azalmadı. Aksine, yeni bir araştırmaya göre, kömür kaynaklı karbondioksit emisyonları %7, gaz kaynaklı emisyonlar ise %10’dan fazla arttı ve fosil yakıtların çıkarılması ve yakılmasında",
+      "url": "https://www.iklimhaber.org/kuresel-karbon-emisyonlarinda-yeni-rekor-kirildi/",
+      "tarih": "2026-12-10T10:31:33+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "ba467637de5d",
+      "baslik": "2027’nin En Sıcak Yıl Olması “Neredeyse Kesin”",
+      "ozet": "Sıcaklık artışının temel nedeni, fosil yakıtların yakılmasına bağlı olarak atmosferdeki sera gazlarının artması. Tropikal Pasifik’te deniz yüzeyi sıcaklıklarının olağanüstü derecede ısınmasıyla ortaya çıkan El Nino da mevcut yüksek küresel ortalama sıcaklıklara katkıda bulunuyor.",
+      "url": "https://www.iklimhaber.org/2027nin-en-sicak-yil-olmasi-neredeyse-kesin/",
+      "tarih": "2026-12-10T10:11:11+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "05702085741f",
+      "baslik": "Sosyal Demokrasi Derneği’nden Doğayı Savunan Üç Kadına İnsan Hakları Onur Ödülü",
+      "ozet": "Sosyal Demokrasi Derneği İnsan Hakları Onur Ödülü’nün Karadeniz, Akdeniz ve Ege’de doğa talanına karşı direnen Aslı Kahraman Eren’e, Esra Işık’a ve Süheyla Doğan’a verildiğini duyurdu. Sosyal Demokrasi Derneği (SDD), her yıl insan hakları, adalet, eşitlik ve demokrasi mücadelesin",
+      "url": "https://www.iklimhaber.org/sosyal-demokrasi-derneginden-dogayi-savunan-uc-kadina-insan-haklari-onur-odulu/",
+      "tarih": "2026-12-10T09:11:02+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "ab2d5f48f749",
+      "baslik": "ÇEVKO Vakfı’ndan ekoIQ’ya Yeşil Nokta Basın Ödülü",
+      "ozet": "ÇEVKO Vakfı, 35. kuruluş yıl dönümü etkinliğinde Yeşil Nokta Sanayi Ödülleri’ni sekizinci kez gerçekleştirdi ve ödül programında; üç kategoride altı proje Yeşil Nokta Sanayi Ödülü’ne, dört proje ise Yeşil Nokta Teşvik Ödülü’ne değer görüldü. Çevre haberlerine öncelik veren, gerid",
+      "url": "https://www.iklimhaber.org/cevko-vakfindan-ekoiqya-yesil-nokta-basin-odulu/",
+      "tarih": "2026-12-10T09:01:57+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "000a6968e151",
       "baslik": "Çin'den sıra dışı ulaşım aracı: Denizin 1 metre üzerinde saatte 180 kilometre hızla ilerleyecek",
@@ -1929,86 +2009,6 @@
       "tarih": "2026-11-17T10:31:52+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "3201a8f3f21d",
-      "baslik": "Uzmanlar Uyarıyor: “Bilim Saldırı Altında”",
-      "ozet": "IPCC’nin etkisini hafifletmeye ve onu devre dışı bırakmaya yönelik kasıtlı bir çabadan bahseden önde gelen bilim insanları, IPCC’yi devre dışı bırakmanın doğayı ve 1,5 derece hedefini riske attığından söz etti. BM Çevre Programı’na (UNEP) göre 1,5 derece sınırının aşılması artık ",
-      "url": "https://www.iklimhaber.org/uzmanlar-uyariyor-bilim-saldiri-altinda/",
-      "tarih": "2026-11-17T08:29:04+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "3deb619c55d6",
-      "baslik": "Boşanacakları konuşuluyordu: Selahattin Paşalı'dan evliliğiyle ilgili açıklama",
-      "ozet": "Boşanacakları konuşuluyordu: Selahattin Paşalı'dan evliliğiyle ilgili açıklama",
-      "url": "https://www.sozcu.com.tr/bosanacaklari-konusuluyordu-selahattin-pasali-dan-evliligiyle-ilgili-aciklama-p382085",
-      "tarih": "2026-11-17T06:58:28+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "368f54182e8b",
-      "baslik": "Yapay Zeka İklim Krizine Dair Bilimsel Gerçekleri Hızla Terk Edebiliyor",
-      "ozet": "Yeni bir rapora göre iklime dair soruların %90’ını doğru yanıtlayan yapay zeka modelleri, kullanıcının itiraz etmesi durumunda ise bilimsel gerçekleri hızla terk ediyor. Bunun altında, “dalkavukluk” olarak bilinen bir tasarım hatası yatıyor.  UNESCO ve University College London’ı",
-      "url": "https://www.iklimhaber.org/yapay-zeka-iklim-krizine-dair-bilimsel-gercekleri-hizla-terk-edebiliyor/",
-      "tarih": "2026-11-17T05:59:38+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "d346f33d59bd",
-      "baslik": "Kırmızı ışık ihlali 2 çocuk babasını hayattan kopardı... Feci kaza kamerada - dikGAZETE.com",
-      "ozet": "Kırmızı ışık ihlali 2 çocuk babasını hayattan kopardı... Feci kaza kamerada dikGAZETE.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTnRuRGZoS0ZQbWxsWm5Ram92aDRXOU5xa1dOZDVpclZTRFNnMGctcHpyczlCakptWUFnRnE5QkNoWndPekdBS1VBWlFvd3AweHRjb0Q5ZF9XdkFReERnSlN0aGtnYWE5c2x6UEVEanVsUHRmNEk3Z0xVTmNKaUM4RWk3TFR4SG43NzlmbzhmQ3NpVmR6X01CSjhHSUtqUTZwSzlmUV9OZ2RJR2JIVGpRQnN0aTlqeDBS?oc=5",
-      "tarih": "2026-11-17T05:54:48+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "c5bb42f9ad42",
-      "baslik": "İklim İnkârcıları Sokağa Çıktı: “Ali Osman Bey Daha Ne Yapsın?”",
-      "ozet": "İklim krizi ve Antalya’da düzenlenen COP31’e karşı yapılan basın açıklamasının arkasında Plandemi Büyük Buluşması Platformu isimli organizasyon ve sosyal medyada komplo teorileriyle ünlenen Ali Osman Önder bulunuyor. Grubun hedefinde iklim değişikliğine karşı mücadele edenler var",
-      "url": "https://www.iklimhaber.org/iklim-inkarcilari-sokaga-cikti-ali-osman-bey-daha-ne-yapsin/",
-      "tarih": "2026-11-17T05:32:10+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "28965ac97b63",
-      "baslik": "İran: Hürmüz Boğazı’nda kural ihlali yapan bir petrol tankeri daha deniz mayınına çarptı - dikGAZETE.com",
-      "ozet": "İran: Hürmüz Boğazı’nda kural ihlali yapan bir petrol tankeri daha deniz mayınına çarptı dikGAZETE.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQemVsS2xScGlTMWZPeFViUU91YlhGZHFDdklIdk1TTUhmOU05LTYwcTQ2OV9FX2hZaFVNSHRyM2RJSXhTZlc3Tmc0WlpTWXVGTEpCVllUVVA3djgyMHhDWFdIZ2RPcmJ6SjA4bzRKVDhFYXF5STBtVDRwNktMdXF2Z21CdmFXZ0Jfek55Q2d1SFBVR1VPQnpYQjQ5aVpHSHF1cjl2YXY0empGZGdXRV85NXFKX2thcUU2cnRfdEtfWlEtMzBWVjEyNV9vNEc?oc=5",
-      "tarih": "2026-11-16T23:08:00+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "bf6d861ce34d",
-      "baslik": "Dağın altındaki yangın yıllardır sönmüyor: Her yıl biraz daha ilerliyor",
-      "ozet": "Dağın altındaki yangın yıllardır sönmüyor: Her yıl biraz daha ilerliyor",
-      "url": "https://www.sozcu.com.tr/dagin-altindaki-yangin-yillardir-sonmuyor-her-yil-biraz-daha-ilerliyor-p382014",
-      "tarih": "2026-11-16T19:14:01+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "d5da2ec9391f",
-      "baslik": "Electrify Türkiye Girişimi Elektrifikasyon Hedefini Desteklemek için Harekete Geçti",
-      "ozet": "Yenilenebilir enerjiye dayalı elektrifikasyon, Türkiye’nin 2053 net sıfır hedefinin omurgasını oluşturuyor. Elektrifikasyon ve yenilenebilir enerjinin birlikte ilerlemesinin önemine dikkat çeken Electrify Türkiye, Milli Enerji 2040’ı esas alarak 35×35 hedefi çerçevesinde güncelle",
-      "url": "https://www.iklimhaber.org/electrify-turkiye-girisimi-elektrifikasyon-hedefini-desteklemek-icin-harekete-gecti/",
-      "tarih": "2026-11-16T14:27:44+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
       "kaynak_turu": "rss"
     }
   ],
@@ -96258,6 +96258,20 @@
       "ozet": "Sakarya'da sebze ve meyve halinde yangın",
       "lat": 40.8085,
       "lng": 30.2804,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-0869370dad0c",
+      "baslik": "Samsun'da Çevre Kanunu'nu ihlal eden kişiye 699 bin TL ceza - Samsun Haber",
+      "konum": "Samsun",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "10.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbHpKWnZlQ3pOakZ3OGFvTXd5bUdDd0h1UDYyYWl4cnhHa05zdG1PejM0Tmo4anR5Z3dibFVBOVFNajN1eXpkdXE4dWs4OXhFWnFYT2VoQlNNY1ZXTkJWcUZfSnZ2NjZJS2dIeXFIYUYybm5NazBJXzdjSWhTTTdnc0pvSGV0THFUWmh5aFp3?oc=5",
+      "ozet": "Samsun'da Çevre Kanunu'nu ihlal eden kişiye 699 bin TL ceza Samsun Haber",
+      "lat": 41.1866,
+      "lng": 36.2829,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
