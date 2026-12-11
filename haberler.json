@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-10T17:32:41.578409+00:00",
+    "guncelleme": "2026-12-11T08:47:19.358788+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6733,
-    "haritaya_eklenen_yeni_kayit": 1,
+    "haritaya_eklenen_yeni_kayit": 0,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,66 @@
     }
   },
   "haberler": [
+    {
+      "id": "4541db26ba28",
+      "baslik": "BM Su Konferansı’nda Milyarlarca Dolarlık Finansman Paketi Duyuruldu: İhtiyaç Her Yıl 1 Trilyon Dolar",
+      "ozet": "Bu hafta Abu Dabi’de düzenlenen Birleşmiş Milletler su konferansında milyarlarca dolarlık yeni finansman taahhüdü toplandı. Birleşik Arap Emirlikleri 43,2 milyar dolarlık paket ile bu taahhütlere öncülük etti. Yetkililer ve çevre STK’ları ise, asıl sınavın bu parayı en çok ihtiya",
+      "url": "https://www.iklimhaber.org/bm-su-konferansinda-milyarlarca-dolarlik-finansman-paketi-duyuruldu-ihtiyac-her-yil-1-trilyon-dolar/",
+      "tarih": "2026-12-11T08:32:12+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "d613f494a1cf",
+      "baslik": "Kilyos sahilini gören şaşkına döndü: Kıyı nohutla kaplandı!",
+      "ozet": "Kilyos sahilini gören şaşkına döndü: Kıyı nohutla kaplandı!",
+      "url": "https://www.sozcu.com.tr/kilyos-sahilinde-sasirtan-manzara-kiyinin-2-kilometresi-nohutla-kaplandi-p388723",
+      "tarih": "2026-12-11T08:18:51+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "e736c857be81",
+      "baslik": "COP31 Hangi Noktalarda Tıkandı?",
+      "ozet": "COP31’in, iklim diplomasisindeki tıkanıklığı ortaya koyduğunu belirten Özgür Gürbüz, müzakere yöntemlerinin yeniden ele alınması gerektiğini söyledi. COP31 Yolu programında Barış Doğru’nun konuğu enerji ve iklim gazetecisi Özgür Gürbüz, COP31’in sonuçlarını ve uluslararası iklim ",
+      "url": "https://www.iklimhaber.org/cop31-hangi-noktalarda-tikandi/",
+      "tarih": "2026-12-11T07:36:21+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "982105c52a0a",
+      "baslik": "İklim İnkarcılığı Sözlüğü-21:”COP31 ve İklim Krizi Siyonist Oyunudur”",
+      "ozet": "Komplo teorisyenlerinin bu iklim inkârcısı paylaşımları da daha öncekiler gibi gerçeklerle uzaktan yakından bağlantılı değil. Amaç İsrail ya da farklı bir ülkeden büyük endüstrilere imtiyazlar vermek, yapay eti zorunlu kılmak değil aksine fosil yakıt endüstrisi gibi iklim krizine",
+      "url": "https://www.iklimhaber.org/iklim-inkarciligi-sozlugu-21cop31-ve-iklim-krizi-siyonist-oyunudur/",
+      "tarih": "2026-12-11T07:27:46+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "d9fa9284200b",
+      "baslik": "Borsa güne düşüşle başladı -11 Aralık 2026",
+      "ozet": "Borsa güne düşüşle başladı -11 Aralık 2026",
+      "url": "https://www.sozcu.com.tr/borsa-gune-dususle-basladi-11-aralik-2026-p388696",
+      "tarih": "2026-12-11T07:12:12+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "b8c1b5e5b536",
+      "baslik": "Carnival’ın çevre ihlalleri pahalıya patladı - 7deniz Haber",
+      "ozet": "Carnival’ın çevre ihlalleri pahalıya patladı 7deniz Haber",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2YmFLbTJWSnlrSXFPa0d4d2ZVemlhZnhYVy1DTnQ3SnNWdlFucmRQOVhKUGo1dU11elN1ekd2TWJ2NnItUkZwX0k5OXhNazlYUnZDLTkwZnowVkRfWVh0MFBmTUlYY3p3bVFReEdKdTdKRElj?oc=5",
+      "tarih": "2026-12-10T22:03:00+00:00",
+      "kaynak": "Google News",
+      "kategori": "Çevre İhlali",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "724875e5315b",
       "baslik": "ABD Başkanı Trump'tan Erdoğan'a övgü: Büyük bir hayranıyım",
@@ -1949,66 +2009,6 @@
       "tarih": "2026-11-17T16:25:39+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "b1ba64c0b340",
-      "baslik": "AB Elektrifikasyon Hedefine Desteğini Açıkladı",
-      "ozet": "AB İklim Komiseri Hoekstra, bloğun, COP31 Başkanlığı’nın elektrifikasyon hedefini desteklediğini söyledi. Zirvenin dün yayımlanan Çerçeve Karar taslak metninin ise dikkati fosil yakıt kaynaklı seragazı emisyonlarında sürdürülebilir azaltım sağlanması gerekliliğinden uzaklaştırdığ",
-      "url": "https://www.iklimhaber.org/ab-elektrifikasyon-hedefine-destegini-acikladi/",
-      "tarih": "2026-11-17T12:37:38+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "67a343b6f97d",
-      "baslik": "COP31 Paylaşımı Yapan Bazı Hesaplara Erişim Engeli Geldi",
-      "ozet": "5651 sayılı kanunun 8/A maddesi kapsamında son 1 haftada 521 X hesabı erişime engellendi. Engellenen hesaplar arasında COP31 ile ilgili paylaşımlar yapan iklim aktivistleri ile çevre örgütleri de bulunuyor. İfade Özgürlüğü Derneği (İFÖD), 5651 sayılı kanunun 8/A maddesi kapsamınd",
-      "url": "https://www.iklimhaber.org/cop31-paylasimi-yapan-bazi-hesaplara-erisim-engeli-geldi/",
-      "tarih": "2026-11-17T12:16:43+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "f6dc865e32a4",
-      "baslik": "COP31’in Elektrifikasyon Hedefinde Neden “Yenilenebilir” İfadesi Belirtilmeli?",
-      "ozet": "Yeni bir çalışmaya göre, yenilenebilir enerji olmadan elektrifikasyon hedefine ulaşmak, yüzyılın ortasına kadar küresel ısınmaya en az 0,1 derece ekleyebilir. Bu ilave ısınma, iklim etkilerini şiddetlendirecek ve iklim devrilme noktalarının aşılması riskini artıracak. COP31 Başka",
-      "url": "https://www.iklimhaber.org/cop31in-elektrifikasyon-hedefinde-neden-yenilenebilir-ifadesi-belirtilmeli/",
-      "tarih": "2026-11-17T11:59:22+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "2479c35670f0",
-      "baslik": "705 liralık borç tüm mahalleyi etkiledi: Ev sahipleri kiracı oldu",
-      "ozet": "705 liralık borç tüm mahalleyi etkiledi: Ev sahipleri kiracı oldu",
-      "url": "https://www.sozcu.com.tr/705-liralik-borc-tum-mahalleyi-etkiledi-ev-sahipleri-kiraci-oldu-p382153",
-      "tarih": "2026-11-17T10:53:53+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "74597caada8d",
-      "baslik": "Palamut umuduyla denize açıldı, milyoner olarak geri döndü",
-      "ozet": "Palamut umuduyla denize açıldı, milyoner olarak geri döndü",
-      "url": "https://www.sozcu.com.tr/palamut-umuduyla-denize-acildi-milyoner-olarak-geri-dondu-p382135",
-      "tarih": "2026-11-17T10:39:12+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "77ec7902919d",
-      "baslik": "Cemre Baysel ile Emirhan Topçu'dan aşk ilanı: İlk paylaşım geldi",
-      "ozet": "Cemre Baysel ile Emirhan Topçu'dan aşk ilanı: İlk paylaşım geldi",
-      "url": "https://www.sozcu.com.tr/cemre-baysel-ile-emirhan-topcu-dan-ask-ilani-ilk-paylasim-geldi-p382127",
-      "tarih": "2026-11-17T10:31:52+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
       "kaynak_turu": "rss"
     }
   ],
