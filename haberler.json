@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-11T08:47:19.358788+00:00",
+    "guncelleme": "2026-12-12T02:01:30.369901+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6733,
-    "haritaya_eklenen_yeni_kayit": 0,
+    "harita_kayit_sayisi": 6734,
+    "haritaya_eklenen_yeni_kayit": 1,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,36 @@
     }
   },
   "haberler": [
+    {
+      "id": "9ffa3f642eda",
+      "baslik": "Okullarda güvenlik tedbirleri artırılacak! Yeni düzenleme Resmi Gazete'de",
+      "ozet": "Okullarda güvenlik tedbirleri artırılacak! Yeni düzenleme Resmi Gazete'de",
+      "url": "https://www.sozcu.com.tr/okullarda-guvenlik-tedbirleri-artirilacak-yeni-duzenleme-resmi-gazetede-p388890",
+      "tarih": "2026-12-11T23:32:26+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "9c68f7d7a8ec",
+      "baslik": "Beşiktaş'ta Trossard ve Ndidi'nin son durumu belli oldu! Kulüp resmen açıkladı",
+      "ozet": "Beşiktaş'ta Trossard ve Ndidi'nin son durumu belli oldu! Kulüp resmen açıkladı",
+      "url": "https://www.sozcu.com.tr/besiktas-ta-trossard-ve-ndidi-nin-son-durumu-belli-oldu-kulup-resmen-acikladi-p388879",
+      "tarih": "2026-12-11T20:03:59+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "60c72a25900b",
+      "baslik": "“Antalya COP’u Varılamamış Uzlaşmaların Hesaplaşma Sahnesi Oldu”",
+      "ozet": "Antalya COP’unun geçmiş zirvelerin birikmiş yükü, ulaşılamamış sonuçları ve varılamamış uzlaşmaları için bir hesaplaşma sahnesine dönüştüğünü belirten Marmara Üniversitesi Siyaset Bilimi ve Uluslararası İlişkiler Bölümü Öğretim Üyesi Prof. Dr. Semra Cerit Mazlum’a göre; Arap Grub",
+      "url": "https://www.iklimhaber.org/antalya-copu-varilamamis-uzlasmalarin-hesaplasma-sahnesi-oldu/",
+      "tarih": "2026-12-11T09:17:48+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "4541db26ba28",
       "baslik": "BM Su Konferansı’nda Milyarlarca Dolarlık Finansman Paketi Duyuruldu: İhtiyaç Her Yıl 1 Trilyon Dolar",
@@ -1979,36 +2009,6 @@
       "tarih": "2026-11-17T20:10:32+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "49844fb0e6f0",
-      "baslik": "6 bin panel yerleştirip 25 yıl boyunca ormanı susuz bıraktılar",
-      "ozet": "6 bin panel yerleştirip 25 yıl boyunca ormanı susuz bıraktılar",
-      "url": "https://www.sozcu.com.tr/6-bin-panel-yerlestirip-25-yil-boyunca-ormani-susuz-biraktilar-p382276",
-      "tarih": "2026-11-17T19:46:36+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "402ef0047a96",
-      "baslik": "Cinsel hayatını anlatarak gündem olmuştu: İddialı pozlar verdi",
-      "ozet": "Cinsel hayatını anlatarak gündem olmuştu: İddialı pozlar verdi",
-      "url": "https://www.sozcu.com.tr/cinsel-hayatini-anlatarak-gundem-olmustu-iddiali-pozlar-verdi-p382260",
-      "tarih": "2026-11-17T18:09:34+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "f89481516017",
-      "baslik": "Türkiye “Günün Fosili Mansiyon Ödülü”nü Aldı",
-      "ozet": "COP31’in ev sahipliğini ve Başkanlığını üstlenen Türkiye, zirvede İklim Eylem Ağı tarafından verilen “Günün Fosili Mansiyon Ödülü”nü aldı. COP31 Başkanı Türkiye, COP31 Başkanı Murat Kurum’un Belem-Antalya Mekanizması’na ilişkin sözleri nedeniyle “Günün Fosili Mansiyon Ödülü”ne la",
-      "url": "https://www.iklimhaber.org/turkiye-gunun-fosili-mansiyon-odulunu-aldi/",
-      "tarih": "2026-11-17T16:25:39+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
       "kaynak_turu": "rss"
     }
   ],
@@ -96272,6 +96272,20 @@
       "ozet": "Samsun'da Çevre Kanunu'nu ihlal eden kişiye 699 bin TL ceza Samsun Haber",
       "lat": 41.1866,
       "lng": 36.2829,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-60c72a25900b",
+      "baslik": "“Antalya COP’u Varılamamış Uzlaşmaların Hesaplaşma Sahnesi Oldu”",
+      "konum": "Antalya",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "12.12.2026",
+      "url": "https://www.iklimhaber.org/antalya-copu-varilamamis-uzlasmalarin-hesaplasma-sahnesi-oldu/",
+      "ozet": "Antalya COP’unun geçmiş zirvelerin birikmiş yükü, ulaşılamamış sonuçları ve varılamamış uzlaşmaları için bir hesaplaşma sahnesine dönüştüğünü belirten Marmara Üniversitesi Siyaset Bilimi ve Uluslararası İlişkiler Bölümü Öğretim Üyesi Prof. Dr. Semra Cerit Mazlum’a göre; Arap Grub",
+      "lat": 36.8952,
+      "lng": 30.7364,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
