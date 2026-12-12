@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-12T02:01:30.369901+00:00",
+    "guncelleme": "2026-12-12T17:35:21.270950+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6734,
-    "haritaya_eklenen_yeni_kayit": 1,
+    "harita_kayit_sayisi": 6736,
+    "haritaya_eklenen_yeni_kayit": 2,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -96286,6 +96286,34 @@
       "ozet": "Antalya COP’unun geçmiş zirvelerin birikmiş yükü, ulaşılamamış sonuçları ve varılamamış uzlaşmaları için bir hesaplaşma sahnesine dönüştüğünü belirten Marmara Üniversitesi Siyaset Bilimi ve Uluslararası İlişkiler Bölümü Öğretim Üyesi Prof. Dr. Semra Cerit Mazlum’a göre; Arap Grub",
       "lat": 36.8952,
       "lng": 30.7364,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-a9daf38c0d0f",
+      "baslik": "Antalya'nın Kaş ilçesinde orman yangını çıktı - Patronlar Dünyası",
+      "konum": "Antalya",
+      "kategori": "İklim Olayları",
+      "siddet": "Takip Ediliyor",
+      "tarih": "12.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQzVUb3JjOUEta1Z0OFZiVnZwRWZ1T016RTVSQUVoUnpKOEpwbF9hZ05FdVZxX0hVUlBxc2FrZjBrZnhZcXV0UkRTdF9YbXFWUmJkWllxUzQ4d1F6ZkxVbnJKckNsNVRoaWVtYzJBY1ZMbXhPTnBhTDBDRlY2NWd3c3hyRkQzSVBqTUJqUWNR?oc=5",
+      "ozet": "Antalya'nın Kaş ilçesinde orman yangını çıktı Patronlar Dünyası",
+      "lat": 36.8177,
+      "lng": 30.7061,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-2799a6f7b808",
+      "baslik": "Aydın Kuyucak'ta orman yangını rüzgarla büyüyor, dağlık ve sarp arazi şartları müdahaleyi zorlaştırıyor - Patronlar Dünyası",
+      "konum": "Aydın",
+      "kategori": "İklim Olayları",
+      "siddet": "Takip Ediliyor",
+      "tarih": "12.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNmtxM1ZqU3RSYzZGRW5aWjRKUlYzMlM5Q0JtcnRhbHNmYnVyOEFCeHh6TW9Nb096ZXJidFRxVnBiM3k2cEF1dTBnVXdBNC15b2VXSmhDUTNFNTFXYUt3SzFTODJxWER0Y1VVTTZFa0VNSmRoMjA4SlpxOVBQdXREZTc4cEVEMUs4NTJyWlQwbWRpRGlTa2ZkaTRjWUZUM0RLVTMzWFNMajFBczIyb3ZaTE1VbF9ERV94Rld0Y2VWLXc4cWN6d290cGVmUUt1Mjg?oc=5",
+      "ozet": "Aydın Kuyucak'ta orman yangını rüzgarla büyüyor, dağlık ve sarp arazi şartları müdahaleyi zorlaştırıyor Patronlar Dünyası",
+      "lat": 37.7554,
+      "lng": 27.7516,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }

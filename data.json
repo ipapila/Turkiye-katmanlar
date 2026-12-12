@@ -122497,5 +122497,43 @@
     "kaynak": "İklim Haber",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://www.iklimhaber.org/antalya-copu-varilamamis-uzlasmalarin-hesaplasma-sahnesi-oldu/"
+  },
+  {
+    "id": "tarayici-a9daf38c0d0f",
+    "tip": "İklim Olayları",
+    "ad": "Antalya'nın Kaş ilçesinde orman yangını çıktı - Patronlar Dünyası",
+    "il": "Antalya",
+    "ilce": "",
+    "aciklama": "Antalya'nın Kaş ilçesinde orman yangını çıktı Patronlar Dünyası",
+    "koordinatlar": {
+      "lat": 36.8177,
+      "lng": 30.7061
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "12.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQzVUb3JjOUEta1Z0OFZiVnZwRWZ1T016RTVSQUVoUnpKOEpwbF9hZ05FdVZxX0hVUlBxc2FrZjBrZnhZcXV0UkRTdF9YbXFWUmJkWllxUzQ4d1F6ZkxVbnJKckNsNVRoaWVtYzJBY1ZMbXhPTnBhTDBDRlY2NWd3c3hyRkQzSVBqTUJqUWNR?oc=5"
+  },
+  {
+    "id": "tarayici-2799a6f7b808",
+    "tip": "İklim Olayları",
+    "ad": "Aydın Kuyucak'ta orman yangını rüzgarla büyüyor, dağlık ve sarp arazi şartları müdahaleyi zorlaştırıyor - Patronlar Dünyası",
+    "il": "Aydın",
+    "ilce": "",
+    "aciklama": "Aydın Kuyucak'ta orman yangını rüzgarla büyüyor, dağlık ve sarp arazi şartları müdahaleyi zorlaştırıyor Patronlar Dünyası",
+    "koordinatlar": {
+      "lat": 37.7554,
+      "lng": 27.7516
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "12.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNmtxM1ZqU3RSYzZGRW5aWjRKUlYzMlM5Q0JtcnRhbHNmYnVyOEFCeHh6TW9Nb096ZXJidFRxVnBiM3k2cEF1dTBnVXdBNC15b2VXSmhDUTNFNTFXYUt3SzFTODJxWER0Y1VVTTZFa0VNSmRoMjA4SlpxOVBQdXREZTc4cEVEMUs4NTJyWlQwbWRpRGlTa2ZkaTRjWUZUM0RLVTMzWFNMajFBczIyb3ZaTE1VbF9ERV94Rld0Y2VWLXc4cWN6d290cGVmUUt1Mjg?oc=5"
   }
 ]
