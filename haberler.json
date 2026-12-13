@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-12T17:35:21.270950+00:00",
+    "guncelleme": "2026-12-13T07:14:29.746681+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6736,
-    "haritaya_eklenen_yeni_kayit": 2,
+    "haritaya_eklenen_yeni_kayit": 0,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,36 @@
     }
   },
   "haberler": [
+    {
+      "id": "fe1fc2c47dc6",
+      "baslik": "Piyasa uzmanları açıkladı: Altında kalıcı yükselişin şifreleri belli oldu",
+      "ozet": "Piyasa uzmanları açıkladı: Altında kalıcı yükselişin şifreleri belli oldu",
+      "url": "https://www.sozcu.com.tr/piyasa-uzmanlari-acikladi-altinda-kalici-yukselisin-sifreleri-belli-oldu-p389153",
+      "tarih": "2026-12-13T07:02:42+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "ac2ce1ebf9fc",
+      "baslik": "42 yıllık baraj üretimiyle rekor kırdı: İki ülkeyi besliyor",
+      "ozet": "42 yıllık baraj üretimiyle rekor kırdı: İki ülkeyi besliyor",
+      "url": "https://www.sozcu.com.tr/42-yillik-baraj-uretimiyle-rekor-kirdi-iki-ulkeyi-besliyor-p389156",
+      "tarih": "2026-12-13T06:44:30+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "5905dcfa5a8a",
+      "baslik": "Farka rağmen performansı çıldırttı: Galatasaray'da büyük hayal kırıklığı",
+      "ozet": "Farka rağmen performansı çıldırttı: Galatasaray'da büyük hayal kırıklığı",
+      "url": "https://www.sozcu.com.tr/farka-ragmen-performansi-cildirtti-galatasaray-da-buyuk-hayal-kirikligi-p389145",
+      "tarih": "2026-12-13T06:12:31+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "9ffa3f642eda",
       "baslik": "Okullarda güvenlik tedbirleri artırılacak! Yeni düzenleme Resmi Gazete'de",
@@ -1977,36 +2007,6 @@
       "ozet": "Benzinli araçlarda motorun performansını etkileyen parça belli oldu",
       "url": "https://www.sozcu.com.tr/benzinli-araclarda-motorun-performansini-etkileyen-parca-belli-oldu-p382421",
       "tarih": "2026-11-18T08:36:40+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "e53f67688e3f",
-      "baslik": "Çevre izni olmadan faaliyet gösteren inşaat projelerine 600 milyon VND'ye kadar para cezası uygulanacak. - Vietnam.vn",
-      "ozet": "Çevre izni olmadan faaliyet gösteren inşaat projelerine 600 milyon VND'ye kadar para cezası uygulanacak. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORDJGYVc0cS1MWWUwLU1aNmtFdlBvTUNaVnFrU0VuSDNobkhTUTdkdDd4b2ZiazFiX1hRaWNUMXZxLW5QcmxSaVcwREYyU0J2V3diZ241SFlJZlprLWUwWEtoQTdCN0NHOE5kU2l0ZXBKRmIzME1ZV1dBLVEtdC1fd21Cak5xd3d5NEJqTk5KWDV0bGtfaDd5ekFka0VtNUFmbVRnbw?oc=5",
-      "tarih": "2026-11-18T08:22:08+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "b8782c91b079",
-      "baslik": "Trump’ın Yenilgisi İklim İnkârcıları için Sonun Başlangıcı Olabilir mi?",
-      "ozet": "İklim inkarcılığı ve iklim karşıtı politikalarıyla da bilinen ABD Başkanı Donald Trump, ara seçimlerde büyük darbe aldı. Connecticut Üniversitesi’nden Dr. Okşan Bayülgen, seçim sonuçlarının, iklim karşıtı politikalar için “sonun başlangıcı” olabileceğini söylüyor. ABDli siyasetçi",
-      "url": "https://www.iklimhaber.org/trumpin-yenilgisi-iklim-inkarcilari-icin-sonun-baslangici-olabilir-mi/",
-      "tarih": "2026-11-18T06:51:48+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "62d6cd45939c",
-      "baslik": "Brezilyalı şarkıcıdan olay olacak cinsel deneyim açıklaması",
-      "ozet": "Brezilyalı şarkıcıdan olay olacak cinsel deneyim açıklaması",
-      "url": "https://www.sozcu.com.tr/brezilyali-sarkicidan-olay-olacak-cinsel-deneyim-aciklamasi-p382280",
-      "tarih": "2026-11-17T20:10:32+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
