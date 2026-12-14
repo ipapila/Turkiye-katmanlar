@@ -1,6 +1,6 @@
 {
   "meta": {
-    "guncelleme": "2026-12-13T07:14:29.746681+00:00",
+    "guncelleme": "2026-12-14T00:22:44.983041+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6736,
     "haritaya_eklenen_yeni_kayit": 0,
@@ -11,6 +11,36 @@
     }
   },
   "haberler": [
+    {
+      "id": "177f4ff0e953",
+      "baslik": "Erdoğan G20 Zirvesi için Miami'ye geldi",
+      "ozet": "Erdoğan G20 Zirvesi için Miami'ye geldi",
+      "url": "https://www.sozcu.com.tr/erdogan-g20-zirvesi-icin-miamiye-geldi-p389355",
+      "tarih": "2026-12-13T22:49:15+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "89dd13dfbccb",
+      "baslik": "Emekli öğretmen, karavanda çıkan yangında hayatını kaybetti",
+      "ozet": "Emekli öğretmen, karavanda çıkan yangında hayatını kaybetti",
+      "url": "https://www.sozcu.com.tr/karavan-yangininda-emekli-ogretmen-hayatini-kaybetti-p389344",
+      "tarih": "2026-12-13T21:57:52+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "81d7fb3bb961",
+      "baslik": "Manchester United deplasmanda kayıp! Dibe demir attı",
+      "ozet": "Manchester United deplasmanda kayıp! Dibe demir attı",
+      "url": "https://www.sozcu.com.tr/manchester-united-deplasmanda-kayip-dibe-demir-atti-p389343",
+      "tarih": "2026-12-13T21:08:54+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "fe1fc2c47dc6",
       "baslik": "Piyasa uzmanları açıkladı: Altında kalıcı yükselişin şifreleri belli oldu",
@@ -1977,36 +2007,6 @@
       "ozet": "Sokak ortasında 'yasak aşk' kavgası: 3 kız kardeş tarafından öldüresiye dövüldü",
       "url": "https://www.sozcu.com.tr/sokak-ortasinda-dehset-3-kiz-kardes-tarafindan-olduresiye-dovuldu-p382441",
       "tarih": "2026-11-18T10:13:25+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "aee5f1a165d0",
-      "baslik": "Elektrifikasyon Hedefine Destek Veren Ülke Sayısı 75’i Buldu",
-      "ozet": "Ülkeler arasında Almanya, İngiltere, Norveç, Güney Kore, İspanya, Japonya, Danimarka, Kanada ve Kırgızistan yer alıyor. Ayrıca, AB Komisyonu da AB’nin söz konusu hedefi onayladığını bildirdi. COP31 Müzakereler Başkanı Avustralya da 35×35 elektrifikasyon taahhüdünün “ilk imzacılar",
-      "url": "https://www.iklimhaber.org/elektrifikasyon-hedefine-destek-veren-ulke-sayisi-75i-buldu/",
-      "tarih": "2026-11-18T09:47:07+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "091afcf7944d",
-      "baslik": "Dizi ve Filmler İklim Krizine Çözümler Olmadan Yer Veriyor",
-      "ozet": "35 binden fazla senaryoyu inceleyen yeni bir araştırma, iklim krizinin filmlerde ve televizyon yapımlarında daha görünür hale geldiğini, ancak sistemsel çözümlere bireysel eylemlere göre nadiren yer verildiğinin de altını çiziyor. İklim değişikliği ve nedenleri film ve televizyon",
-      "url": "https://www.iklimhaber.org/dizi-ve-filmler-iklim-krizine-cozumler-olmadan-yer-veriyor/",
-      "tarih": "2026-11-18T09:45:00+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "e250ec0e3d7c",
-      "baslik": "Benzinli araçlarda motorun performansını etkileyen parça belli oldu",
-      "ozet": "Benzinli araçlarda motorun performansını etkileyen parça belli oldu",
-      "url": "https://www.sozcu.com.tr/benzinli-araclarda-motorun-performansini-etkileyen-parca-belli-oldu-p382421",
-      "tarih": "2026-11-18T08:36:40+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
