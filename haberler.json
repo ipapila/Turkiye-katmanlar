@@ -1,6 +1,6 @@
 {
   "meta": {
-    "guncelleme": "2026-12-14T00:22:44.983041+00:00",
+    "guncelleme": "2026-12-14T18:17:10.524314+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6736,
     "haritaya_eklenen_yeni_kayit": 0,
@@ -11,6 +11,106 @@
     }
   },
   "haberler": [
+    {
+      "id": "6f4b72eba786",
+      "baslik": "Miami'de kritik G20 Zirvesi başladı! Cumhurbaşkanı Erdoğan ile Trump bir araya gelecek",
+      "ozet": "Miami'de kritik G20 Zirvesi başladı! Cumhurbaşkanı Erdoğan ile Trump bir araya gelecek",
+      "url": "https://www.sozcu.com.tr/miami-g-20-zirvesi-14-aralik-2026-p389609",
+      "tarih": "2026-12-14T18:05:59+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "8c6b0120adb8",
+      "baslik": "Bakan Kurum açıkladı: Deprem bölgesinde indirimli ödeme için süre uzatılıyor",
+      "ozet": "Bakan Kurum açıkladı: Deprem bölgesinde indirimli ödeme için süre uzatılıyor",
+      "url": "https://www.sozcu.com.tr/murat-kurum-tbmm-butce-gorusmelerinde-konustu-p389623",
+      "tarih": "2026-12-14T17:54:08+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "c5837cc3e8df",
+      "baslik": "Cumhurbaşkanı Erdoğan, Azerbaycan lideri Aliyev ile Ermenistan Başbakanı Paşinyan’ın sohbetine böyle katıldı",
+      "ozet": "Cumhurbaşkanı Erdoğan, Azerbaycan lideri Aliyev ile Ermenistan Başbakanı Paşinyan’ın sohbetine böyle katıldı",
+      "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-azerbaycan-lideri-aliyev-ile-ermenistan-basbakani-pasinyan-in-sohbetine-boyle-p389624",
+      "tarih": "2026-12-14T17:35:51+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "f2b3299f2008",
+      "baslik": "Doğaya bırakılan 23 pekari bir haftada ormanın kaderini değiştirdi",
+      "ozet": "Doğaya bırakılan 23 pekari bir haftada ormanın kaderini değiştirdi",
+      "url": "https://www.sozcu.com.tr/dogaya-birakilan-23-pekari-bir-haftada-ormanin-kaderini-degistirdi-p389608",
+      "tarih": "2026-12-14T15:43:52+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "487b4c630d50",
+      "baslik": "Rooney'den Manchester United'a sert eleştiri",
+      "ozet": "Rooney'den Manchester United'a sert eleştiri",
+      "url": "https://www.sozcu.com.tr/rooneyden-manchester-uniteda-sert-elestiri-p389606",
+      "tarih": "2026-12-14T15:26:24+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "72bf2894c9cd",
+      "baslik": "21 kilometrelik otoyolun 18 kilometresini yerin altına inşa ettiler",
+      "ozet": "21 kilometrelik otoyolun 18 kilometresini yerin altına inşa ettiler",
+      "url": "https://www.sozcu.com.tr/21-kilometrelik-otoyolun-18-kilometresini-yerin-altina-insa-ettiler-p389599",
+      "tarih": "2026-12-14T14:46:55+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "cdaea3c1da85",
+      "baslik": "Prof. Dr. Kurnaz: “Sıcaklık Rekoru Bambaşka Bir Seviyeye Taşındı”",
+      "ozet": "Prof. Dr. Levent Kurnaz, geçen ay küresel ortalama sıcaklığın sanayi öncesi döneme göre 2,05 derece yukarıya çıkmasıyla sadece rekor kırılmadığını, aynı zamanda sıcaklık rekorunun bambaşka bir seviyeye taşındığını söyledi: “İklim modellerinin ortalaması ilk 2 derecelik ayı 2030’l",
+      "url": "https://www.iklimhaber.org/prof-dr-kurnaz-sicaklik-rekoru-bambaska-bir-seviyeye-tasindi/",
+      "tarih": "2026-12-14T10:22:30+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "362886242ea7",
+      "baslik": "COP31’deki Başarısızlığa Rağmen Yenilenebilir Enerji Yatırımları Hızla Artıyor",
+      "ozet": "Asya genelinde güneş enerjisi talebinin hızla artmasıyla yenilenebilir enerji kaynakları küresel elektrik üretiminde kömürü geride bıraktı. Ancak yaşlanan elektrik şebekeleri ve yetersiz depolama kapasitesi gibi sıkıntılar bu büyümeyi kısıtlamaya devam ediyor. Son BM iklim zirves",
+      "url": "https://www.iklimhaber.org/cop31deki-basarisizliga-ragmen-yenilenebilir-enerji-yatirimlari-hizla-artiyor/",
+      "tarih": "2026-12-14T09:51:20+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "2d0e11c4a16e",
+      "baslik": "İklim İnkârcılığı Sözlüğü-22: COP31’de Güçlü Karar Çıkmamasından AB mi Sorumlu?",
+      "ozet": "AB Türkiye’nin elektrifikasyon hedefine karşı çıkmazken, karar metninde fosil yakıtlardan çıkış için bir plan ortaya konmamasına itiraz etti. AB’nin bu çerçevede iklim hareketinin kahramanı olduğu söylenebilir mi? Bu sorunun cevabı “hayır”. AB uyum finansmanı için verdiği sözleri",
+      "url": "https://www.iklimhaber.org/iklim-inkarciligi-sozlugu-22-cop31de-guclu-karar-cikmamasindan-ab-mi-sorumlu/",
+      "tarih": "2026-12-14T07:38:10+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "59459a99d374",
+      "baslik": "Kömürün Kalbinden Kültürün Merkezine: Katowice’nin Silezya Müzesi ile Dönüşüm Hikayesi",
+      "ozet": "Kömürle özdeşleşen Polonya’nın geçmişinde yaklaşık iki asır boyunca faaliyette kalan Katowice Madeni bugün ülkenin en önemli kültür duraklarından biri. Maden sahasından hayat bulan Silezya Müzesi’nin çağdaş bir agora işlevi gördüğünü aktaran Polonya Kültür Merkezi Direktörü Rados",
+      "url": "https://www.iklimhaber.org/komurun-kalbinden-kulturun-merkezine-katowicenin-silezya-muzesi-ile-donusum-hikayesi/",
+      "tarih": "2026-12-14T06:48:03+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "177f4ff0e953",
       "baslik": "Erdoğan G20 Zirvesi için Miami'ye geldi",
@@ -1909,106 +2009,6 @@
       "tarih": "2026-11-19T08:00:00+00:00",
       "kaynak": "Google News",
       "kategori": "Kamulaştırma",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "1fd96b431c84",
-      "baslik": "Bankacılık devinden iki senaryo geldi: Altında yükseliş ne zaman başlayacak?",
-      "ozet": "Bankacılık devinden iki senaryo geldi: Altında yükseliş ne zaman başlayacak?",
-      "url": "https://www.sozcu.com.tr/bankacilik-devinden-iki-senaryo-geldi-altinda-yukselis-ne-zaman-baslayacak-p382680",
-      "tarih": "2026-11-19T07:36:01+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "c6e641738240",
-      "baslik": "COP31 Başkanlığı: “Kaydettiğimiz İlerleme bir Anlaşmaya Dönüşmeli”",
-      "ozet": "Tüm Taraflara açık gayriresmi toplantı, COP31 gündemi genelinde ortak payda oluşturmak amacıyla bakanları tek bir görüşmede bir araya getirdi. COP31 Başkanlığı, müzakerelerin son günlerinde kaydedilen ilerlemeyi anlaşmaya dönüştürmeleri için Taraflara çağrıda bulundu. COP31 son g",
-      "url": "https://www.iklimhaber.org/cop31-baskanligi-kaydettigimiz-ilerleme-bir-anlasmaya-donusmeli/",
-      "tarih": "2026-11-19T06:30:30+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "b2b2ed55613c",
-      "baslik": "Cennet gibi adada yaşam kabusa döndü: Denizin ortasında susuz kaldılar",
-      "ozet": "Cennet gibi adada yaşam kabusa döndü: Denizin ortasında susuz kaldılar",
-      "url": "https://www.sozcu.com.tr/cennet-gibi-adada-yasam-kabusa-dondu-denizin-ortasinda-susuz-kaldilar-p382555",
-      "tarih": "2026-11-18T18:52:55+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "e5bf32c8d716",
-      "baslik": "Hükümet, çevre koruma alanındaki ihlaller için idari cezalar düzenlemektedir. - Vietnam.vn",
-      "ozet": "Hükümet, çevre koruma alanındaki ihlaller için idari cezalar düzenlemektedir. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa3JRdU9mMnNBU2hMd2pzZTRRZDNCNVh1MU56bjZyUHpRaE5NamNzVE50bkRxcm5adGZKZ2RRSjdBdUdDSU56MlpFU1NINjJsSXU5SnJtd3VpRXVUZTBhVG1OY2h3Q25jNnNaMGFvTC16cE5iLWRtdzRNV2lOQlJWb2x6bFBpT211cnpQOW5oY0Z1NEpYb2VEWF91OGFrUEpyU0tqZFBRcEZHNGc?oc=5",
-      "tarih": "2026-11-18T17:52:31+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "451100519cfa",
-      "baslik": "Kolombiya’nın Eski Çevre Bakanı: COP31 Hedeflerden Ziyade Mekanizmaları Korumayı Amaçlıyor",
-      "ozet": "Bu yılki Santa Marta konferansından sorumlu Kolombiyalı eski bakan Torres, COP31’in temel amacının gerçek bir ilerleme kaydetmekten ziyade BM iklim müzakere mekanizmalarını korumak gibi göründüğü konusunda uyardı. Kolombiya’nın eski Çevre ve Sürdürülebilir Kalkınma Bakanı Irene V",
-      "url": "https://www.iklimhaber.org/kolombiyanin-eski-cevre-bakani-cop31-hedeflerden-ziyade-mekanizmalari-korumayi-amacliyor/",
-      "tarih": "2026-11-18T11:42:29+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "60a69357d865",
-      "baslik": "Çağatay Ulusoy sevgilisi Aslıhan Malbora ile akşam yemeğinde görüntülendi",
-      "ozet": "Çağatay Ulusoy sevgilisi Aslıhan Malbora ile akşam yemeğinde görüntülendi",
-      "url": "https://www.sozcu.com.tr/cagatay-ulusoy-sevgilisi-aslihan-malbora-ile-aksam-yemeginde-goruntulendi-p382465",
-      "tarih": "2026-11-18T10:48:07+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "100ba4b6bb0c",
-      "baslik": "Arda Güler'in geleceği belli oldu: Real Madrid resmen açıkladı",
-      "ozet": "Arda Güler'in geleceği belli oldu: Real Madrid resmen açıkladı",
-      "url": "https://www.sozcu.com.tr/arda-gulerin-gelecegi-belli-oldu-real-madrid-resmen-acikladi-p382464",
-      "tarih": "2026-11-18T10:48:01+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "c60aa3f5e1a4",
-      "baslik": "Borsa günün ilk yarısında pozitif seyretti -18 Kasım 2026",
-      "ozet": "Borsa günün ilk yarısında pozitif seyretti -18 Kasım 2026",
-      "url": "https://www.sozcu.com.tr/borsa-gunun-ilk-yarisinda-pozitif-seyretti-18-kasim-2026-p382460",
-      "tarih": "2026-11-18T10:40:25+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "9b7d56ed156b",
-      "baslik": "Cumhurbaşkanı Erdoğan emekli aylığı düzenlemesi için ilk kez tarih verdi",
-      "ozet": "Cumhurbaşkanı Erdoğan emekli aylığı düzenlemesi için ilk kez tarih verdi",
-      "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-emekli-duzenlemesi-icin-tarih-verdi-p382451",
-      "tarih": "2026-11-18T10:22:11+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "7b7dff3e879b",
-      "baslik": "Sokak ortasında 'yasak aşk' kavgası: 3 kız kardeş tarafından öldüresiye dövüldü",
-      "ozet": "Sokak ortasında 'yasak aşk' kavgası: 3 kız kardeş tarafından öldüresiye dövüldü",
-      "url": "https://www.sozcu.com.tr/sokak-ortasinda-dehset-3-kiz-kardes-tarafindan-olduresiye-dovuldu-p382441",
-      "tarih": "2026-11-18T10:13:25+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
       "kaynak_turu": "rss"
     }
   ],
