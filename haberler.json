@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-14T18:17:10.524314+00:00",
+    "guncelleme": "2026-12-15T22:27:36.819630+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6736,
-    "haritaya_eklenen_yeni_kayit": 0,
+    "harita_kayit_sayisi": 6740,
+    "haritaya_eklenen_yeni_kayit": 4,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,86 @@
     }
   },
   "haberler": [
+    {
+      "id": "47a0dce50c18",
+      "baslik": "İran’dan ABD’ye abluka resti",
+      "ozet": "İran’dan ABD’ye abluka resti",
+      "url": "https://www.sozcu.com.tr/iran-dan-abd-ye-abluka-resti-p389952",
+      "tarih": "2026-12-15T21:42:55+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "5080f591ffcd",
+      "baslik": "Konya'da restoranda doğal gaz faciası! 26 kişi hastaneye kaldırıldı",
+      "ozet": "Konya'da restoranda doğal gaz faciası! 26 kişi hastaneye kaldırıldı",
+      "url": "https://www.sozcu.com.tr/konya-da-dogal-gaz-faciasi-p389948",
+      "tarih": "2026-12-15T21:31:09+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "001823f27add",
+      "baslik": "Doğada rastlamak neredeyse imkansız: Ormanın gizemli kedisi kameraya yakalandı",
+      "ozet": "Doğada rastlamak neredeyse imkansız: Ormanın gizemli kedisi kameraya yakalandı",
+      "url": "https://www.sozcu.com.tr/dogada-rastlamak-neredeyse-imkansiz-ormanin-gizemli-kedisi-kameraya-yakalandi-p389939",
+      "tarih": "2026-12-15T20:40:07+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "98a6b0a53b0c",
+      "baslik": "Dünyanın en yüksek barajı hizmete girdi: 3,26 milyon haneye elektrik sağlayacak",
+      "ozet": "Dünyanın en yüksek barajı hizmete girdi: 3,26 milyon haneye elektrik sağlayacak",
+      "url": "https://www.sozcu.com.tr/dunyanin-en-yuksek-baraji-hizmete-girdi-3-26-milyon-haneye-elektrik-saglayacak-p389929",
+      "tarih": "2026-12-15T19:46:47+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "c179ecedb956",
+      "baslik": "G20’de Merz’den İklim Çağrısı, Trump’tan Petrol Mesajı",
+      "ozet": "Antalya’daki iklim zirvesinin ardından gözler bu kez G20 Zirvesi için Miami’ye çevrildi. Almanya Federal Şansölyesi Friedric Merz, küresel ısınmayla mücadelede uluslararası işbirliğinin sürdürülmesi çağrısı yaparken, ABD Başkanı Trump petrol rafinerileri ve fosil yakıtlar üzerind",
+      "url": "https://www.iklimhaber.org/g20de-merzden-iklim-cagrisi-trumptan-petrol-mesaji/",
+      "tarih": "2026-12-15T11:20:18+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "e90ea2f270db",
+      "baslik": "Elektrifikasyon Hedefini Hangi Politikalarla Desteklemek Gerekiyor?",
+      "ozet": "Türkiye’nin ev sahipliği yaptığı COP31, tarafların Çerçeve Karar üzerinde uzlaşamamasıyla sona erdi. Fosil yakıtlardan uzaklaşma, adil geçiş ve iklim finansmanı gibi kritik başlıklarda kayda değer ilerleme sağlanamadı. Böylelikle zirvenin en somut çıktısı, en az 75 ülkenin destek",
+      "url": "https://www.iklimhaber.org/elektrifikasyon-hedefini-hangi-politikalarla-desteklemek-gerekiyor/",
+      "tarih": "2026-12-15T07:56:18+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "e5cb84fe1413",
+      "baslik": "Kanal İstanbul Planlarına Bir İptal Kararı Daha",
+      "ozet": "Kanal İstanbul projesi kapsamında Arnavutköy’ün Boyalık ve Baklalı mahallelerini kapsayan Yenişehir Rezerv Yapı Alanı’nda yapılan imar değişiklikleri mahkeme tarafından iptal edildi. İstanbul 19. İdare Mahkemesi, yapı yoğunluğunun artırılmasına karşın sosyal donatı alanlarının ay",
+      "url": "https://www.iklimhaber.org/kanal-istanbul-planlarina-bir-iptal-karari-daha/",
+      "tarih": "2026-12-15T07:38:13+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "a7224210be5a",
+      "baslik": "İklim İnkarcılığı Sözlüğü-23: Trump’ın İddiaları Doğru mu: İklim Krizi Çürütüldü ve Rafa mı Kaldırıldı?",
+      "ozet": "IPCC, çeşitli zaman aralıklarında BM tarafından desteklenen CMIP’ye (Birleşik Model Karşılaştırma Projesi) bağlı bağımsız bilim insanlarının yazdığı küresel iklim senaryolarını alır, değerlendirir ve kamuoyuna sunar. Her yeni senaryo bir önceki senaryoyla sentezlenir. Ancak bu, ö",
+      "url": "https://www.iklimhaber.org/iklim-inkarciligi-sozlugu-23-trumpin-iddialari-dogru-mu-iklim-krizi-curutuldu-ve-rafa-mi-kaldirildi/",
+      "tarih": "2026-12-15T07:15:38+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "6f4b72eba786",
       "baslik": "Miami'de kritik G20 Zirvesi başladı! Cumhurbaşkanı Erdoğan ile Trump bir araya gelecek",
@@ -1929,86 +2009,6 @@
       "tarih": "2026-11-19T11:37:41+00:00",
       "kaynak": "Google News",
       "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "f61a5bb66065",
-      "baslik": "COP31’de Müzakereler Çökme Noktasına Yaklaştı",
-      "ozet": "Gelişmiş ülkelerin adil geçiş, uyum ve iklim finansmanı konularındaki ilerlemeyi engellemesi ve Azaltım Çalışma Programı’nın tehlikeye girmesiyle COP31 müzakereleri çöküşün eşiğine deldi. Tablonun iç karartıcı olduğuna dikkat çeken uzmanlar, adil geçiş müzakerelerinin uçurumun eş",
-      "url": "https://www.iklimhaber.org/cop31de-muzakereler-cokme-noktasina-yaklasti/",
-      "tarih": "2026-11-19T10:41:50+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "1fb1dfcca60e",
-      "baslik": "Trakya’da acele kamulaştırma tartışması panelde masaya yatırılacak! - Tekirdağ Habertrak Gazetesi",
-      "ozet": "Trakya’da acele kamulaştırma tartışması panelde masaya yatırılacak! Tekirdağ Habertrak Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzlBRDVUMHRtdktRU0hMSkZ4R2hIdFBpRDYwNE9XdVFWR1czaGVJd2F3RFBfV1A2T3VmX3h2M3U0UUVCVEdram1FR1dPalpobi0wWk85TE5CUjJPUk9MeFBVY1hrUlo5U2pkaWJ2SWtPTWxROGpqWmNRbHRtX2lfQWsxQkVQMFZpT2dLdHRYVFF2QUlLanRmZk9LQ1UxYmRQNWU1c2dSMWxoWHAtaTVoNzQxTUFTdnNKcEE?oc=5",
-      "tarih": "2026-11-19T09:58:17+00:00",
-      "kaynak": "Google News",
-      "kategori": "Kamulaştırma",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "1f0136114f81",
-      "baslik": "Fosil Yakıt Lobisi COP31’de Atağa Kalktı: “Elektrifikasyonu Artırma Çabaları Fosil Yakıtlara Bağlı”",
-      "ozet": "OPEC tarafından yapılan açıklamada, elektrifikasyonu artırma çabalarının fosil yakıtlara bağımlı olacağı aktarıldı. COP31’in ev sahibi Türkiye’nin ileri sürdüğü taahhütte elektrifikasyonun yenilenebilir enerji kaynaklarından sağlanması gerekliliği bulunmuyor. Bilim insanları ise ",
-      "url": "https://www.iklimhaber.org/fosil-yakit-lobisi-cop31de-ataga-kalkti-elektrifikasyonu-artirma-cabalari-fosil-yakitlara-bagli/",
-      "tarih": "2026-11-19T08:24:34+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "dd7bf5f8bcb0",
-      "baslik": "Halkların İklim Zirvesi Tamamlandı",
-      "ozet": "Halkların İklim Zirvesi, 14 Kasım’daki Küresel Eylem Günü yürüyüşüyle başlayan beş günlük buluşmayı Sonuç Bildirgesi’nin sunulmasıyla tamamladı. Zirvenin son günü gıda egemenliğinden iklim tazminatlarına, halklar adil geçişin koşullarını ortaya koydu. Toprağa kim erişebiliyor, su",
-      "url": "https://www.iklimhaber.org/halklarin-iklim-zirvesi-tamamlandi/",
-      "tarih": "2026-11-19T08:05:10+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "f6a34ff57072",
-      "baslik": "Konya’da drift atan, trafik kurallarını ihlal eden sürücülere geçit yok - dikGAZETE.com",
-      "ozet": "Konya’da drift atan, trafik kurallarını ihlal eden sürücülere geçit yok dikGAZETE.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOFU5ZnVPZlgwdUVCZEktMTE1d085akJ4bHdlSWtFaGk2VldYR1VlNnFlbUdRS1BUdVFpRFZCd1N2ZElWRkR3aVh4MUlzcVhUM1dvZEtqeWwwWVF6LVBDTGdEZ3JDYkh1TjJjWFc2WnNqSDhEYkZRMTRybFFBT0ZORkE3QUc0b1F6WGw2TTd3aDBSd1NIUVB3b1lfbzJWR2VBYnNmdUNnMnlhYzVVQXFpR0JVdWdhZw?oc=5",
-      "tarih": "2026-11-19T08:01:59+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "109a38282074",
-      "baslik": "“Dünya, Petrol Mafyasının Rehinesi”",
-      "ozet": "COP31 İklim Zirvesi son günlerine girerken, kritik konularda uzlaşma sağlanamadı. Bu arada 30 ülke, BM müzakere sürecinden bağımsız olarak fosil yakıtların aşamalı olarak terk edilmesini öngören yeni bir anlaşma oluşturmak üzere harekete geçerken, bu ülkelerden biri olan Panama’n",
-      "url": "https://www.iklimhaber.org/dunya-petrol-mafyasinin-rehinesi/",
-      "tarih": "2026-11-19T08:00:15+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "5b9528ca3872",
-      "baslik": "Bakım nedeniyle kapatılan yolun sol şeridinden ilerleyip kural ihlali yapan sürücüler tepki çekti - Haber 26",
-      "ozet": "Bakım nedeniyle kapatılan yolun sol şeridinden ilerleyip kural ihlali yapan sürücüler tepki çekti Haber 26",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTGFBWlRzZlBMaExmQVhkU09zeEVqaEYzaWFOZTc4VkFXOVBkU29yekRIak13aER6WUg2cTllSXV2LThwRXY5Z1Y2YXg5U1NjSjI4T1pRQ3V4NXBvSjRoZUs0YXB4SlVXZFdybXh3NXF0akdCSHdpenVKY1l5Tkk5Y2Y5Yk9zaTdHTUhEYnVpV2hDc0JDSEdPUWFyZDF4SElXdE9xTkxISGIzcUdsMnY4ZlBWVlg2ajhiQlZmRHVWOWNZR19kRVVuOA?oc=5",
-      "tarih": "2026-11-19T08:00:00+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "31757361383e",
-      "baslik": "Trakyalılar topraklarının geleceğini tartışacak: \"Acele Kamulaştırma Kıskacında Trakya\" paneli 26 Kasım'da - Sendika.Org",
-      "ozet": "Trakyalılar topraklarının geleceğini tartışacak: \"Acele Kamulaştırma Kıskacında Trakya\" paneli 26 Kasım'da Sendika.Org",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLWNKR3FGaWFlR05vc1pMc0ZZTUxBQWI3amZ4dk5tcno3T0xER2VueGJtSE9jMVBZRDM1ZEN2aHdWUlNnNTlDSWFzemJibEVxYjd1YlJ2UTVtdHR1UjQyU1EyYkRGTXE0Wkk4U2NkczFDWnh4TVZ6VFNEVUVXdmNzVllOdS1OazdOcDM3U3JzS2toUDVXakxqcExfUXlLRlhrTWN6NTBqa3FpTGczbTZlTGo3cVVSNVVJWHZxb1d1SE9KaEVIbHZ4Z29wR2JtTFVoQVVn?oc=5",
-      "tarih": "2026-11-19T08:00:00+00:00",
-      "kaynak": "Google News",
-      "kategori": "Kamulaştırma",
       "kaynak_turu": "rss"
     }
   ],
@@ -96314,6 +96314,62 @@
       "ozet": "Aydın Kuyucak'ta orman yangını rüzgarla büyüyor, dağlık ve sarp arazi şartları müdahaleyi zorlaştırıyor Patronlar Dünyası",
       "lat": 37.7554,
       "lng": 27.7516,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-25d0fc5130ea",
+      "baslik": "Antalya’da orman yangını: Kontrol altına alındı - Cumhuriyet",
+      "konum": "Antalya",
+      "kategori": "İklim Olayları",
+      "siddet": "Takip Ediliyor",
+      "tarih": "15.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT2FIc3lxdVd1dmVrWjYtckZMLTBNaHdRbHFNWG4tUGRkWURsRlBnY3YtZVVCX3dNQ1RfNDVoaTdEaWh1aWtUU3NqMjRwYld3UHRFMDJvR3MyUVBlLUhiUWJoQlNRSTFJNDFrYW1oTEVRU2hHYWNVOEpmWkRMUXpzcVBNXzVPUHFjU2ZrT2hTMW5YUEdTQmdR?oc=5",
+      "ozet": "Antalya’da orman yangını: Kontrol altına alındı Cumhuriyet",
+      "lat": 36.8519,
+      "lng": 30.7245,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-c179ecedb956",
+      "baslik": "G20’de Merz’den İklim Çağrısı, Trump’tan Petrol Mesajı",
+      "konum": "Antalya",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "15.12.2026",
+      "url": "https://www.iklimhaber.org/g20de-merzden-iklim-cagrisi-trumptan-petrol-mesaji/",
+      "ozet": "Antalya’daki iklim zirvesinin ardından gözler bu kez G20 Zirvesi için Miami’ye çevrildi. Almanya Federal Şansölyesi Friedric Merz, küresel ısınmayla mücadelede uluslararası işbirliğinin sürdürülmesi çağrısı yaparken, ABD Başkanı Trump petrol rafinerileri ve fosil yakıtlar üzerind",
+      "lat": 36.9085,
+      "lng": 30.601,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-e5cb84fe1413",
+      "baslik": "Kanal İstanbul Planlarına Bir İptal Kararı Daha",
+      "konum": "İstanbul",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "15.12.2026",
+      "url": "https://www.iklimhaber.org/kanal-istanbul-planlarina-bir-iptal-karari-daha/",
+      "ozet": "Kanal İstanbul projesi kapsamında Arnavutköy’ün Boyalık ve Baklalı mahallelerini kapsayan Yenişehir Rezerv Yapı Alanı’nda yapılan imar değişiklikleri mahkeme tarafından iptal edildi. İstanbul 19. İdare Mahkemesi, yapı yoğunluğunun artırılmasına karşın sosyal donatı alanlarının ay",
+      "lat": 41.0614,
+      "lng": 29.0309,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-5080f591ffcd",
+      "baslik": "Konya'da restoranda doğal gaz faciası! 26 kişi hastaneye kaldırıldı",
+      "konum": "Konya",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "15.12.2026",
+      "url": "https://www.sozcu.com.tr/konya-da-dogal-gaz-faciasi-p389948",
+      "ozet": "Konya'da restoranda doğal gaz faciası! 26 kişi hastaneye kaldırıldı",
+      "lat": 37.9558,
+      "lng": 32.447,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }

@@ -122535,5 +122535,81 @@
     "kaynak": "Google News",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNmtxM1ZqU3RSYzZGRW5aWjRKUlYzMlM5Q0JtcnRhbHNmYnVyOEFCeHh6TW9Nb096ZXJidFRxVnBiM3k2cEF1dTBnVXdBNC15b2VXSmhDUTNFNTFXYUt3SzFTODJxWER0Y1VVTTZFa0VNSmRoMjA4SlpxOVBQdXREZTc4cEVEMUs4NTJyWlQwbWRpRGlTa2ZkaTRjWUZUM0RLVTMzWFNMajFBczIyb3ZaTE1VbF9ERV94Rld0Y2VWLXc4cWN6d290cGVmUUt1Mjg?oc=5"
+  },
+  {
+    "id": "tarayici-25d0fc5130ea",
+    "tip": "İklim Olayları",
+    "ad": "Antalya’da orman yangını: Kontrol altına alındı - Cumhuriyet",
+    "il": "Antalya",
+    "ilce": "",
+    "aciklama": "Antalya’da orman yangını: Kontrol altına alındı Cumhuriyet",
+    "koordinatlar": {
+      "lat": 36.8519,
+      "lng": 30.7245
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "15.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT2FIc3lxdVd1dmVrWjYtckZMLTBNaHdRbHFNWG4tUGRkWURsRlBnY3YtZVVCX3dNQ1RfNDVoaTdEaWh1aWtUU3NqMjRwYld3UHRFMDJvR3MyUVBlLUhiUWJoQlNRSTFJNDFrYW1oTEVRU2hHYWNVOEpmWkRMUXpzcVBNXzVPUHFjU2ZrT2hTMW5YUEdTQmdR?oc=5"
+  },
+  {
+    "id": "tarayici-c179ecedb956",
+    "tip": "Ekolojik İhlal",
+    "ad": "G20’de Merz’den İklim Çağrısı, Trump’tan Petrol Mesajı",
+    "il": "Antalya",
+    "ilce": "",
+    "aciklama": "Antalya’daki iklim zirvesinin ardından gözler bu kez G20 Zirvesi için Miami’ye çevrildi. Almanya Federal Şansölyesi Friedric Merz, küresel ısınmayla mücadelede uluslararası işbirliğinin sürdürülmesi çağrısı yaparken, ABD Başkanı Trump petrol rafinerileri ve fosil yakıtlar üzerind",
+    "koordinatlar": {
+      "lat": 36.9085,
+      "lng": 30.601
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "15.12.2026",
+    "kaynak": "İklim Haber",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://www.iklimhaber.org/g20de-merzden-iklim-cagrisi-trumptan-petrol-mesaji/"
+  },
+  {
+    "id": "tarayici-e5cb84fe1413",
+    "tip": "Ekolojik İhlal",
+    "ad": "Kanal İstanbul Planlarına Bir İptal Kararı Daha",
+    "il": "İstanbul",
+    "ilce": "",
+    "aciklama": "Kanal İstanbul projesi kapsamında Arnavutköy’ün Boyalık ve Baklalı mahallelerini kapsayan Yenişehir Rezerv Yapı Alanı’nda yapılan imar değişiklikleri mahkeme tarafından iptal edildi. İstanbul 19. İdare Mahkemesi, yapı yoğunluğunun artırılmasına karşın sosyal donatı alanlarının ay",
+    "koordinatlar": {
+      "lat": 41.0614,
+      "lng": 29.0309
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "15.12.2026",
+    "kaynak": "İklim Haber",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://www.iklimhaber.org/kanal-istanbul-planlarina-bir-iptal-karari-daha/"
+  },
+  {
+    "id": "tarayici-5080f591ffcd",
+    "tip": "Ekolojik İhlal",
+    "ad": "Konya'da restoranda doğal gaz faciası! 26 kişi hastaneye kaldırıldı",
+    "il": "Konya",
+    "ilce": "",
+    "aciklama": "Konya'da restoranda doğal gaz faciası! 26 kişi hastaneye kaldırıldı",
+    "koordinatlar": {
+      "lat": 37.9558,
+      "lng": 32.447
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "15.12.2026",
+    "kaynak": "Sözcü",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://www.sozcu.com.tr/konya-da-dogal-gaz-faciasi-p389948"
   }
 ]
