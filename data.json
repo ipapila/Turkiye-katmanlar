@@ -122668,5 +122668,24 @@
     "kaynak": "Sözcü",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://www.sozcu.com.tr/corum-fkda-kiyim-burak-yilmazin-ardindan-onlar-da-ayrildi-p390184"
+  },
+  {
+    "id": "tarayici-38a2bd6329f8",
+    "tip": "Ekolojik İhlal",
+    "ad": "CVK Maden'in Çanakkale projesinde ÇED süreci sonlandırıldı - Analiz Gazetesi",
+    "il": "Çanakkale",
+    "ilce": "",
+    "aciklama": "CVK Maden'in Çanakkale projesinde ÇED süreci sonlandırıldı Analiz Gazetesi",
+    "koordinatlar": {
+      "lat": 40.1548,
+      "lng": 26.3468
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "16.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV0Z1UXV3N2I1dXoyT2tPUGluOUtZOWpqVG5XLS1UeUFONkE5MmRjNWdiN3FHTm1kX2w1SVhGTldQcmlINkVWT0VJXzF2ZTlERVA2QnNmaXo4WkVXWGtxU3YtaW1oakxNMHRLVjI2Y3NCT2xqcldXc1NNT3pPM1RrTnhIZmNENUFkVS15ZjZJdkhyQWlDTVpieDR3V25veDhaNkpnNGtyR3FmSkFCeWc?oc=5"
   }
 ]

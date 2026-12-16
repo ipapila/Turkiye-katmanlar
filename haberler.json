@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-16T13:52:27.479318+00:00",
+    "guncelleme": "2026-12-16T22:27:36.219849+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6743,
-    "haritaya_eklenen_yeni_kayit": 3,
+    "harita_kayit_sayisi": 6744,
+    "haritaya_eklenen_yeni_kayit": 1,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,56 @@
     }
   },
   "haberler": [
+    {
+      "id": "b35741d72ffc",
+      "baslik": "Zelenskiy’den Putin’e rest: Türkiye’yi işaret etti",
+      "ozet": "Zelenskiy’den Putin’e rest: Türkiye’yi işaret etti",
+      "url": "https://www.sozcu.com.tr/zelenskiy-den-putin-e-rest-turkiye-yi-isaret-etti-p390255",
+      "tarih": "2026-12-16T21:48:36+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "d56624b616cf",
+      "baslik": "Türkiye’den İsrail’e tepki: UNDOF noktasına yönelik saldırı uluslararası hukukun ihlali - dikGAZETE.com",
+      "ozet": "Türkiye’den İsrail’e tepki: UNDOF noktasına yönelik saldırı uluslararası hukukun ihlali dikGAZETE.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQWNURXdpRXY0eTR4Uy1ncjFSTm0xUldQZzRrcGg5M0toaFdlVWQ5NGJocjFEYWhUS3A5aEhKS3dUSUcwZm1FRk9MLW1DcVVKZzVjQTZOSGhlTTEtQ3V5NGY5T2ZaYXBpdXd2ZkNULWw1MGNtOTNoTFl2ZzBPVHRxZENJYy11ZHZ3MzMxdXh1dU9GX1I4UEJmTGRfVF9TRndWT1FBcmVabE5zX1Q1LVREVVNBd19XcXB0VHhiUjFJNkgzcHgzSW41UkNjcw?oc=5",
+      "tarih": "2026-12-16T20:55:00+00:00",
+      "kaynak": "Google News",
+      "kategori": "Çevre İhlali",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "ecb775e7537c",
+      "baslik": "SGK uzmanı canlı yayında hesapladı! İşte asgari ücret ve emekli zammında senaryolar",
+      "ozet": "SGK uzmanı canlı yayında hesapladı! İşte asgari ücret ve emekli zammında senaryolar",
+      "url": "https://www.sozcu.com.tr/asgari-ucret-2027-de-ne-kadar-olacak-sgk-uzmani-acikladi-p390244",
+      "tarih": "2026-12-16T20:09:59+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "d618d4239ddc",
+      "baslik": "Kulübüyle konuşup resti çekti: Yıldız oyuncu Süper Lig devi için gemileri yaktı",
+      "ozet": "Kulübüyle konuşup resti çekti: Yıldız oyuncu Süper Lig devi için gemileri yaktı",
+      "url": "https://www.sozcu.com.tr/kulubuyle-konusup-resti-cekti-yildiz-oyuncu-super-lig-devi-icin-gemileri-yakti-p390236",
+      "tarih": "2026-12-16T19:26:31+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "90cbd23047d8",
+      "baslik": "Yıllardır bu kıyılarda altın peşindeler: Denizin dibindeki kumları vakumla çekip altın topluyorlar",
+      "ozet": "Yıllardır bu kıyılarda altın peşindeler: Denizin dibindeki kumları vakumla çekip altın topluyorlar",
+      "url": "https://www.sozcu.com.tr/yillardir-bu-kiyilarda-altin-pesindeler-denizin-dibindeki-kumlari-vakumla-cekip-altin-topluyorlar-p390237",
+      "tarih": "2026-12-16T19:26:17+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "ec94a075949f",
       "baslik": "Çorum FK'da kıyım! Burak Yılmaz'ın ardından onlar da ayrıldı",
@@ -1957,56 +2007,6 @@
       "ozet": "Ne baraj ne rezervuar var: Kurduğu sistemle bedava elektrik üretiyor",
       "url": "https://www.sozcu.com.tr/ne-baraj-ne-rezervuar-var-kurdugu-sistemle-bedava-elektrik-uretiyor-p382996",
       "tarih": "2026-11-20T08:03:20+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "008df4c26a5c",
-      "baslik": "COP31 Fosil Yakıtlara Son Vermek için Somut Adım Atmalı",
-      "ozet": "İklim ve yerel yönetim alanlarında çalışan STK’lar COP31 eş başkanlarına seslenirken, zirvenin fosil yakıtlardan uzaklaşmayı hızlandıran nihai sonuca ulaşması gerektiğini vurguladı. Greenpeace, COP31’deki delegeleri, BM konferansının fosil yakıtlardan uzaklaşmayı  hızlandıran ve ",
-      "url": "https://www.iklimhaber.org/cop31-fosil-yakitlara-son-vermek-icin-somut-adim-atmali/",
-      "tarih": "2026-11-20T07:58:58+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "868e13507900",
-      "baslik": "IEA: Dünya Tarihin En Büyük Enerji Arz Şoku ile Karşı Karşıya",
-      "ozet": "IEA’nın yeni raporuna göre, dünyanın dört bir yanındaki ülkeler “tarihin en büyük enerji arz şoku” ve bir dizi başka riskle karşı karşıya kalırken, piyasalarda olası senaryoların çeşitliliği artıyor. Hükümetlerin, bu gelişmelere karşı alacağı kararların, küresel enerji görünümünü",
-      "url": "https://www.iklimhaber.org/iea-dunya-tarihin-en-buyuk-enerji-arz-soku-ile-karsi-karsiya/",
-      "tarih": "2026-11-20T07:12:30+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "2f1b4182b152",
-      "baslik": "Genel Karar: Bürokratik Kısır Döngünün Şaheseri",
-      "ozet": "1972 yılından beri sivil toplum grupları tarafından UNFCCC’den gelişmeleri ve sivil toplumun sesini aktarmak için Climate Action Network tarafından yayımlanan ECO’nun yeni bülteni yayında. Çalışma Programı İçinde Çalışma Programı: Bürokraside Yeni bir Çığır! “Dağlık bölgelerin, e",
-      "url": "https://www.iklimhaber.org/genel-karar-burokratik-kisir-dongunun-saheseri/",
-      "tarih": "2026-11-20T06:32:13+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "f4a0852361f4",
-      "baslik": "Uzmanlar Uyardı: Çerçeve Karar Metni Bu Haliyle Kalırsa COP31 Başarısız Olur",
-      "ozet": "COP31 Çerçeve Kararı’nın yeni taslağında fosil yakıtlardan çıkış ve 120 milyar dolarlık uyum finansmanı hedeflerinin yer almaması uzmanların ve iklim STK’larının tepkisini çekti. Metinde karbon yakalama teknolojilerine yer verilmesi eleştirilirken, metnin bu haliyle kalması durum",
-      "url": "https://www.iklimhaber.org/uzmanlar-uyardi-cerceve-karar-metni-bu-haliyle-kalirsa-cop31-basarisiz-olur/",
-      "tarih": "2026-11-19T19:28:52+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "7cfd94ed15fd",
-      "baslik": "Suriye'de doğal gaz hattına sabotaj: Patlamanın ardından yangın çıktı",
-      "ozet": "Suriye'de doğal gaz hattına sabotaj: Patlamanın ardından yangın çıktı",
-      "url": "https://www.sozcu.com.tr/suriye-de-dogal-gaz-hattina-sabotaj-patlamanin-ardindan-yangin-cikti-p382846",
-      "tarih": "2026-11-19T19:07:09+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
@@ -96412,6 +96412,20 @@
       "ozet": "Çorum FK'da kıyım! Burak Yılmaz'ın ardından onlar da ayrıldı",
       "lat": 40.5934,
       "lng": 34.8981,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-38a2bd6329f8",
+      "baslik": "CVK Maden'in Çanakkale projesinde ÇED süreci sonlandırıldı - Analiz Gazetesi",
+      "konum": "Çanakkale",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "16.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV0Z1UXV3N2I1dXoyT2tPUGluOUtZOWpqVG5XLS1UeUFONkE5MmRjNWdiN3FHTm1kX2w1SVhGTldQcmlINkVWT0VJXzF2ZTlERVA2QnNmaXo4WkVXWGtxU3YtaW1oakxNMHRLVjI2Y3NCT2xqcldXc1NNT3pPM1RrTnhIZmNENUFkVS15ZjZJdkhyQWlDTVpieDR3V25veDhaNkpnNGtyR3FmSkFCeWc?oc=5",
+      "ozet": "CVK Maden'in Çanakkale projesinde ÇED süreci sonlandırıldı Analiz Gazetesi",
+      "lat": 40.1548,
+      "lng": 26.3468,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
