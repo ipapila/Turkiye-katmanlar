@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-15T22:27:36.819630+00:00",
+    "guncelleme": "2026-12-16T13:52:27.479318+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6740,
-    "haritaya_eklenen_yeni_kayit": 4,
+    "harita_kayit_sayisi": 6743,
+    "haritaya_eklenen_yeni_kayit": 3,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,66 @@
     }
   },
   "haberler": [
+    {
+      "id": "ec94a075949f",
+      "baslik": "Çorum FK'da kıyım! Burak Yılmaz'ın ardından onlar da ayrıldı",
+      "ozet": "Çorum FK'da kıyım! Burak Yılmaz'ın ardından onlar da ayrıldı",
+      "url": "https://www.sozcu.com.tr/corum-fkda-kiyim-burak-yilmazin-ardindan-onlar-da-ayrildi-p390184",
+      "tarih": "2026-12-16T13:45:19+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "07218bcc367e",
+      "baslik": "İklim Güvenliği En Yüksek 10 Ülkenin 9’u Avrupa’da",
+      "ozet": "Gezegen ısındıkça daha güvenli yaşam alanları arayışı güçleniyor. Hava kirliliği, aşırı sıcaklar ve doğal afet riskleri üzerinden hazırlanan yeni bir araştırmada ilk 10 ülkenin 9’u Avrupa’da yer alıyor. Ancak iklim krizinden en fazla etkilenen yoksul kesimler için bu güvenli lima",
+      "url": "https://www.iklimhaber.org/iklim-guvenligi-en-yuksek-10-ulkenin-9u-avrupada/",
+      "tarih": "2026-12-16T10:47:36+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "2446c9f8f3cd",
+      "baslik": "Develi’deki muhtarın aracına İstanbul’da 8 HGS ihlali bildirimi - dikGAZETE.com",
+      "ozet": "Develi’deki muhtarın aracına İstanbul’da 8 HGS ihlali bildirimi dikGAZETE.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDZ1T0VGczA4RlpKUFZlYy01ajhpcXd0U2l6T0o2QWFxWWI1akFnSHYzTEEwd3NMNXFvUjh6OFlZN0J4MGNJRVE1RkFKM29nY2dWdVIxR2ZDREIxclVJWUZoX1RXZTkzR2hyYVhKNjRXOG9rdkpEa3NqUEJicGdncS02NHR4QlJMUnpKV2ZPMGQwRDBWUlZaTWFxNDRsTXNleWd1bkNkc3F5YWlm?oc=5",
+      "tarih": "2026-12-16T10:14:43+00:00",
+      "kaynak": "Google News",
+      "kategori": "Çevre İhlali",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "73dcb7b9ea42",
+      "baslik": "İklim Krizi ve Fosil Yakıt Bağımlılığı Sofraları Vurdu: Türkiye’de Gıda Alım Gücü %45 Düştü",
+      "ozet": "Greenpeace, mevcut endüstriyel gıda sisteminin aileleri ve çiftçileri tekrarlayan fiyat şoklarına karşı savunmasız bıraktığı uyarısında bulunuyor. Bu şokların arkasında fosil yakıtlara ve sentetik gübrelere bağımlılık, jeopolitik istikrarsızlık ve iklim krizinin körüklediği aşırı",
+      "url": "https://www.iklimhaber.org/iklim-krizi-ve-fosil-yakit-bagimliligi-sofralari-vurdu-turkiyede-gida-alim-gucu-%45-dustu/",
+      "tarih": "2026-12-16T09:20:30+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "2f7261f9dab1",
+      "baslik": "2026’da Küresel Yangın Emisyonları Son 24 Yılın En Düşük Seviyesine İndi",
+      "ozet": "Copernicus’un yıllık değerlendirmesi, küresel yangın emisyonlarının 12 Aralık 2026 itibarıyla yaklaşık 1.320 milyon metrik ton karbona ulaştığını gösterdi. El Niño ve La Niña hava olayları da yılı şekillendirdi. AB iklim servisi Copernicus Çarşamba günü yaptığı açıklamada, Avrupa",
+      "url": "https://www.iklimhaber.org/2026da-kuresel-yangin-emisyonlari-son-24-yilin-en-dusuk-seviyesine-indi/",
+      "tarih": "2026-12-16T08:56:40+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "70273958c258",
+      "baslik": "G20’nin Sonuç Bildirisinde İklim Krizine Yer Yok",
+      "ozet": "G20 Liderler Zirvesi’nin sonuç bildirisinde iklim değişikliği yer almadı. Ülkelerin kendi enerji politikalarını belirleme konusundaki egemenlik haklarına vurgu yapıldı. ABD Başkanı Donald Trump’ın ev sahipliğinde Florida eyaletindeki Miami kentinde düzenlenen G20 Liderler Zirvesi",
+      "url": "https://www.iklimhaber.org/g20nin-sonuc-bildirisinde-iklim-krizine-yer-yok/",
+      "tarih": "2026-12-16T08:22:54+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "47a0dce50c18",
       "baslik": "İran’dan ABD’ye abluka resti",
@@ -1949,66 +2009,6 @@
       "tarih": "2026-11-19T19:07:09+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "5ba79ccab8f5",
-      "baslik": "Betondan yaptıkları otomobilleri denizin dibine bıraktılar",
-      "ozet": "Betondan yaptıkları otomobilleri denizin dibine bıraktılar",
-      "url": "https://www.sozcu.com.tr/betondan-yaptiklari-otomobilleri-denizin-dibine-biraktilar-p382835",
-      "tarih": "2026-11-19T15:41:23+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "344a3d755afa",
-      "baslik": "COP31’in Çerçeve Kararı’nın İkinci Taslak Metninde Fosil Yakıtlardan Çıkışa Yer Verilmedi",
-      "ozet": "İlk metinde yer alan ve her yıl müzakerelerde ülkeleri derinden bölen bir konu olan fosil yakıtlardan uzaklaşmaya yönelik atıflar ile gelişmekte olan ülkelerin iklim değişikliğine uyum sağlamasına yardımcı olmak için belirlenen 120 milyar dolarlık finansman hedefinden bahsedilen ",
-      "url": "https://www.iklimhaber.org/cop31in-cerceve-kararinin-ikinci-taslak-metninde-fosil-yakitlardan-cikisa-yer-verilmedi/",
-      "tarih": "2026-11-19T14:40:49+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "06369f225b92",
-      "baslik": "Anket: Halk COP31 Eş Başkanlıklarından İklim Eylemi Talep Ediyor",
-      "ozet": "COP31 ev sahipleri Türkiye ve Avustralya’da yapılan yeni bir ankete göre her iki toplumda da çoğunluk, iklim değişikliğinin etkilerinin farkında ve özellikle güneş enerjisini destekliyor. Ancak siyasi liderlik eksikliği nedeniyle her iki ülkede de halkın çoğu, COP31’den haberd",
-      "url": "https://www.iklimhaber.org/anket-halk-cop31-es-baskanliklarindan-iklim-eylemi-talep-ediyor/",
-      "tarih": "2026-11-19T12:34:31+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "0d2cde11f0c5",
-      "baslik": "COP31’in Elektrifikasyon Vaatleri ve Duyuruları Bir Araya Getirildi",
-      "ozet": "COP31 süresince paylaşılan sonuçları ve duyuruları bir araya getiren paket hükümetlerin, şirketlerin, yatırımcıların, şehirlerin ve uluslararası girişimlerin iklim hedeflerini nasıl pratik ve gönüllü eylemlere dönüştürdüğünü ortaya koyuyor. Bugün Taraflara sunulan COP31 Küresel İ",
-      "url": "https://www.iklimhaber.org/cop31in-elektrifikasyon-vaatleri-ve-duyurulari-bir-araya-getirildi/",
-      "tarih": "2026-11-19T12:00:29+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "511fe8df1787",
-      "baslik": "Bakım nedeniyle kapatılan yolun sol şeridinden ilerleyip kural ihlali yapan sürücüler tepki çekti - Haber 26",
-      "ozet": "Bakım nedeniyle kapatılan yolun sol şeridinden ilerleyip kural ihlali yapan sürücüler tepki çekti Haber 26",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcnBsY2NET0tPS0NZczh0NV9odlRleWtjNnZrOXhQbFNpenA0OGF6QnpyLWE0WGdJeHAzZTBLQjRxLURKblZ0RzFIcW1WbS1WRlpjMVNQdnp0ZFk5VkFwX3g5TWluT1hyV3VCM0xNd2ZhVnhvYTM3UlloM2pUSUxZb0dDY29lMkhjbWlJcWxQOW5IUzBMajFyOUtEdEU2cUh0TWpzeUQzM2NKUTU1WEJVMGNlZ1dRVVd0cENwYWFCeUtJWEM4QU1VTy1oVQ?oc=5",
-      "tarih": "2026-11-19T11:41:43+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "cd7182f7f29f",
-      "baslik": "Bakım nedeniyle kapatılan yolun sol şeridinden ilerleyip kural ihlali yapan sürücüler tepki çekti İhlas Haber Ajansı - İhlas Haber Ajansı",
-      "ozet": "Bakım nedeniyle kapatılan yolun sol şeridinden ilerleyip kural ihlali yapan sürücüler tepki çekti İhlas Haber Ajansı İhlas Haber Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNzQ1cGlKLXh5VV9hdEU5eXhsQnhra0RDdm9rX3dKR2hyN25Kc2lCanZub3A0WXlWWm9uUC1sSThDTWY4bTNZdWVpYUQySjkzcHBWYlF0dHBJTGNFa2NjN19nMHVBWV9UX1lERUNqdTQ1aFpPS295Q250a3hsQlZVYXYzT0dUa0MxdU1scmdFWU45TUVZSDNjdXhvQWtzWGNOLUN5N1VzU241VnF4TzBaVHhldkJhYTYwVUgyeEcxdlZyeGE2WWlfMXNDRjBxbDBUcDBEaUxqendYY2tFM2V0RmZxQkc?oc=5",
-      "tarih": "2026-11-19T11:37:41+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
       "kaynak_turu": "rss"
     }
   ],
@@ -96370,6 +96370,48 @@
       "ozet": "Konya'da restoranda doğal gaz faciası! 26 kişi hastaneye kaldırıldı",
       "lat": 37.9558,
       "lng": 32.447,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-2446c9f8f3cd",
+      "baslik": "Develi’deki muhtarın aracına İstanbul’da 8 HGS ihlali bildirimi - dikGAZETE.com",
+      "konum": "İstanbul",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "16.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDZ1T0VGczA4RlpKUFZlYy01ajhpcXd0U2l6T0o2QWFxWWI1akFnSHYzTEEwd3NMNXFvUjh6OFlZN0J4MGNJRVE1RkFKM29nY2dWdVIxR2ZDREIxclVJWUZoX1RXZTkzR2hyYVhKNjRXOG9rdkpEa3NqUEJicGdncS02NHR4QlJMUnpKV2ZPMGQwRDBWUlZaTWFxNDRsTXNleWd1bkNkc3F5YWlm?oc=5",
+      "ozet": "Develi’deki muhtarın aracına İstanbul’da 8 HGS ihlali bildirimi dikGAZETE.com",
+      "lat": 40.9032,
+      "lng": 29.098,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-a4cce04acc2f",
+      "baslik": "Kazdağları'na Yeni Bir Altın Madeni Daha Geliyor! - Çanakkale Aynalı Pazar",
+      "konum": "Çanakkale",
+      "kategori": "Maden Ocağı",
+      "siddet": "Takip Ediliyor",
+      "tarih": "16.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQkF0LVhXVEVuUnI5aVpCWURHSlM2VlZqeFh5QldBandwSE9PeGZKaV9PRlJpZjk1R19VcFpPUDZORkU2c2VEY2RXR3FocEZWZjlqZDhITFdzVlBWTWJKMkN1Q3ZhbHZMRlBqeE9raUFzQllpYWFUaU5VcC03M0pGZnBvcTVfS2RhbGZRaFVCNDgtWE1vM1Y5OEpkekY1R1h5TWdn?oc=5",
+      "ozet": "Kazdağları'na Yeni Bir Altın Madeni Daha Geliyor! Çanakkale Aynalı Pazar",
+      "lat": 40.1416,
+      "lng": 26.4159,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-ec94a075949f",
+      "baslik": "Çorum FK'da kıyım! Burak Yılmaz'ın ardından onlar da ayrıldı",
+      "konum": "Çorum",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "16.12.2026",
+      "url": "https://www.sozcu.com.tr/corum-fkda-kiyim-burak-yilmazin-ardindan-onlar-da-ayrildi-p390184",
+      "ozet": "Çorum FK'da kıyım! Burak Yılmaz'ın ardından onlar da ayrıldı",
+      "lat": 40.5934,
+      "lng": 34.8981,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }

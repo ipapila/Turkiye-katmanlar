@@ -122611,5 +122611,62 @@
     "kaynak": "Sözcü",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://www.sozcu.com.tr/konya-da-dogal-gaz-faciasi-p389948"
+  },
+  {
+    "id": "tarayici-2446c9f8f3cd",
+    "tip": "Ekolojik İhlal",
+    "ad": "Develi’deki muhtarın aracına İstanbul’da 8 HGS ihlali bildirimi - dikGAZETE.com",
+    "il": "İstanbul",
+    "ilce": "",
+    "aciklama": "Develi’deki muhtarın aracına İstanbul’da 8 HGS ihlali bildirimi dikGAZETE.com",
+    "koordinatlar": {
+      "lat": 40.9032,
+      "lng": 29.098
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "16.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDZ1T0VGczA4RlpKUFZlYy01ajhpcXd0U2l6T0o2QWFxWWI1akFnSHYzTEEwd3NMNXFvUjh6OFlZN0J4MGNJRVE1RkFKM29nY2dWdVIxR2ZDREIxclVJWUZoX1RXZTkzR2hyYVhKNjRXOG9rdkpEa3NqUEJicGdncS02NHR4QlJMUnpKV2ZPMGQwRDBWUlZaTWFxNDRsTXNleWd1bkNkc3F5YWlm?oc=5"
+  },
+  {
+    "id": "tarayici-a4cce04acc2f",
+    "tip": "Maden Ocağı",
+    "ad": "Kazdağları'na Yeni Bir Altın Madeni Daha Geliyor! - Çanakkale Aynalı Pazar",
+    "il": "Çanakkale",
+    "ilce": "",
+    "aciklama": "Kazdağları'na Yeni Bir Altın Madeni Daha Geliyor! Çanakkale Aynalı Pazar",
+    "koordinatlar": {
+      "lat": 40.1416,
+      "lng": 26.4159
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "16.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQkF0LVhXVEVuUnI5aVpCWURHSlM2VlZqeFh5QldBandwSE9PeGZKaV9PRlJpZjk1R19VcFpPUDZORkU2c2VEY2RXR3FocEZWZjlqZDhITFdzVlBWTWJKMkN1Q3ZhbHZMRlBqeE9raUFzQllpYWFUaU5VcC03M0pGZnBvcTVfS2RhbGZRaFVCNDgtWE1vM1Y5OEpkekY1R1h5TWdn?oc=5"
+  },
+  {
+    "id": "tarayici-ec94a075949f",
+    "tip": "Ekolojik İhlal",
+    "ad": "Çorum FK'da kıyım! Burak Yılmaz'ın ardından onlar da ayrıldı",
+    "il": "Çorum",
+    "ilce": "",
+    "aciklama": "Çorum FK'da kıyım! Burak Yılmaz'ın ardından onlar da ayrıldı",
+    "koordinatlar": {
+      "lat": 40.5934,
+      "lng": 34.8981
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "16.12.2026",
+    "kaynak": "Sözcü",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://www.sozcu.com.tr/corum-fkda-kiyim-burak-yilmazin-ardindan-onlar-da-ayrildi-p390184"
   }
 ]
