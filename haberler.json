@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-17T17:29:10.531248+00:00",
+    "guncelleme": "2026-12-17T21:40:26.024422+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6748,
-    "haritaya_eklenen_yeni_kayit": 2,
+    "haritaya_eklenen_yeni_kayit": 0,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,16 @@
     }
   },
   "haberler": [
+    {
+      "id": "913193855a8a",
+      "baslik": "Hürmüz Boğazı’nda peş peşe patlama: Sayı 4’e yükseldi",
+      "ozet": "Hürmüz Boğazı’nda peş peşe patlama: Sayı 4’e yükseldi",
+      "url": "https://www.sozcu.com.tr/hurmuz-bogazi-nda-pes-pese-patlama-sayi-4-e-yukseldi-p390554",
+      "tarih": "2026-12-17T20:41:39+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "d0198bdbd12c",
       "baslik": "Trump'tan Epstein dosyaları için rest: \"Defalarca veto edeceğim\"",
@@ -1997,16 +2007,6 @@
       "ozet": "Üstündağ’dan FIVB Kongresi’nde 'daha adil voleybol' mesajı",
       "url": "https://www.sozcu.com.tr/ustundagdan-fivb-kongresinde-daha-adil-voleybol-mesaji-p383205",
       "tarih": "2026-11-21T08:41:30+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "28674c9f8340",
-      "baslik": "Maymunlarla dolu ormana 2 kartal bıraktılar, 7 ay sonra bambaşka bir şey oldu",
-      "ozet": "Maymunlarla dolu ormana 2 kartal bıraktılar, 7 ay sonra bambaşka bir şey oldu",
-      "url": "https://www.sozcu.com.tr/maymunlarla-dolu-ormana-2-kartal-biraktilar-7-ay-sonra-bambaska-bir-sey-oldu-p383204",
-      "tarih": "2026-11-21T08:36:56+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
