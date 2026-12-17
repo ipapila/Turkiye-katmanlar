@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-16T22:27:36.219849+00:00",
+    "guncelleme": "2026-12-17T09:06:22.808877+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6744,
-    "haritaya_eklenen_yeni_kayit": 1,
+    "harita_kayit_sayisi": 6746,
+    "haritaya_eklenen_yeni_kayit": 2,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,26 @@
     }
   },
   "haberler": [
+    {
+      "id": "50c152e5eb03",
+      "baslik": "Borsa güne yükselişle başladı -17 Aralık 2026",
+      "ozet": "Borsa güne yükselişle başladı -17 Aralık 2026",
+      "url": "https://www.sozcu.com.tr/borsa-gune-yukselisle-basladi-17-aralik-2026-p390365",
+      "tarih": "2026-12-17T07:50:03+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "fa61f575fe0c",
+      "baslik": "Galatasaray İngiliz kulübüne rest çekti! 'İade edin, geri alın'",
+      "ozet": "Galatasaray İngiliz kulübüne rest çekti! 'İade edin, geri alın'",
+      "url": "https://www.sozcu.com.tr/galatasaray-ingiliz-kulubune-rest-cekti-iade-edin-geri-alin-p390357",
+      "tarih": "2026-12-17T07:24:03+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "b35741d72ffc",
       "baslik": "Zelenskiy’den Putin’e rest: Türkiye’yi işaret etti",
@@ -1987,26 +2007,6 @@
       "ozet": "Borsa günün ilk yarısında değer kaybetti -20 Kasım 2026",
       "url": "https://www.sozcu.com.tr/borsa-gunun-ilk-yarisinda-deger-kaybetti-20-kasim-2026-p383035",
       "tarih": "2026-11-20T10:25:26+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "5b8944eedc51",
-      "baslik": "UEFA resmen açıkladı: Galatasaray maçında yok",
-      "ozet": "UEFA resmen açıkladı: Galatasaray maçında yok",
-      "url": "https://www.sozcu.com.tr/uefa-resmen-acikladi-galatasaray-macinda-yok-p383023",
-      "tarih": "2026-11-20T09:12:02+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "08eb63f49cbe",
-      "baslik": "Ne baraj ne rezervuar var: Kurduğu sistemle bedava elektrik üretiyor",
-      "ozet": "Ne baraj ne rezervuar var: Kurduğu sistemle bedava elektrik üretiyor",
-      "url": "https://www.sozcu.com.tr/ne-baraj-ne-rezervuar-var-kurdugu-sistemle-bedava-elektrik-uretiyor-p382996",
-      "tarih": "2026-11-20T08:03:20+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
@@ -96426,6 +96426,34 @@
       "ozet": "CVK Maden'in Çanakkale projesinde ÇED süreci sonlandırıldı Analiz Gazetesi",
       "lat": 40.1548,
       "lng": 26.3468,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-fd747fc3a16f",
+      "baslik": "Muğla Valisi Akbıyı'tan Marmaris yangını açıklaması - Ege Postası",
+      "konum": "Muğla",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "17.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObTRNYW1RZGZ5bjB4NWJJUGVMcjRCS2hrLW54ZEFrLWZjY0FnNXRwcE43ZGc5UVQzVi1Jd3k0b1RYV29LbnRFdjlzQnZEM25tS0hzdmFQaVh6MEJmSjczRW5tTkxRdXhILTZVY3BOMXRiUWMzeGFwQjREV19STmphZklNLUtYNi1LVVRoaW51VXJ2eWgxZWc?oc=5",
+      "ozet": "Muğla Valisi Akbıyı'tan Marmaris yangını açıklaması Ege Postası",
+      "lat": 37.3225,
+      "lng": 28.3808,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-35f71020c46c",
+      "baslik": "Elazığ'da orman yangını: Yüzlerce dönümlük alan kül oldu - TRT Haber",
+      "konum": "Elazığ",
+      "kategori": "İklim Olayları",
+      "siddet": "Takip Ediliyor",
+      "tarih": "17.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUN0ZjdNalQ1MjdVMlVfeFlONEtZajdiRnVWR3hYVkt3eEFSN3dOenRHbmRLTjB2MHpfWm04RlAtNXZFNnRxa3ZFaXpfMUxwb2JsazJUb0JwdUpiQ3RoN3VFX1NyaTF6WlJzVi1maVYwMTVuNzJtVnZWT19RamFONGoySDEtRVROOWZvVkduZHlyS2xydUJyNmZISjlySlRtdS1CZFoxbmI?oc=5",
+      "ozet": "Elazığ'da orman yangını: Yüzlerce dönümlük alan kül oldu TRT Haber",
+      "lat": 38.7448,
+      "lng": 39.2422,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
