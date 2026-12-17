@@ -1,8 +1,8 @@
 {
   "meta": {
-    "guncelleme": "2026-12-17T09:06:22.808877+00:00",
+    "guncelleme": "2026-12-17T17:29:10.531248+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6746,
+    "harita_kayit_sayisi": 6748,
     "haritaya_eklenen_yeni_kayit": 2,
     "kaynaklar": {
       "rss": 9,
@@ -11,6 +11,76 @@
     }
   },
   "haberler": [
+    {
+      "id": "d0198bdbd12c",
+      "baslik": "Trump'tan Epstein dosyaları için rest: \"Defalarca veto edeceğim\"",
+      "ozet": "Trump'tan Epstein dosyaları için rest: \"Defalarca veto edeceğim\"",
+      "url": "https://www.sozcu.com.tr/trump-tan-epstein-dosyalari-icin-rest-defalarca-veto-edecegim-p390525",
+      "tarih": "2026-12-17T16:46:26+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "d56e7aa874ef",
+      "baslik": "Yolculuğu tam 3 yıl sürdü: Denizden topladığı çöplerle tekne yapıp bin kilometre yol katetti",
+      "ozet": "Yolculuğu tam 3 yıl sürdü: Denizden topladığı çöplerle tekne yapıp bin kilometre yol katetti",
+      "url": "https://www.sozcu.com.tr/yolculugu-tam-3-yil-surdu-denizden-topladigi-coplerle-tekne-yapip-bin-kilometre-yol-katetti-p390523",
+      "tarih": "2026-12-17T16:27:20+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "a2e098ebb973",
+      "baslik": "Yıllardır altın çıkardıkları madenin altında 41 ton daha altın buldular",
+      "ozet": "Yıllardır altın çıkardıkları madenin altında 41 ton daha altın buldular",
+      "url": "https://www.sozcu.com.tr/yillardir-altin-cikardiklari-madenin-altinda-41-ton-daha-altin-buldular-p390516",
+      "tarih": "2026-12-17T15:44:09+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "5c3108e5703b",
+      "baslik": "IEA: Elektrik Talebi Önemli İstihdam Fırsatları Yaratıyor",
+      "ozet": "Elektrikle ilgili alanlarda istihdam 2025’te yaklaşık %6 artarak enerji sektörü ortalamasının 3 katını aşarken, elektrik sektöründe en fazla yeni istihdam 400 bin kişiyle yenilenebilir enerji alanında görüldü. Uluslararası Enerji Ajansı’nın (IEA) Dünya Enerji İstihdamı 2026 rapor",
+      "url": "https://www.iklimhaber.org/iea-elektrik-talebi-onemli-istihdam-firsatlari-yaratiyor/",
+      "tarih": "2026-12-17T10:04:38+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "87d8e536693c",
+      "baslik": "İklim Krizi Büyük Set Resifi’nde Yeni Bir Ağarma Dalgasını Tetikliyor",
+      "ozet": "İklim değişikliği ve El Nino hava olayının da etkisiyle, Avustralya’nın Dünya Mirası Listesi’nde yer alan Büyük Set Resifi tehdit altında. Yeni bir rapora göre, önümüzdeki aylarda beklenen deniz kaynaklı küresel ısı stresi, söz konusu resifin tamamında mercanların %30’unu etkiley",
+      "url": "https://www.iklimhaber.org/iklim-krizi-buyuk-set-resifinde-yeni-bir-agarma-dalgasini-tetikliyor/",
+      "tarih": "2026-12-17T09:43:38+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "f9224cb0e000",
+      "baslik": "Şirketler İklim Hedefi Koyuyor; Uygulamada ise Sınıfta Kalıyor",
+      "ozet": "EY Küresel İklim Eylem Barometresi 2026’ya göre, şirketlerin %88’i karbonsuzlaşma çalışmaları sürdürüyor ancak yalnızca %20’si uygulanabilir bir geçiş planına sahip. Diğer taraftan şirketlerin %93’ü fiziksel iklim risklerini iklim senaryolarıyla birlikte değerlendirirken, sadece ",
+      "url": "https://www.iklimhaber.org/sirketler-iklim-hedefi-koyuyor-uygulamada-ise-sinifta-kaliyor/",
+      "tarih": "2026-12-17T09:35:17+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "5d546cd40811",
+      "baslik": "15. Yeşil Ekonomi Konferansı 18 Aralık’ta Bahçeşehir Üniversitesi’nde",
+      "ozet": "Yeşil Düşünce Derneği, Bahçeşehir Üniversitesi’nde “COP31 Sonrası İklim Finansmanı ve İklim Adaleti” temalı 15. Yeşil Ekonomi Konferansı’nı düzenliyor. Antalya’da düzenlenen COP31’e, iklim taahhütlerinin nasıl hayata geçirileceğine dair büyük beklentilerle gidildi. Zirvede bazı b",
+      "url": "https://www.iklimhaber.org/15-yesil-ekonomi-konferansi-18-aralikta-bahcesehir-universitesinde/",
+      "tarih": "2026-12-17T09:17:43+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "50c152e5eb03",
       "baslik": "Borsa güne yükselişle başladı -17 Aralık 2026",
@@ -1937,76 +2007,6 @@
       "ozet": "Maymunlarla dolu ormana 2 kartal bıraktılar, 7 ay sonra bambaşka bir şey oldu",
       "url": "https://www.sozcu.com.tr/maymunlarla-dolu-ormana-2-kartal-biraktilar-7-ay-sonra-bambaska-bir-sey-oldu-p383204",
       "tarih": "2026-11-21T08:36:56+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "5cd5e6fc6329",
-      "baslik": "İstanbul'daki baraj doluluk oranı kritik seviyeyi aştı",
-      "ozet": "İstanbul'daki baraj doluluk oranı kritik seviyeyi aştı",
-      "url": "https://www.sozcu.com.tr/istanbul-daki-baraj-doluluk-orani-kritik-seviyeyi-asti-p383198",
-      "tarih": "2026-11-21T08:18:32+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "f665547957fb",
-      "baslik": "COP31 Uzadı",
-      "ozet": "Murat Kurum, kapanış Genel Kurul’unda yaptığı konuşmada “Bitiş çizgisine yakınız ancak oraya varmış değiliz” derken adil geçiş, finansman ve uyum gibi konularda henüz anlaşmanın sağlanamadığını söyledi. Yaklaşık 200 ülkeden müzakerecilerin fosil yakıtlar ve iklim finansmanı konus",
-      "url": "https://www.iklimhaber.org/cop31-uzadi/",
-      "tarih": "2026-11-21T06:38:39+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "bc5963c98834",
-      "baslik": "COP31 Oturumunda Protesto: “Geleceği Öldürüyorsunuz”",
-      "ozet": "COP31 kapanış Genel Kurul’unu protesto eden iklim aktivisti Amelen Sathananthar, “Geleceği öldürüyorsunuz. Neden beni de şimdi öldürmüyorsunuz ki? İklim krizi bizi öldürüyor ve siz hiçbir şey yapmıyorsunuz” dedi. “Geleceği öldürüyorsunuz. Neden beni de şimdi öldürmüyorsunuz ki? İ",
-      "url": "https://www.iklimhaber.org/cop31-oturumunda-protesto-gelecegi-olduruyorsunuz/",
-      "tarih": "2026-11-21T06:17:17+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "298fb9d4751d",
-      "baslik": "Kentsel Gelişim Yasasının Uygulanması: Çevre ihlallerini düzeltmekte yavaş davranan işletmelere karşı sert önlemler alınması. - Vietnam.vn",
-      "ozet": "Kentsel Gelişim Yasasının Uygulanması: Çevre ihlallerini düzeltmekte yavaş davranan işletmelere karşı sert önlemler alınması. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOejZTU3pscEVmTkEteUNfbEJ2TFh4QTNBUzl3bXlWNl9jcm1HYnF3X0JQUmowWXFjMndrbnM0WmgtOU5IVU5FQUFGektCc3hCdkhFVll2QmliSFlYNFZsaWtTa2IyYjVDaUMxOXRkMG9iSjNydmVxX2lCb3BpcV9xS2J3Z0ZNWjBuam5SWGxRaFFvWk1kemQ1UHpQRFlpMUlwa0M1am9mS2w3UUZaWkNz?oc=5",
-      "tarih": "2026-11-21T05:29:37+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "e359b20d19f9",
-      "baslik": "Türkiye ve Avustralya Hedefte: “Muhtemelen Gelmiş Geçmiş En Kötü Başkanlık!”",
-      "ozet": "İklim STK’ları COP31 eş başkanlıklarını hedef tahtasına oturturken, iki ülkenin kurduğu ortaklığın “berbat” olduğunu aktardı. YAZI: Bulut BAGATIR COP31’de son saatlere girilirken dün yayımlanan 2. taslak metin hedef tahtasına zirvenin eş başkanları olan Türkiye ve Avustralya’yı o",
-      "url": "https://www.iklimhaber.org/turkiye-ve-avustralya-hedefte-muhtemelen-gelmis-gecmis-en-kotu-baskanlik/",
-      "tarih": "2026-11-20T15:24:31+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "bb7ea6fcf591",
-      "baslik": "“COP31’in Nihai Sonucu için 6 Kırmızı Çizgimiz Var”",
-      "ozet": "Panama Çevre Bakanı, bir grup ülkeyle beraber COP31 eş başkanlıklarına seslenirken nihai Çerçeve Karar’da bilimin temel alınmasını talep etti. Fosil yakıtlardan uzaklaşma, iklim finansmanı ve temiz elektrifikasyon ihtiyacına da değinen Navarro, “COP31’in nihai sonuç belgesinin he",
-      "url": "https://www.iklimhaber.org/cop31in-nihai-sonucu-icin-6-kirmizi-cizgimiz-var/",
-      "tarih": "2026-11-20T13:12:15+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "0908865acdc2",
-      "baslik": "Borsa günün ilk yarısında değer kaybetti -20 Kasım 2026",
-      "ozet": "Borsa günün ilk yarısında değer kaybetti -20 Kasım 2026",
-      "url": "https://www.sozcu.com.tr/borsa-gunun-ilk-yarisinda-deger-kaybetti-20-kasim-2026-p383035",
-      "tarih": "2026-11-20T10:25:26+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
@@ -96454,6 +96454,34 @@
       "ozet": "Elazığ'da orman yangını: Yüzlerce dönümlük alan kül oldu TRT Haber",
       "lat": 38.7448,
       "lng": 39.2422,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-268540452eda",
+      "baslik": "Siirt Kurtalan’da evin altındaki odunlukta çıkan yangın söndürüldü - dikGAZETE.com",
+      "konum": "Siirt",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "17.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbGttbGg3U0diZ3d5X3ZYUXp4RFJyNkFWZGg4LTJiUzNVX25NOVNkQVdKcVZMSWhoNUdFNjFqUXRKRW1XS3prcWpPY2FYZlVQWmtWdTdXUng3TEtkNFlxNDhsSHhNZFJTakRxczBsUVI0Rmd0WDhWOFlrSlNmV0paOGJhZTFxUDJsbV8yTGZoOXNRZGkyVTQ0dVBCOWNXdG04X3pmYVlDNmUxdTlCTmllSQ?oc=5",
+      "ozet": "Siirt Kurtalan’da evin altındaki odunlukta çıkan yangın söndürüldü dikGAZETE.com",
+      "lat": 37.876,
+      "lng": 42.008,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-5d546cd40811",
+      "baslik": "15. Yeşil Ekonomi Konferansı 18 Aralık’ta Bahçeşehir Üniversitesi’nde",
+      "konum": "Antalya",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "17.12.2026",
+      "url": "https://www.iklimhaber.org/15-yesil-ekonomi-konferansi-18-aralikta-bahcesehir-universitesinde/",
+      "ozet": "Yeşil Düşünce Derneği, Bahçeşehir Üniversitesi’nde “COP31 Sonrası İklim Finansmanı ve İklim Adaleti” temalı 15. Yeşil Ekonomi Konferansı’nı düzenliyor. Antalya’da düzenlenen COP31’e, iklim taahhütlerinin nasıl hayata geçirileceğine dair büyük beklentilerle gidildi. Zirvede bazı b",
+      "lat": 36.9832,
+      "lng": 30.7421,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }

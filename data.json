@@ -122725,5 +122725,43 @@
     "kaynak": "Google News",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUN0ZjdNalQ1MjdVMlVfeFlONEtZajdiRnVWR3hYVkt3eEFSN3dOenRHbmRLTjB2MHpfWm04RlAtNXZFNnRxa3ZFaXpfMUxwb2JsazJUb0JwdUpiQ3RoN3VFX1NyaTF6WlJzVi1maVYwMTVuNzJtVnZWT19RamFONGoySDEtRVROOWZvVkduZHlyS2xydUJyNmZISjlySlRtdS1CZFoxbmI?oc=5"
+  },
+  {
+    "id": "tarayici-268540452eda",
+    "tip": "Ekolojik İhlal",
+    "ad": "Siirt Kurtalan’da evin altındaki odunlukta çıkan yangın söndürüldü - dikGAZETE.com",
+    "il": "Siirt",
+    "ilce": "",
+    "aciklama": "Siirt Kurtalan’da evin altındaki odunlukta çıkan yangın söndürüldü dikGAZETE.com",
+    "koordinatlar": {
+      "lat": 37.876,
+      "lng": 42.008
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "17.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbGttbGg3U0diZ3d5X3ZYUXp4RFJyNkFWZGg4LTJiUzNVX25NOVNkQVdKcVZMSWhoNUdFNjFqUXRKRW1XS3prcWpPY2FYZlVQWmtWdTdXUng3TEtkNFlxNDhsSHhNZFJTakRxczBsUVI0Rmd0WDhWOFlrSlNmV0paOGJhZTFxUDJsbV8yTGZoOXNRZGkyVTQ0dVBCOWNXdG04X3pmYVlDNmUxdTlCTmllSQ?oc=5"
+  },
+  {
+    "id": "tarayici-5d546cd40811",
+    "tip": "Ekolojik İhlal",
+    "ad": "15. Yeşil Ekonomi Konferansı 18 Aralık’ta Bahçeşehir Üniversitesi’nde",
+    "il": "Antalya",
+    "ilce": "",
+    "aciklama": "Yeşil Düşünce Derneği, Bahçeşehir Üniversitesi’nde “COP31 Sonrası İklim Finansmanı ve İklim Adaleti” temalı 15. Yeşil Ekonomi Konferansı’nı düzenliyor. Antalya’da düzenlenen COP31’e, iklim taahhütlerinin nasıl hayata geçirileceğine dair büyük beklentilerle gidildi. Zirvede bazı b",
+    "koordinatlar": {
+      "lat": 36.9832,
+      "lng": 30.7421
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "17.12.2026",
+    "kaynak": "İklim Haber",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://www.iklimhaber.org/15-yesil-ekonomi-konferansi-18-aralikta-bahcesehir-universitesinde/"
   }
 ]
