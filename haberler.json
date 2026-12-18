@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-18T17:12:15.807873+00:00",
+    "guncelleme": "2026-12-18T21:28:53.791121+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6748,
-    "haritaya_eklenen_yeni_kayit": 0,
+    "harita_kayit_sayisi": 6749,
+    "haritaya_eklenen_yeni_kayit": 1,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -96482,6 +96482,20 @@
       "ozet": "Yeşil Düşünce Derneği, Bahçeşehir Üniversitesi’nde “COP31 Sonrası İklim Finansmanı ve İklim Adaleti” temalı 15. Yeşil Ekonomi Konferansı’nı düzenliyor. Antalya’da düzenlenen COP31’e, iklim taahhütlerinin nasıl hayata geçirileceğine dair büyük beklentilerle gidildi. Zirvede bazı b",
       "lat": 36.9832,
       "lng": 30.7421,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-d8912867f451",
+      "baslik": "Maden sızıntısı, çevre katliamı, ÇED davası… Giresun, AKP Milletvekili Cantürk Alagöz’e teslim - Evrensel",
+      "konum": "Giresun",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "18.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUWRScm4tSDh4eW1rdERyTURPVGx0YWozbVZUQ052ejlJZkZ1RUp4YkswWkl0UFlNaEhRa0hOX0EzblZlZEdLMjVHWm9XaHlHdjhlVnoweV81aEtEaDVmb0M1WVpmdHlLREpSN1p5Rmk0b3U0b2RYZkwzbGQzRVoySHpIOGM4TWZzTTYtZDNlN3gwX0paS1Q3dE1xZmhzUWlSdmFOdXQ3ZmxjZVhWS2IyRUpxLVo5QmttSTdsRXI1bGtFTmtuYWtUYQ?oc=5",
+      "ozet": "Maden sızıntısı, çevre katliamı, ÇED davası… Giresun, AKP Milletvekili Cantürk Alagöz’e teslim Evrensel",
+      "lat": 40.976,
+      "lng": 38.3359,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }

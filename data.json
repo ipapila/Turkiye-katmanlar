@@ -122763,5 +122763,24 @@
     "kaynak": "İklim Haber",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://www.iklimhaber.org/15-yesil-ekonomi-konferansi-18-aralikta-bahcesehir-universitesinde/"
+  },
+  {
+    "id": "tarayici-d8912867f451",
+    "tip": "Ekolojik İhlal",
+    "ad": "Maden sızıntısı, çevre katliamı, ÇED davası… Giresun, AKP Milletvekili Cantürk Alagöz’e teslim - Evrensel",
+    "il": "Giresun",
+    "ilce": "",
+    "aciklama": "Maden sızıntısı, çevre katliamı, ÇED davası… Giresun, AKP Milletvekili Cantürk Alagöz’e teslim Evrensel",
+    "koordinatlar": {
+      "lat": 40.976,
+      "lng": 38.3359
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "18.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUWRScm4tSDh4eW1rdERyTURPVGx0YWozbVZUQ052ejlJZkZ1RUp4YkswWkl0UFlNaEhRa0hOX0EzblZlZEdLMjVHWm9XaHlHdjhlVnoweV81aEtEaDVmb0M1WVpmdHlLREpSN1p5Rmk0b3U0b2RYZkwzbGQzRVoySHpIOGM4TWZzTTYtZDNlN3gwX0paS1Q3dE1xZmhzUWlSdmFOdXQ3ZmxjZVhWS2IyRUpxLVo5QmttSTdsRXI1bGtFTmtuYWtUYQ?oc=5"
   }
 ]
