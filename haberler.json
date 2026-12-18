@@ -1,6 +1,6 @@
 {
   "meta": {
-    "guncelleme": "2026-12-18T09:01:47.061251+00:00",
+    "guncelleme": "2026-12-18T17:12:15.807873+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6748,
     "haritaya_eklenen_yeni_kayit": 0,
@@ -12,6 +12,16 @@
   },
   "haberler": [
     {
+      "id": "296a2e0cd629",
+      "baslik": "Süper Lig devleriyle anılmıştı! Sörloth'un yeni adresi belli oluyor",
+      "ozet": "Süper Lig devleriyle anılmıştı! Sörloth'un yeni adresi belli oluyor",
+      "url": "https://www.sozcu.com.tr/super-lig-devleriyle-anilmisti-sorlothun-yeni-adresi-belli-oluyor-p390817",
+      "tarih": "2026-12-18T15:24:33+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
       "id": "d88efef5d950",
       "baslik": "Kredi çekmek isteyenlere nefes aldıracak gelişme: Bankaların sıfır faizli nakit limitleri yükseldi",
       "ozet": "Kredi çekmek isteyenlere nefes aldıracak gelişme: Bankaların sıfır faizli nakit limitleri yükseldi",
@@ -19,6 +29,26 @@
       "tarih": "2026-12-18T07:56:36+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "eb3893d7029a",
+      "baslik": "Beş ülke Kayıp ve Zarar Fonu’ndan 83,6 Milyon Dolarlık Destek Alacak",
+      "ozet": "Ermenistan, Fildişi Sahili, Jamaika, Somali ve Vanuatu, COP27’de kurulması kararlaştırılan kayıp ve zarar fonunun ilk yararlanıcıları oldu. Mısır’daki COP27’de kurulması kararlaştırılan, Dubai’deki COP28’de ise işler hale getirilen Kayıp ve Zararlara Müdahale Fonu (FRLD), gelişme",
+      "url": "https://www.iklimhaber.org/bes-ulke-kayip-ve-zarar-fonundan-836-milyon-dolarlik-destek-alacak/",
+      "tarih": "2026-12-18T06:16:16+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "1fe2b982b788",
+      "baslik": "İklim İnkârcılığı Sözlüğü- 24: İklim Krizi Dinleri mi Hedef Alıyor?",
+      "ozet": "Farklı dini inançlara mensup iklim inkârcısı gruplar, dünyanın düzeninin ezeli ve ebedi olarak kurgulandığını söyleyerek, iklimin değişmediğini iddia ediyor. Ancak sanayi devrimi ile beraber insanlığın kömür, petrol ve gaz gibi fosil yakıtlara bel bağlaması ve ormansızlaşma iklim",
+      "url": "https://www.iklimhaber.org/iklim-inkarciligi-sozlugu-24-iklim-krizi-dinleri-mi-hedef-aliyor/",
+      "tarih": "2026-12-18T05:49:09+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
       "kaynak_turu": "rss"
     },
     {
@@ -199,6 +229,16 @@
       "tarih": "2026-12-16T10:14:43+00:00",
       "kaynak": "Google News",
       "kategori": "Çevre İhlali",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "39e9a09bf662",
+      "baslik": "İklim Krizi ve Fosil Yakıt Bağımlılığı Sofraları Vurdu: Türkiye’de Gıda Alım Gücü %45 Düştü",
+      "ozet": "Greenpeace, mevcut endüstriyel gıda sisteminin aileleri ve çiftçileri tekrarlayan fiyat şoklarına karşı savunmasız bıraktığı uyarısında bulunuyor. Bu şokların arkasında fosil yakıtlara ve sentetik gübrelere bağımlılık, jeopolitik istikrarsızlık ve iklim krizinin körüklediği aşırı",
+      "url": "https://www.iklimhaber.org/iklim-krizi-ve-fosil-yakit-bagimliligi-sofralari-vurdu-turkiyede-gida-alim-gucu-e-dustu/",
+      "tarih": "2026-12-16T09:20:30+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
       "kaynak_turu": "rss"
     },
     {
@@ -1969,46 +2009,6 @@
       "tarih": "2026-11-21T15:44:30+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "f4dcb5d1de82",
-      "baslik": "Eczacıbaşı, Kuzeyboru'ya set vermedi",
-      "ozet": "Eczacıbaşı, Kuzeyboru'ya set vermedi",
-      "url": "https://www.sozcu.com.tr/eczacibasi-kuzeyboruya-set-vermedi-p383281",
-      "tarih": "2026-11-21T14:21:39+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "4c71dd796ffa",
-      "baslik": "Tuvalu Çevre Bakanı Talia: “COP’lar Büyük Ülkelerin Ekonomilerini Kurtarma Yeri Değil”",
-      "ozet": "Tuvalu Çevre Bakanı Talia, bugün yayımlanması beklenen Çerçeve Karar taslak metninde fosil yakıtlardan çıkış ve karbon yakalama teknolojilerinin kırmızı çizgileri olduğunu söylerken, “Metni görene kadar direneceğim. İyimser olmaya çalışıyorum. Ancak vakit daralıyor” dedi. YAZI: B",
-      "url": "https://www.iklimhaber.org/tuvalu-cevre-bakani-talia-coplar-buyuk-ulkelerin-ekonomilerini-kurtarma-yeri-degil/",
-      "tarih": "2026-11-21T12:29:18+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "c52adca41eac",
-      "baslik": "Fon soruşturmasında yeni gelişme: \"Gildencrest Capital\" için MASAK raporu hazırlandı",
-      "ozet": "Fon soruşturmasında yeni gelişme: \"Gildencrest Capital\" için MASAK raporu hazırlandı",
-      "url": "https://www.sozcu.com.tr/fon-sorusturmasinda-yeni-gelisme-gildencrest-capital-icin-masak-raporu-hazirlandi-p383232",
-      "tarih": "2026-11-21T10:24:40+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "6a9d14beeb7f",
-      "baslik": "Ne doğal gaz ne kömür: Kışın topraktan blok blok kesip bedava ısınıyorlar",
-      "ozet": "Ne doğal gaz ne kömür: Kışın topraktan blok blok kesip bedava ısınıyorlar",
-      "url": "https://www.sozcu.com.tr/ne-dogal-gaz-ne-komur-kisin-topraktan-blok-blok-kesip-bedava-isiniyorlar-p383220",
-      "tarih": "2026-11-21T09:45:05+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
       "kaynak_turu": "rss"
     }
   ],
