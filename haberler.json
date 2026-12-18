@@ -1,6 +1,6 @@
 {
   "meta": {
-    "guncelleme": "2026-12-17T21:40:26.024422+00:00",
+    "guncelleme": "2026-12-18T09:01:47.061251+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6748,
     "haritaya_eklenen_yeni_kayit": 0,
@@ -11,6 +11,16 @@
     }
   },
   "haberler": [
+    {
+      "id": "d88efef5d950",
+      "baslik": "Kredi çekmek isteyenlere nefes aldıracak gelişme: Bankaların sıfır faizli nakit limitleri yükseldi",
+      "ozet": "Kredi çekmek isteyenlere nefes aldıracak gelişme: Bankaların sıfır faizli nakit limitleri yükseldi",
+      "url": "https://www.sozcu.com.tr/kredi-cekmek-isteyenlere-nefes-aldiracak-gelisme-bankalarin-sifir-faizli-nakit-limitleri-yukseldi-p390693",
+      "tarih": "2026-12-18T07:56:36+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "913193855a8a",
       "baslik": "Hürmüz Boğazı’nda peş peşe patlama: Sayı 4’e yükseldi",
@@ -1997,16 +2007,6 @@
       "ozet": "Ne doğal gaz ne kömür: Kışın topraktan blok blok kesip bedava ısınıyorlar",
       "url": "https://www.sozcu.com.tr/ne-dogal-gaz-ne-komur-kisin-topraktan-blok-blok-kesip-bedava-isiniyorlar-p383220",
       "tarih": "2026-11-21T09:45:05+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "891c0b7b0d82",
-      "baslik": "Üstündağ’dan FIVB Kongresi’nde 'daha adil voleybol' mesajı",
-      "ozet": "Üstündağ’dan FIVB Kongresi’nde 'daha adil voleybol' mesajı",
-      "url": "https://www.sozcu.com.tr/ustundagdan-fivb-kongresinde-daha-adil-voleybol-mesaji-p383205",
-      "tarih": "2026-11-21T08:41:30+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
