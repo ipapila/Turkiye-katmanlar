@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-19T08:49:15.271444+00:00",
+    "guncelleme": "2026-12-19T14:50:05.614877+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6750,
-    "haritaya_eklenen_yeni_kayit": 1,
+    "haritaya_eklenen_yeni_kayit": 0,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,26 @@
     }
   },
   "haberler": [
+    {
+      "id": "f73fbb5e9631",
+      "baslik": "Greenpeace verilere ulaştı: Afşin-Elbistan A Termik Santrali kirlilik yayıyor",
+      "ozet": "",
+      "url": "https://yesilgazete.org/greenpeace-verilere-ulasti-afsin-elbistan-a-termik-santrali-kirlilik-yayiyor/",
+      "tarih": "2026-12-19T14:49:45.172407+00:00",
+      "kaynak": "Yeşil Gazete",
+      "kategori": "Çevre Medyası",
+      "kaynak_turu": "web"
+    },
+    {
+      "id": "c1ca9720c29a",
+      "baslik": "Karadeniz'de İHA alarmı: Türk F-16'ları havalandı",
+      "ozet": "Karadeniz'de İHA alarmı: Türk F-16'ları havalandı",
+      "url": "https://www.sozcu.com.tr/karadeniz-de-iha-alarmi-turk-f-16-lari-havalandi-p392009",
+      "tarih": "2026-12-19T13:00:54+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "a7300d03ae82",
       "baslik": "Ülke şokta: 137 kişiyi öldüren yangını itfaiyeciler başlatmış",
@@ -1990,26 +2010,6 @@
       "kaynak": "Google News",
       "kategori": "ÇED Kararları",
       "kaynak_turu": "rss"
-    },
-    {
-      "id": "b99272213cfc",
-      "baslik": "“Acele Kamulaştırma Kıskacında Trakya” - Medya Keşan",
-      "ozet": "“Acele Kamulaştırma Kıskacında Trakya” Medya Keşan",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jd1lYYWwwLUp5X0dSdUlIMUtoLTFLZDdseTk2cnNNRGR6NDVScEZKaWhfUlhfcUJuOXJWVElUYTkzekJfcHprNXNlczdUb2pGTVlGUm0zTHVSUXlzQzdPZlBLTUs1aC1BTklSRVB5akJmN19fUzluSWdacG0?oc=5",
-      "tarih": "2026-11-22T18:22:00+00:00",
-      "kaynak": "Google News",
-      "kategori": "Kamulaştırma",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "1cd8ecb05574",
-      "baslik": "IUCN: Dünya çapında 16 kıyı kuşu türünün var kalma olasılığı düşüyor",
-      "ozet": "",
-      "url": "https://yesilgazete.org/iucn-dunya-capinda-16-kiyi-kusu-turunun-var-kalma-olasiligi-dusuyor/",
-      "tarih": "2026-11-22T10:34:46.720292+00:00",
-      "kaynak": "Yeşil Gazete",
-      "kategori": "Çevre Medyası",
-      "kaynak_turu": "web"
     }
   ],
   "harita_kayitlari": [
