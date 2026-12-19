@@ -1,6 +1,6 @@
 {
   "meta": {
-    "guncelleme": "2026-12-19T14:50:05.614877+00:00",
+    "guncelleme": "2026-12-19T18:58:45.503631+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6750,
     "haritaya_eklenen_yeni_kayit": 0,
@@ -11,6 +11,36 @@
     }
   },
   "haberler": [
+    {
+      "id": "1cd8ecb05574",
+      "baslik": "IUCN: Dünya çapında 16 kıyı kuşu türünün var kalma olasılığı düşüyor",
+      "ozet": "",
+      "url": "https://yesilgazete.org/iucn-dunya-capinda-16-kiyi-kusu-turunun-var-kalma-olasiligi-dusuyor/",
+      "tarih": "2026-12-19T18:58:25.826433+00:00",
+      "kaynak": "Yeşil Gazete",
+      "kategori": "Çevre Medyası",
+      "kaynak_turu": "web"
+    },
+    {
+      "id": "e07b5a81bae3",
+      "baslik": "Yasa dışı üreme hücresi ticareti operasyonu: 44 şüpheliden 3’ü tutuklandı",
+      "ozet": "Yasa dışı üreme hücresi ticareti operasyonu: 44 şüpheliden 3’ü tutuklandı",
+      "url": "https://www.sozcu.com.tr/yasa-disi-ureme-hucresi-ticareti-operasyonu-44-supheliden-3-u-tutuklandi-p392035",
+      "tarih": "2026-12-19T15:22:28+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "0ebf1c0e86ed",
+      "baslik": "Rusya’da askeri hastanede yangın: 7 asker hayatını kaybetti",
+      "ozet": "Rusya’da askeri hastanede yangın: 7 asker hayatını kaybetti",
+      "url": "https://www.sozcu.com.tr/rusya-da-askeri-hastanede-yangin-7-asker-hayatini-kaybetti-p392032",
+      "tarih": "2026-12-19T15:05:23+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "f73fbb5e9631",
       "baslik": "Greenpeace verilere ulaştı: Afşin-Elbistan A Termik Santrali kirlilik yayıyor",
@@ -1979,36 +2009,6 @@
       "tarih": "2026-11-23T09:28:09+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "27f3f1e537aa",
-      "baslik": "COP31’de Fırsat Kaçtı: “Fosil Yakıtlara Bağımlılık Sürüyor”",
-      "ozet": "Fosil yakıtlardan çıkış ve iklim finansmanı konularındaki görüş ayrılıkları nedeniyle planlanan kapanış saatini 48 saat aşarak Birleşmiş Milletler tarihinin en uzun iklim zirvesi olarak kayıtlara geçen COP31’den talihsiz bir sonuç çıktı ve zirve, fosil yakıtlardan çıkış konusunda",
-      "url": "https://www.iklimhaber.org/cop31de-firsat-kacti-fosil-yakitlara-bagimlilik-suruyor/",
-      "tarih": "2026-11-23T09:23:49+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "2f1b1282e99a",
-      "baslik": "Yollardaki radarlarla ilgili gerçek ortaya çıktı: Sürücülerin hız hesabı değişecek",
-      "ozet": "Yollardaki radarlarla ilgili gerçek ortaya çıktı: Sürücülerin hız hesabı değişecek",
-      "url": "https://www.sozcu.com.tr/yollardaki-radarlarla-ilgili-gercek-ortaya-cikti-suruculerin-hiz-hesabi-degisecek-p383700",
-      "tarih": "2026-11-23T09:12:52+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "29fd2aabc6d7",
-      "baslik": "Zafer Partili Aslan: \"COP31 bitti, şimdi Türkiye'nin korunamayan doğal varlıklarını konuşma zamanı\" - Anka Haber",
-      "ozet": "Zafer Partili Aslan: \"COP31 bitti, şimdi Türkiye'nin korunamayan doğal varlıklarını konuşma zamanı\" Anka Haber",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSkRSYzFxc3JrcVBPRnBJNG1YQzBxcnVnNGlPMjhNSkMzRGM4eTdfZWU3T0RGNU5vWGZFZHFMcmN6LTJEeS16eEF4TGdET05udVZmeUxhREtrZDJqY0cyMkRuRGJpT0ZIOHhOMXhmTGlEY3A4REhST0h5VHZ6R3M2QVBfU3hkdzVIclo2ZWZKR3Q0QUY0RkJuVWdrUTdaNU1SNUhWMEQtUENEVGFfTHZ0d1BONWRqdXNKRllZYldjLVNXYUdrMTA3bEl4NnI?oc=5",
-      "tarih": "2026-11-23T07:48:24+00:00",
-      "kaynak": "Google News",
-      "kategori": "ÇED Kararları",
       "kaynak_turu": "rss"
     }
   ],
