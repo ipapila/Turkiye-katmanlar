@@ -1,6 +1,6 @@
 {
   "meta": {
-    "guncelleme": "2026-12-20T14:59:44.460394+00:00",
+    "guncelleme": "2026-12-20T19:08:11.730549+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6750,
     "haritaya_eklenen_yeni_kayit": 0,
@@ -11,6 +11,16 @@
     }
   },
   "haberler": [
+    {
+      "id": "deea3af9371c",
+      "baslik": "Cumhurbaşkanı Erdoğan'dan şehit Piyade Er Mehmet Emin Topuz'un ailesine başsağlığı mesajı",
+      "ozet": "Cumhurbaşkanı Erdoğan'dan şehit Piyade Er Mehmet Emin Topuz'un ailesine başsağlığı mesajı",
+      "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-dan-sehit-piyade-er-mehmet-emin-topuz-un-ailesine-bassagligi-mesaji-p392255",
+      "tarih": "2026-12-20T16:10:36+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "6f97df2d560c",
       "baslik": "Hülya Avşar ve Murat Dalkılıç restleşti, yapımcı sozcu.com.tr'ye konuştu! İşte krizin perde arkası",
@@ -1997,16 +2007,6 @@
       "ozet": "İklim Ağı, Küresel Kuzey ülkelerinin somut adımlar atmak konusunda isteksiz davranmasının, petrol üreticisi ülkelerin ise fosil yakıtlardan çıkış yerine etkinliği kanıtlanmamış, iklim eylemini geciktirici çözümlerde ısrar ederek müzakereleri tıkamasının, COP31’de ortak bir uzlaşm",
       "url": "https://www.iklimhaber.org/iklim-agi-cop31-fosil-yakitlardan-kopamadi/",
       "tarih": "2026-11-24T08:17:57+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "b9a4a3b7a789",
-      "baslik": "COP31’in Ardından İklim Diplomasisinde Reform Çağrıları Yükseliyor",
-      "ozet": "COP31’in başarısızlıkla sonuçlanması, BM iklim zirvelerinde acil reforma gidilmesi çağrılarını da beraberinde getirdi. Aralarında ABD Eski Başkan Yardımcısı Al Gore’un da bulunduğu iklim liderleri, Antalya Zirvesi’nin ardından uzlaşı esasına dayalı karar alma kuralının değiştiril",
-      "url": "https://www.iklimhaber.org/cop31in-ardindan-iklim-diplomasisinde-reform-cagrilari-yukseliyor/",
-      "tarih": "2026-11-24T06:30:42+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
       "kaynak_turu": "rss"
