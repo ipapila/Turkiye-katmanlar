@@ -1,6 +1,6 @@
 {
   "meta": {
-    "guncelleme": "2026-12-19T18:58:45.503631+00:00",
+    "guncelleme": "2026-12-20T08:55:29.906917+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6750,
     "haritaya_eklenen_yeni_kayit": 0,
@@ -11,6 +11,36 @@
     }
   },
   "haberler": [
+    {
+      "id": "6f97df2d560c",
+      "baslik": "Hülya Avşar ve Murat Dalkılıç restleşti, yapımcı sozcu.com.tr'ye konuştu! İşte krizin perde arkası",
+      "ozet": "Hülya Avşar ve Murat Dalkılıç restleşti, yapımcı sozcu.com.tr'ye konuştu! İşte krizin perde arkası",
+      "url": "https://www.sozcu.com.tr/hulya-avsar-ve-murat-dalkilic-restlesti-yapimci-sozcu-com-tr-ye-konustu-iste-krizin-perde-arkasi-p392133",
+      "tarih": "2026-12-20T07:45:58+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "cc05ed36b3fa",
+      "baslik": "Mert Hakan Yandaş dev kulübe resti çekti: Ben Fenerbahçe için hapis yattım",
+      "ozet": "Mert Hakan Yandaş dev kulübe resti çekti: Ben Fenerbahçe için hapis yattım",
+      "url": "https://www.sozcu.com.tr/mert-hakan-yandas-dev-kulube-resti-cekti-ben-fenerbahce-icin-hapis-yattim-p392130",
+      "tarih": "2026-12-20T07:29:19+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "d25029114bbc",
+      "baslik": "Özcan Deniz’in 30 yıllık birikimi böyle eridi: “O cümleyi kurduğum an kıyamet koptu”",
+      "ozet": "Özcan Deniz’in 30 yıllık birikimi böyle eridi: “O cümleyi kurduğum an kıyamet koptu”",
+      "url": "https://www.sozcu.com.tr/ozcan-deniz-in-30-yillik-birikimi-boyle-eridi-o-cumleyi-kurdugum-an-kiyamet-koptu-p392123",
+      "tarih": "2026-12-20T07:16:33+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "1cd8ecb05574",
       "baslik": "IUCN: Dünya çapında 16 kıyı kuşu türünün var kalma olasılığı düşüyor",
@@ -1977,36 +2007,6 @@
       "ozet": "COP31’in başarısızlıkla sonuçlanması, BM iklim zirvelerinde acil reforma gidilmesi çağrılarını da beraberinde getirdi. Aralarında ABD Eski Başkan Yardımcısı Al Gore’un da bulunduğu iklim liderleri, Antalya Zirvesi’nin ardından uzlaşı esasına dayalı karar alma kuralının değiştiril",
       "url": "https://www.iklimhaber.org/cop31in-ardindan-iklim-diplomasisinde-reform-cagrilari-yukseliyor/",
       "tarih": "2026-11-24T06:30:42+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "17cc996e12a8",
-      "baslik": "New York borsasında yapay zeka rallisi: Nasdaq yüzde 6,51 yükseldi",
-      "ozet": "New York borsasında yapay zeka rallisi: Nasdaq yüzde 6,51 yükseldi",
-      "url": "https://www.sozcu.com.tr/new-york-borsasinda-yapay-zeka-rallisi-nasdaq-yuzde-6-51-yukseldi-p383854",
-      "tarih": "2026-11-23T22:27:24+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "ff796fdf1eed",
-      "baslik": "İzmir'de baba-oğulun sır ölümü! Ormanda cansız bedenleri bulundu",
-      "ozet": "İzmir'de baba-oğulun sır ölümü! Ormanda cansız bedenleri bulundu",
-      "url": "https://www.sozcu.com.tr/izmir-de-baba-ogulun-sir-olumu-ormanda-cansiz-bedenleri-bulundu-p383714",
-      "tarih": "2026-11-23T10:12:43+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "ee5115f5c60a",
-      "baslik": "Türkiye’de Meraların Yaklaşık Yüzde 70’i Bozulmuş Durumda!",
-      "ozet": "Erozyonla kaybedilen toprağın yarısından fazlasının meralardan taşındığına dikkat çeken TEMA Vakfı, 23-29 Kasım Erozyonla Mücadele Haftası’nda “Meralar Bozulmasın, Toprak Yok Olmasın” çağrısı yaptı. Vakfın Yönetim Kurulu Başkanı Deniz Ataç ise “1960’ta yaklaşık 29 milyon hektar o",
-      "url": "https://www.iklimhaber.org/turkiyede-meralarin-yaklasik-yuzde-70i-bozulmus-durumda/",
-      "tarih": "2026-11-23T09:28:09+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
       "kaynak_turu": "rss"
