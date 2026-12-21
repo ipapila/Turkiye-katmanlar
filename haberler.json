@@ -1,6 +1,6 @@
 {
   "meta": {
-    "guncelleme": "2026-12-21T09:57:08.515441+00:00",
+    "guncelleme": "2026-12-21T20:39:19.220911+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6750,
     "haritaya_eklenen_yeni_kayit": 0,
@@ -11,6 +11,36 @@
     }
   },
   "haberler": [
+    {
+      "id": "afded1f307be",
+      "baslik": "Dev nükleer reaktörde sona yaklaştılar: 157 yakıt demeti yerleştirilecek",
+      "ozet": "Dev nükleer reaktörde sona yaklaştılar: 157 yakıt demeti yerleştirilecek",
+      "url": "https://www.sozcu.com.tr/dev-nukleer-reaktorde-sona-yaklastilar-157-yakit-demeti-yerlestirilecek-p392539",
+      "tarih": "2026-12-21T18:44:19+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "1851ab20f394",
+      "baslik": "TFF olağanüstü toplanıyor! Resmi açıklama geldi",
+      "ozet": "TFF olağanüstü toplanıyor! Resmi açıklama geldi",
+      "url": "https://www.sozcu.com.tr/tff-olaganustu-toplaniyor-resmi-aciklama-geldi-p392525",
+      "tarih": "2026-12-21T17:06:29+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "0942f18c367e",
+      "baslik": "Küresel Dayanışma Testi: İklim Adaleti",
+      "ozet": "Yoksulluk ve açlıkla, çatışmalar ve iklim değişikliğine yol açan çevresel bozulmayla mücadele edebilmek için küresel ölçekte insan dayanışmasına ihtiyaç duyuluyor. Bugün dünyanın en çok ihtiyaç duyduğu dayanışma ihtiyaçlarından birini ise gelişmekte olan ülkelerin uyum finansmanı",
+      "url": "https://www.iklimhaber.org/kuresel-dayanisma-testi-iklim-adaleti/",
+      "tarih": "2026-12-21T10:28:00+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "5176d7a89653",
       "baslik": "Guterres’in 10 Yıllık BM Mesaisi Bitiyor",
@@ -1977,36 +2007,6 @@
       "ozet": "Galatasaray'da tarih tekerrür etti! Deniz Gül'ün golünden sonraki görüntülere yorum yağdı",
       "url": "https://www.sozcu.com.tr/galatasaray-da-tarih-tekerrur-etti-deniz-gul-un-golunden-sonraki-goruntulere-yorum-yagdi-p384125",
       "tarih": "2026-11-24T20:27:17+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "c7044d24038f",
-      "baslik": "Borsa günün ilk yarısında negatif seyretti -24 Kasım 2026",
-      "ozet": "Borsa günün ilk yarısında negatif seyretti -24 Kasım 2026",
-      "url": "https://www.sozcu.com.tr/borsa-gunun-ilk-yarisinda-negatif-seyretti-24-kasim-2026-p384012",
-      "tarih": "2026-11-24T12:47:01+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "469dfb3315a9",
-      "baslik": "İran'da dolar 284 bin tümene yükselerek tarihi rekor kırdı",
-      "ozet": "İran'da dolar 284 bin tümene yükselerek tarihi rekor kırdı",
-      "url": "https://www.sozcu.com.tr/iran-da-dolar-284-bin-tumene-yukselerek-tarihi-rekor-kirdi-p384056",
-      "tarih": "2026-11-24T12:46:44+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "7d5e69613554",
-      "baslik": "Dizi sektöründe indirim krizi: İlker Aksum'dan ücret indirimi teklifine rest",
-      "ozet": "Dizi sektöründe indirim krizi: İlker Aksum'dan ücret indirimi teklifine rest",
-      "url": "https://www.sozcu.com.tr/dizi-sektorunde-indirim-krizi-ilker-aksum-dan-ucret-indirimi-teklifine-rest-p384037",
-      "tarih": "2026-11-24T11:47:59+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
