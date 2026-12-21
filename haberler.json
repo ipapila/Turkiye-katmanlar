@@ -1,6 +1,6 @@
 {
   "meta": {
-    "guncelleme": "2026-12-20T19:08:11.730549+00:00",
+    "guncelleme": "2026-12-21T09:57:08.515441+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6750,
     "haritaya_eklenen_yeni_kayit": 0,
@@ -11,6 +11,26 @@
     }
   },
   "haberler": [
+    {
+      "id": "5176d7a89653",
+      "baslik": "Guterres’in 10 Yıllık BM Mesaisi Bitiyor",
+      "ozet": "31 Aralık’ta görevinden ayrılacak olan BM Genel Sekreteri António Guterres’in ardından halefinin kim olacağı hâlâ belirsiz. Açık Denizler Anlaşması ve tarihî yargı kararlarıyla umut veren son on yıl; plastik müzakerelerindeki çıkmaz, iklim finansmanı açığı ve 1,5 derece eşiğinin ",
+      "url": "https://www.iklimhaber.org/guterresin-10-yillik-bm-mesaisi-bitiyor/",
+      "tarih": "2026-12-21T08:31:12+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "0ae75d5708e0",
+      "baslik": "2027 Rekor Sıcaklıklara Gebe",
+      "ozet": "Fosil yakıt tüketimi ve buna bağlı olarak emisyonlar artmaya devam eder ve azaltım ve uyum önlemleri yetersiz kalırsa, önümüzdeki on yıllar daha yüksek sıcaklıkları ve aşırı olaylara daha fazla maruz kalmayı beraberinde getirecek. 2027 yılı, güçlü bir El Niño olayının olası şidde",
+      "url": "https://www.iklimhaber.org/2027-rekor-sicakliklara-gebe/",
+      "tarih": "2026-12-21T07:41:03+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "deea3af9371c",
       "baslik": "Cumhurbaşkanı Erdoğan'dan şehit Piyade Er Mehmet Emin Topuz'un ailesine başsağlığı mesajı",
@@ -1989,26 +2009,6 @@
       "tarih": "2026-11-24T11:47:59+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "92b5a1569492",
-      "baslik": "İklim Krizinde Savunuculuk ve Hakları Tüm Kuşaklar Olarak Birlikte Düşünmek Mümkün!",
-      "ozet": "Gençlerin ifade özgürlüğünü ve güvenliğini korumanın, hepimizin ortak sorumluluğu olduğunun farkındayız. Biliyoruz ki yaşama, tüm çeşitliliğiyle ev sahipliği yapan eşit, özgür, adil ve barışçıl bir gezegen ancak birlikte mümkün. YAZI: Sinem Sefa Akay, Roots & Shoots Türkiye Üyesi",
-      "url": "https://www.iklimhaber.org/iklim-krizinde-savunuculuk-ve-haklari-tum-kusaklar-olarak-birlikte-dusunmek-mumkun/",
-      "tarih": "2026-11-24T09:11:26+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "720d4cca94b6",
-      "baslik": "İklim Ağı: “COP31 Fosil Yakıtlardan Kopamadı”",
-      "ozet": "İklim Ağı, Küresel Kuzey ülkelerinin somut adımlar atmak konusunda isteksiz davranmasının, petrol üreticisi ülkelerin ise fosil yakıtlardan çıkış yerine etkinliği kanıtlanmamış, iklim eylemini geciktirici çözümlerde ısrar ederek müzakereleri tıkamasının, COP31’de ortak bir uzlaşm",
-      "url": "https://www.iklimhaber.org/iklim-agi-cop31-fosil-yakitlardan-kopamadi/",
-      "tarih": "2026-11-24T08:17:57+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
       "kaynak_turu": "rss"
     }
   ],
