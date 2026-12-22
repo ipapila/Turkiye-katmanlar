@@ -122801,5 +122801,24 @@
     "kaynak": "Sözcü",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://www.sozcu.com.tr/istanbul-da-yeni-emlak-tuzagi-kentsel-donusume-girecek-daireleri-boyle-gizliyorlar-p391953"
+  },
+  {
+    "id": "tarayici-4553f3c8c384",
+    "tip": "Ekolojik İhlal",
+    "ad": "Trakya’nın Tarım Toprakları Tehlikede - Tekirdağ Habertrak Gazetesi",
+    "il": "Tekirdağ",
+    "ilce": "",
+    "aciklama": "Trakya’nın Tarım Toprakları Tehlikede Tekirdağ Habertrak Gazetesi",
+    "koordinatlar": {
+      "lat": 40.8662,
+      "lng": 27.4039
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "22.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYktEVUVJOGRfQ0NySFJVWGxJTFgtdmRSZnVSMzZxd3EtZGpESVFPX3ExT1hQQ3ZzN09jNndad25SVnpCMkw1SHJ5MVUyUVdFQWQ0MWg1MDA4Z2FXNV9sc1EyeXl1TmZMU2NreXRuQXhKYndsaWRjc1Z6N1o1bFNUNnZqX3hVOGVx?oc=5"
   }
 ]
