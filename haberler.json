@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-22T18:34:51.723620+00:00",
+    "guncelleme": "2026-12-23T09:25:36.073146+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6752,
-    "haritaya_eklenen_yeni_kayit": 1,
+    "harita_kayit_sayisi": 6754,
+    "haritaya_eklenen_yeni_kayit": 2,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,76 @@
     }
   },
   "haberler": [
+    {
+      "id": "a8099272eff4",
+      "baslik": "Son dakika... Konya’da çöken binada can kaybı 3'e yükseldi",
+      "ozet": "Son dakika... Konya’da çöken binada can kaybı 3'e yükseldi",
+      "url": "https://www.sozcu.com.tr/son-dakika-konya-da-coken-binada-can-kaybi-3-e-yukseldi-p392961",
+      "tarih": "2026-12-23T09:11:28+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "9b3c5ed11d5d",
+      "baslik": "Milyonları ilgilendiren hesap değişti: Kişi başına katkı 206 bin 237 lira oldu",
+      "ozet": "Milyonları ilgilendiren hesap değişti: Kişi başına katkı 206 bin 237 lira oldu",
+      "url": "https://www.sozcu.com.tr/milyonlari-ilgilendiren-hesap-degisti-kisi-basina-katki-206-bin-237-lira-oldu-p392978",
+      "tarih": "2026-12-23T08:55:48+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "e8e08bda81c8",
+      "baslik": "Çiftlikte ata cinsel istismarla suçlanan sanığa 40 bin ek suçlama",
+      "ozet": "Çiftlikte ata cinsel istismarla suçlanan sanığa 40 bin ek suçlama",
+      "url": "https://www.sozcu.com.tr/ciftlikte-ata-cinsel-istismarla-suclanan-saniga-40-bin-ek-suclama-p392972",
+      "tarih": "2026-12-23T08:33:38+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "d3fa68f9e23e",
+      "baslik": "BM: El Niño Ocak Ayında Zirve Yapacak ve Aylarca “Çok Güçlü” Kalacak",
+      "ozet": "Dünya Meteoroloji Örgütü, “son derece güçlü” olan El Nino’nun 2027’nin ilerleyen dönemlerine kadar aşırı hava olayları riskini artıracağını açıkladı. Dünya Meteoroloji Örgütü (WMO), El Niño’nun ocak ayında zirve yapmasının beklendiğini açıklayarak, ısınmanın önümüzdeki üç ay boyu",
+      "url": "https://www.iklimhaber.org/bm-el-nino-ocak-ayinda-zirve-yapacak-ve-aylarca-cok-guclu-kalacak/",
+      "tarih": "2026-12-23T08:04:13+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "44c4a3bf8da8",
+      "baslik": "2027 yılı çevre cezaları belli oldu: Milyonlarca liralık ceza 1 Ocak'ta devrede - Gazete Oksijen",
+      "ozet": "2027 yılı çevre cezaları belli oldu: Milyonlarca liralık ceza 1 Ocak'ta devrede Gazete Oksijen",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGNWNkxfT3lyUTJOSjlqeU5TMW5aSTJNQVNtLWw0Y2dmbEhFZlUxbnRXcEV0SlNCVzhCYy1oSW1ScnB5Z0JYZWNwUUk1aGZSWDBxRFdtT2lkMkJWaTE2d1hzSjFIVVE5TURBSWRBaklwQ2txZDV0enNfS3JyZmNPSEZZTUlrakIwN2VmTXZtVHJuTXdDSl9TeDdFQlJ4UXhNTXJRRHpBQkIwV2tDc2hKbFE5N1RCWHgwVUE?oc=5",
+      "tarih": "2026-12-23T07:26:00+00:00",
+      "kaynak": "Google News",
+      "kategori": "Çevre İhlali",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "f7d9d0dac567",
+      "baslik": "Kilis’te sürücüsüne ağır yaptırım uygulanan ters yön ihlali - dikGAZETE.com",
+      "ozet": "Kilis’te sürücüsüne ağır yaptırım uygulanan ters yön ihlali dikGAZETE.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZmFxMDczNHNhNE9LdzRkSWNJa1BFQjlJNm9LSEgzb3p1bnFMaVNvYmtJUmstUjZiY3hCS0p2NnZWeV9hbDVGRVAyM2hqcm00T3FQaDlrQVFaSk0waUJIakV1UUxMYWJIWFd2Tzg3a2NDNnpDUkN3LVlDcUtpLTJGRF9xNkhSS254M1h6T1JCOWtaclZMQXZuQmdialk4UlNjdEctZXVfOA?oc=5",
+      "tarih": "2026-12-23T07:06:20+00:00",
+      "kaynak": "Google News",
+      "kategori": "Çevre İhlali",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "22920816b39e",
+      "baslik": "2027 çevre cezaları belli oldu! İhlal yapanlara milyonluk yaptırım - Ülke TV",
+      "ozet": "2027 çevre cezaları belli oldu! İhlal yapanlara milyonluk yaptırım Ülke TV",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSzRPNHhuOVFVVWlwRjNhdGZLeFNONWcyVWRWdnZXLUFIczNodU8ybU5uX0JVczhzejh6UU9yT2RHS0VfbVFqWHQ4cDMxTGJnS29Zci1JcHVPR3pwQUNsU1lQUHlnWm1faGJ4aGJLNXVfOUd3Y1hBWnZFTm9ReXN4dkpMMHVSOVdqeFRIWncwMVlBd9IBlwFBVV95cUxPVFFhTFZyYWd2SllBUk9QM0h2LTJvM2lLWWRJcjNrZFdhSzZlWGxtX2k4VzJFWnhqR2NsUHFSWU8yS29QX0d3dmc1VTNrenJrS1JIMGJ5R05JS29HeTl6eHlRbEpDVlRiT3piZmRSa0tPRjNiSW5sOHg1UXU4bkM5dXN0NVZIM19FYzVPaHpjakxROTFoTXMw?oc=5",
+      "tarih": "2026-12-23T05:03:00+00:00",
+      "kaynak": "Google News",
+      "kategori": "Çevre İhlali",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "93dfbd750851",
       "baslik": "Deniz tabanına 90 metrelik çelik temeller yerleştirdiler: Dev santral 2028'de faaliyete geçecek",
@@ -1939,76 +2009,6 @@
       "tarih": "2026-11-27T07:52:22+00:00",
       "kaynak": "Google News",
       "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "aa3bc749482f",
-      "baslik": "Kocaeli'de Çevre İhlalleri ve Usulsüz Hafriyatlara Ağır Cezalar - https://www.ajansturkhaber.com/",
-      "ozet": "Kocaeli'de Çevre İhlalleri ve Usulsüz Hafriyatlara Ağır Cezalar https://www.ajansturkhaber.com/",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDlYZDZrTmJObW5wTkdjcWhNWkgxQkNCTXBrVUJJQXRBcU1MdHRWZWZ6MjFaMnVmWFdTeGNpOWVxaHJoQXB6VWxxRnJtbkxURHZtdlhybjFOV1ZtSHJncWUwWnlsaEtvN2NXTkpfU21FWkZHXy1ULUw2eGt4M1lCM1EyVDlHeWJBS2dvWUJUQ2YxOXZoUk0tSWhlT1lqN3ZhSHE5Qg?oc=5",
-      "tarih": "2026-11-27T07:52:22+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "61cd1040d79d",
-      "baslik": "Bulgaristan'da kıyıya vuran gizemli konteyner 22 gün sonra açıldı",
-      "ozet": "Bulgaristan'da kıyıya vuran gizemli konteyner 22 gün sonra açıldı",
-      "url": "https://www.sozcu.com.tr/bulgaristan-da-kiyiya-vuran-gizemli-konteyner-22-gun-sonra-acildi-p384711",
-      "tarih": "2026-11-26T18:39:00+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "a6ba53cf8040",
-      "baslik": "Deniz evleri yutmasın diye harekete geçtiler: Kıyıları korumak için milyonlar harcayacaklar",
-      "ozet": "Deniz evleri yutmasın diye harekete geçtiler: Kıyıları korumak için milyonlar harcayacaklar",
-      "url": "https://www.sozcu.com.tr/deniz-karayi-yutmasin-diye-harekete-gectiler-kiyilari-korumak-icin-milyonlar-harcayacaklar-p384707",
-      "tarih": "2026-11-26T18:22:51+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "63d253d1ab35",
-      "baslik": "Borsa günün ilk yarısında pozitif seyretti -26 Kasım 2026",
-      "ozet": "Borsa günün ilk yarısında pozitif seyretti -26 Kasım 2026",
-      "url": "https://www.sozcu.com.tr/borsa-gunun-ilk-yarisinda-pozitif-seyretti-26-kasim-2026-p384614",
-      "tarih": "2026-11-26T10:57:31+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "b12cf297682d",
-      "baslik": "AYM, İmamoğlu’nun hak ihlali başvurusunu reddetti - Canlı Gaste",
-      "ozet": "AYM, İmamoğlu’nun hak ihlali başvurusunu reddetti Canlı Gaste",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVC1KR2U2WlZJc0pqSndSTjU1SXh0Z05fY240dzJYS3c5WjQ3TnNOZDJyS0xLLUFheFFsUHFNVzN4RDY5WjNBWmZsNzNTRFo0bUgtU2w3VnZkLXVBN2JaQmN2M3d0SnZYN0s0Q3ZiZl9Lanh6TndnUk9NR2E3ZFJVc0NHNDZPaEdHdnJr?oc=5",
-      "tarih": "2026-11-26T09:59:31+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "12a96d704837",
-      "baslik": "Gezegenimiz İlk Kez Altı Gün Üst Üste 2 Derece Isınma Eşiğini Aştı",
-      "ozet": "Dünya, sanayi öncesi döneme göre sıcaklıkların 2 derece daha yüksek seyrettiği altı günü art arda ilk kez yaşadı. Küresel günlük yüzey sıcaklığı pazartesi günü referans dönemin 2,24 derece üzerine çıkarak rekor kırdı. Sıcaklık rekorunun devam etmesi beklenirken, bilim insanları, ",
-      "url": "https://www.iklimhaber.org/gezegenimiz-ilk-kez-alti-gun-ust-uste-2-derece-isinma-esigini-asti/",
-      "tarih": "2026-11-26T08:00:00+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "6790f95900f6",
-      "baslik": "OPEC COP31’de Müzakerelerin Çökmesinden AB’yi Sorumlu Tuttu",
-      "ozet": "OPEC ülkeleri fosil yakıtlardan uzaklaşmaya yönelik ifadelere karşı çıkmış ve karbon yakalama teknolojilerine atıfta bulunulmasını desteklemişti. Çok sayıda ülke de petrol zengini devletleri süreç üzerinde aşırı nüfuz kullanmakla suçlamıştı. OPEC Genel Sekreteri Haitham Al Ghais,",
-      "url": "https://www.iklimhaber.org/opec-cop31de-muzakerelerin-cokmesinden-abyi-sorumlu-tuttu/",
-      "tarih": "2026-11-26T07:45:40+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
       "kaynak_turu": "rss"
     }
   ],
@@ -96538,6 +96538,34 @@
       "ozet": "Zonguldak’ta hijyen ihlalleri belirlenen döner işletmesine süresiz kapatma dikGAZETE.com",
       "lat": 41.5573,
       "lng": 31.6802,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-f7d9d0dac567",
+      "baslik": "Kilis’te sürücüsüne ağır yaptırım uygulanan ters yön ihlali - dikGAZETE.com",
+      "konum": "Kilis",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "23.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZmFxMDczNHNhNE9LdzRkSWNJa1BFQjlJNm9LSEgzb3p1bnFMaVNvYmtJUmstUjZiY3hCS0p2NnZWeV9hbDVGRVAyM2hqcm00T3FQaDlrQVFaSk0waUJIakV1UUxMYWJIWFd2Tzg3a2NDNnpDUkN3LVlDcUtpLTJGRF9xNkhSS254M1h6T1JCOWtaclZMQXZuQmdialk4UlNjdEctZXVfOA?oc=5",
+      "ozet": "Kilis’te sürücüsüne ağır yaptırım uygulanan ters yön ihlali dikGAZETE.com",
+      "lat": 36.7396,
+      "lng": 37.1056,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-a8099272eff4",
+      "baslik": "Son dakika... Konya’da çöken binada can kaybı 3'e yükseldi",
+      "konum": "Konya",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "23.12.2026",
+      "url": "https://www.sozcu.com.tr/son-dakika-konya-da-coken-binada-can-kaybi-3-e-yukseldi-p392961",
+      "ozet": "Son dakika... Konya’da çöken binada can kaybı 3'e yükseldi",
+      "lat": 37.7563,
+      "lng": 32.5447,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }

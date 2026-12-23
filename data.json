@@ -122839,5 +122839,43 @@
     "kaynak": "Google News",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQTkyRG14VC1OcnE5ZTloUmFXc1hqeGZ1NElUcWFnWlRsdGZqSHRHN0R0Ykd2RGo2V3VmNkhsWjZxY0ZLUWwtLVk2RFdBd1hvRkRCNGY1cm5rRkdRdFY1TXBPV2xGb1NqUUx4U3pFM1NYWFJyaDNHWWtlWFR5aVd4SEZsbXQwUGxReFM2S2JRSjFUN1o4NzFWTERISl9mRzBFLUhfVUdLLVVpejZHVDNPZVJmQUpMRFhMbDV3?oc=5"
+  },
+  {
+    "id": "tarayici-f7d9d0dac567",
+    "tip": "Ekolojik İhlal",
+    "ad": "Kilis’te sürücüsüne ağır yaptırım uygulanan ters yön ihlali - dikGAZETE.com",
+    "il": "Kilis",
+    "ilce": "",
+    "aciklama": "Kilis’te sürücüsüne ağır yaptırım uygulanan ters yön ihlali dikGAZETE.com",
+    "koordinatlar": {
+      "lat": 36.7396,
+      "lng": 37.1056
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "23.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZmFxMDczNHNhNE9LdzRkSWNJa1BFQjlJNm9LSEgzb3p1bnFMaVNvYmtJUmstUjZiY3hCS0p2NnZWeV9hbDVGRVAyM2hqcm00T3FQaDlrQVFaSk0waUJIakV1UUxMYWJIWFd2Tzg3a2NDNnpDUkN3LVlDcUtpLTJGRF9xNkhSS254M1h6T1JCOWtaclZMQXZuQmdialk4UlNjdEctZXVfOA?oc=5"
+  },
+  {
+    "id": "tarayici-a8099272eff4",
+    "tip": "Ekolojik İhlal",
+    "ad": "Son dakika... Konya’da çöken binada can kaybı 3'e yükseldi",
+    "il": "Konya",
+    "ilce": "",
+    "aciklama": "Son dakika... Konya’da çöken binada can kaybı 3'e yükseldi",
+    "koordinatlar": {
+      "lat": 37.7563,
+      "lng": 32.5447
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "23.12.2026",
+    "kaynak": "Sözcü",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://www.sozcu.com.tr/son-dakika-konya-da-coken-binada-can-kaybi-3-e-yukseldi-p392961"
   }
 ]
