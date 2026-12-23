@@ -1,8 +1,8 @@
 {
   "meta": {
-    "guncelleme": "2026-12-23T09:25:36.073146+00:00",
+    "guncelleme": "2026-12-23T18:29:19.889268+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6754,
+    "harita_kayit_sayisi": 6756,
     "haritaya_eklenen_yeni_kayit": 2,
     "kaynaklar": {
       "rss": 9,
@@ -11,6 +11,36 @@
     }
   },
   "haberler": [
+    {
+      "id": "4210b63824e6",
+      "baslik": "Konya milletvekili Ali Yüksel partisinden istifa etti",
+      "ozet": "Konya milletvekili Ali Yüksel partisinden istifa etti",
+      "url": "https://www.sozcu.com.tr/konya-milletvekili-ali-yuksel-partisinden-istifa-etti-p393100",
+      "tarih": "2026-12-23T17:40:14+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "8b6895ca88c7",
+      "baslik": "Denizlerde avlayacak balık bulamayınca çözümü kafeslerde buldular",
+      "ozet": "Denizlerde avlayacak balık bulamayınca çözümü kafeslerde buldular",
+      "url": "https://www.sozcu.com.tr/denizlerde-avlayacak-balik-bulamayinca-cozumu-kafeslerde-buldular-p393079",
+      "tarih": "2026-12-23T14:46:13+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "45f19078171f",
+      "baslik": "Çevre cezalarında yeni dönem: İhlal yapan milyonlar ödeyecek - Tigris Haber",
+      "ozet": "Çevre cezalarında yeni dönem: İhlal yapan milyonlar ödeyecek Tigris Haber",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNW5TVnFTbnNQYWd2eDVGRWF6Nk9MSTl3eUlLVUdfTkhGM0ZnR045bzJyS1dKaW1MaG9EUC1xZzFTb3dXNjhIYjFaZUc4VjhxQmhfNEJCQV95bU1tLUltbk5RSDRxQktsM1loZEphTVdjclFaM056UUdhbGQ2WlNyTnBfdnQ2LWNfbjgybThkLUg4eUlmeWlfU0VPRnFUTERS0gGwAUFVX3lxTE1WVEdoMHZSXzBQNll0YnlPTlNuWEJDVnU4Z0E3QUhnS1haN2E5RWJqeThQTk9ucW4xZ3YzaTVsR1lpXzlGNG9qQkFMX1NPTkgxOGEwR3BoQjN5UUhqZUVrUVR3dzBPc0hEVXI1LVduREdiSURjWGlZMEo0Q0xqSkpnMktXcTVRR2ZZaDdEQW9xdlloaHdTcVpqeWVtTEZrZUVzQy1PWTI2M0xBTlVzV19W?oc=5",
+      "tarih": "2026-12-23T10:58:00+00:00",
+      "kaynak": "Google News",
+      "kategori": "Çevre İhlali",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "a8099272eff4",
       "baslik": "Son dakika... Konya’da çöken binada can kaybı 3'e yükseldi",
@@ -1979,36 +2009,6 @@
       "tarih": "2026-11-27T09:57:34+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "81e4a74d1b4e",
-      "baslik": "Rızvanoğlu’ndan COP31 Eleştirisi: “Türkiye’nin Yakaladığı Tarihî Diplomatik Fırsat Heba Edildi”",
-      "ozet": "Yeni Partili Rızvanoğlu, iktidarın tarihi diplomatik fırsatı heba ettiğini söylerken, “Maalesef 2009 Kopenhag Zirvesi’nden bu yana uluslararası iklim diplomasisinde yaşanan en ciddi tıkanıklıklardan birine Antalya’da tanıklık ettik. Sonuç olarak da iklim diplomasisi tarihine Anta",
-      "url": "https://www.iklimhaber.org/rizvanoglundan-cop31-elestirisi-turkiyenin-yakaladigi-tarihi-diplomatik-firsat-heba-edildi/",
-      "tarih": "2026-11-27T09:37:03+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "c07793f134c2",
-      "baslik": "İzmir'de baba ile 14 yaşındaki oğlu ormanda ölü bulunmuştu: Bakıcıdan şoke eden itiraf",
-      "ozet": "İzmir'de baba ile 14 yaşındaki oğlu ormanda ölü bulunmuştu: Bakıcıdan şoke eden itiraf",
-      "url": "https://www.sozcu.com.tr/izmir-de-baba-ile-14-yasindaki-oglu-ormanda-olu-bulunmustu-bakicidan-soke-eden-itiraf-p384875",
-      "tarih": "2026-11-27T09:22:35+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "e1cd0d790924",
-      "baslik": "Kocaeli'de Çevre İhlalleri ve Usulsüz Hafriyatlara Ağır Cezalar - ajansturkhaber.com",
-      "ozet": "Kocaeli'de Çevre İhlalleri ve Usulsüz Hafriyatlara Ağır Cezalar ajansturkhaber.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDlYZDZrTmJObW5wTkdjcWhNWkgxQkNCTXBrVUJJQXRBcU1MdHRWZWZ6MjFaMnVmWFdTeGNpOWVxaHJoQXB6VWxxRnJtbkxURHZtdlhybjFOV1ZtSHJncWUwWnlsaEtvN2NXTkpfU21FWkZHXy1ULUw2eGt4M1lCM1EyVDlHeWJBS2dvWUJUQ2YxOXZoUk0tSWhlT1lqN3ZhSHE5Qg?oc=5",
-      "tarih": "2026-11-27T07:52:22+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
       "kaynak_turu": "rss"
     }
   ],
@@ -96566,6 +96566,34 @@
       "ozet": "Son dakika... Konya’da çöken binada can kaybı 3'e yükseldi",
       "lat": 37.7563,
       "lng": 32.5447,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-73b79e9dc953",
+      "baslik": "Konya’da ışık ihlali kazayı beraberinde getirdi, Tofaş bu hale geldi - Haber Dairesi",
+      "konum": "Konya",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "23.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUFVlTXBadnAxNFpTb3Z2dTNpbWZwQ3NpZk11ZVBwallHcXVidzFqUEdObTJxVVFBZENtLVQyVXEwUnNWZEJkanlDX3JzWWhUWnBsTWZVdWx5c2ttbzZUTHBrSDBocHRNSi1pMU80aEVDcGVSR1VORk5ReUN5cUwtalI1SW4xQVZjSG9hbjJnTEh3a2g2OHpUemg0ZG1XRl80WFF0NUk1Uk0?oc=5",
+      "ozet": "Konya’da ışık ihlali kazayı beraberinde getirdi, Tofaş bu hale geldi Haber Dairesi",
+      "lat": 37.9505,
+      "lng": 32.5759,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-4210b63824e6",
+      "baslik": "Konya milletvekili Ali Yüksel partisinden istifa etti",
+      "konum": "Konya",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "23.12.2026",
+      "url": "https://www.sozcu.com.tr/konya-milletvekili-ali-yuksel-partisinden-istifa-etti-p393100",
+      "ozet": "Konya milletvekili Ali Yüksel partisinden istifa etti",
+      "lat": 37.928,
+      "lng": 32.5847,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }

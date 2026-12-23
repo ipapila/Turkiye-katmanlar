@@ -122877,5 +122877,43 @@
     "kaynak": "Sözcü",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://www.sozcu.com.tr/son-dakika-konya-da-coken-binada-can-kaybi-3-e-yukseldi-p392961"
+  },
+  {
+    "id": "tarayici-73b79e9dc953",
+    "tip": "Ekolojik İhlal",
+    "ad": "Konya’da ışık ihlali kazayı beraberinde getirdi, Tofaş bu hale geldi - Haber Dairesi",
+    "il": "Konya",
+    "ilce": "",
+    "aciklama": "Konya’da ışık ihlali kazayı beraberinde getirdi, Tofaş bu hale geldi Haber Dairesi",
+    "koordinatlar": {
+      "lat": 37.9505,
+      "lng": 32.5759
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "23.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUFVlTXBadnAxNFpTb3Z2dTNpbWZwQ3NpZk11ZVBwallHcXVidzFqUEdObTJxVVFBZENtLVQyVXEwUnNWZEJkanlDX3JzWWhUWnBsTWZVdWx5c2ttbzZUTHBrSDBocHRNSi1pMU80aEVDcGVSR1VORk5ReUN5cUwtalI1SW4xQVZjSG9hbjJnTEh3a2g2OHpUemg0ZG1XRl80WFF0NUk1Uk0?oc=5"
+  },
+  {
+    "id": "tarayici-4210b63824e6",
+    "tip": "Ekolojik İhlal",
+    "ad": "Konya milletvekili Ali Yüksel partisinden istifa etti",
+    "il": "Konya",
+    "ilce": "",
+    "aciklama": "Konya milletvekili Ali Yüksel partisinden istifa etti",
+    "koordinatlar": {
+      "lat": 37.928,
+      "lng": 32.5847
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "23.12.2026",
+    "kaynak": "Sözcü",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://www.sozcu.com.tr/konya-milletvekili-ali-yuksel-partisinden-istifa-etti-p393100"
   }
 ]
