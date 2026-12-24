@@ -122915,5 +122915,24 @@
     "kaynak": "Sözcü",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://www.sozcu.com.tr/konya-milletvekili-ali-yuksel-partisinden-istifa-etti-p393100"
+  },
+  {
+    "id": "tarayici-7d6f20e1c426",
+    "tip": "İklim Olayları",
+    "ad": "Muğla orman yangını söndü mü? 29 Temmuz Çarşamba Muğla yangın devam ediyor mu? - Cumhuriyet",
+    "il": "Muğla",
+    "ilce": "",
+    "aciklama": "Muğla orman yangını söndü mü? 29 Temmuz Çarşamba Muğla yangın devam ediyor mu? Cumhuriyet",
+    "koordinatlar": {
+      "lat": 37.2434,
+      "lng": 28.2557
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "24.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMWwtNVE5V3A4RHM1Vks1VTU2QmRMSG5JdWoycU43Q2wtSHlvN0NnY0U1R002VXBWSkZobHZKVFpRcjFYR19IY3RYT2JWNWU0MnNmV1hoSWtCbHFqV3NyVlVSU2tRSEVoWDNuLU1LX21kNmtfaUxmVU80OFlnbWVsME5WRTBFbnd3RjI0am1jaG1hSVpzX1psZ2VIY29CQjJuNjZaTkdQdTB0dG1oZXFSNTJGdUNzVG51UnlJMDhvaw?oc=5"
   }
 ]
