@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-24T09:42:27.079308+00:00",
+    "guncelleme": "2026-12-24T18:08:08.390326+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6757,
-    "haritaya_eklenen_yeni_kayit": 1,
+    "haritaya_eklenen_yeni_kayit": 0,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,36 @@
     }
   },
   "haberler": [
+    {
+      "id": "1c2ac11366b1",
+      "baslik": "110 milyon metrekarelik alanda hem tarım hem elektrik üretimi yapacaklar",
+      "ozet": "110 milyon metrekarelik alanda hem tarım hem elektrik üretimi yapacaklar",
+      "url": "https://www.sozcu.com.tr/110-milyon-metrekarelik-alanda-hem-tarim-hem-elektrik-uretimi-yapacaklar-p393428",
+      "tarih": "2026-12-24T16:48:40+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "65ba5ad2e26c",
+      "baslik": "Türkiye’nin Güncellenmiş İklim Değişikliği Azaltım Stratejisi Neler İçeriyor?",
+      "ozet": "Güncellenen İklim Değişikliği Azaltım Stratejisi ve Eylem Planı, kömürün elektrik üretimindeki payının azaltılmasına vurgu yapsa da fosil yakıtlardan çıkış için net bir takvim açıklamıyor ve tartışmalı karbon yakalama teknolojilerine kapı aralıyor. Uzmanlar, planda bir yandan kar",
+      "url": "https://www.iklimhaber.org/turkiyenin-guncellenmis-iklim-degisikligi-azaltim-stratejisi-neler-iceriyor/",
+      "tarih": "2026-12-24T10:39:41+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "2151408cd7be",
+      "baslik": "Uluslararası İklim Danışmanları: COP’ların Yapısı Değişmeli",
+      "ozet": "2027’de Etiyopya’nın ev sahipliğinde gerçekleşecek COP32 zirvesi hazırlıkları sürerken uluslararası iklim danışmanları, BM iklim zirvelerinin mevcut formatının yeniden düzenlenmesi çağrısında bulundu. Müzakerelerin, liderler zirvesinin ve sergilerin birbirinden ayrılmasının hem e",
+      "url": "https://www.iklimhaber.org/uluslararasi-iklim-danismanlari-coplarin-yapisi-degismeli/",
+      "tarih": "2026-12-24T10:29:07+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "5e3d552c8924",
       "baslik": "Avrupa Yakası'nın Gaffur'u Tuzlu Kahve'den gelen teklife rest çekti",
@@ -1702,6 +1732,16 @@
       "kaynak_turu": "rss"
     },
     {
+      "id": "c9fa5c9c433b",
+      "baslik": "Olumsuz kurum görüşüyle ÇED süreci sonlandırılan maden projesi yeniden gündemde: Kazdağlarına hamle - Cumhuriyet",
+      "ozet": "Olumsuz kurum görüşüyle ÇED süreci sonlandırılan maden projesi yeniden gündemde: Kazdağlarına hamle Cumhuriyet",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM185OXdoWWU4TTZXSGplOEZzTUhWdjhWSzVJZXpaU2dtV2IycTlfaGtraVNmNTUtSDQ5ZW0zdnVMa3B4cEpCOWVERS1LY253Z2tXT2hxeUQzcUR3Um9ELTQ1M1d6eWdfUTA0UWdjVkc2VHR0eUc1OUx0b3lDclNFa3JRamF1S24tRG5QZnlseUgxWWpMazRKRUcyY1VtOWM3Z3NLOTE5VmJMOWo3ZzN2N2tXd1FQQ0FsSDVYMEM4Zm9oLTNOMzJNalhHeFIwMWh6TFpPejFlaVN2NVJ2?oc=5",
+      "tarih": "2026-12-02T08:00:00+00:00",
+      "kaynak": "Google News",
+      "kategori": "ÇED Kararları",
+      "kaynak_turu": "rss"
+    },
+    {
       "id": "3d5defb2aa88",
       "baslik": "Mahkeme Marmara Gölü’nün Tarıma Açılmasına “Dur” Dedi",
       "ozet": "Manisa 1. İdare Mahkemesi, Marmara Gölü’nün TİGEM eliyle tarıma açılması için verilen “ÇED Gerekli Değildir” kararını iptal etti. Ulusal Öneme Haiz Sulak Alan statüsünde bulunan ve hatalı su politikaları sebebiyle kuruyan Marmara Gölü’nün, Tarım İşletmeleri Genel Müdürlüğü (TİGEM",
@@ -1967,46 +2007,6 @@
       "ozet": "Cumhurbaşkanı Erdoğan yarın Yunanistan Cumhurbaşkanı Tasulas ile görüşecek",
       "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-tasulas-ile-gorusecek-p384983",
       "tarih": "2026-11-27T18:11:08+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "eb2e3f899cfc",
-      "baslik": "İran’dan ABD’ye tehdit: Düşman havada ve denizde eylemimizi beklesin",
-      "ozet": "İran’dan ABD’ye tehdit: Düşman havada ve denizde eylemimizi beklesin",
-      "url": "https://www.sozcu.com.tr/iran-dan-abd-ye-tehdit-dusman-havada-ve-denizde-eylemimizi-beklesin-p384974",
-      "tarih": "2026-11-27T17:50:44+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "7790cca20d16",
-      "baslik": "Manchester United'tan sürpriz Bruno Fernandes hamlesi",
-      "ozet": "Manchester United'tan sürpriz Bruno Fernandes hamlesi",
-      "url": "https://www.sozcu.com.tr/manchester-unitedtan-surpriz-bruno-fernandes-hamlesi-p384971",
-      "tarih": "2026-11-27T16:02:24+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "e792670d81bf",
-      "baslik": "COP31’de Müzakereleri Kim Tıkadı?",
-      "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Antalya’da düzenlenen COP31 Zirvesi’nin başarısız sayılamayacağını söylerken, tek bir tarafın itirazıyla metnin kilitlendiğini vurguladı. Bakan Kurum’un iddiasının aksine, Çerçeve Karar metnine AB ile beraber Birleşik Kra",
-      "url": "https://www.iklimhaber.org/cop31de-muzakereleri-kim-tikadi/",
-      "tarih": "2026-11-27T13:57:41+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "1ed0395e29c1",
-      "baslik": "Borsa günün ilk yarısında pozitif seyretti -27 Kasım 2026",
-      "ozet": "Borsa günün ilk yarısında pozitif seyretti -27 Kasım 2026",
-      "url": "https://www.sozcu.com.tr/borsa-gunun-ilk-yarisinda-pozitif-seyretti-27-kasim-2026-p384895",
-      "tarih": "2026-11-27T10:38:40+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
