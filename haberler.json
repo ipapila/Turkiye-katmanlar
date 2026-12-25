@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-24T18:08:08.390326+00:00",
+    "guncelleme": "2026-12-25T09:44:23.185907+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6757,
-    "haritaya_eklenen_yeni_kayit": 0,
+    "harita_kayit_sayisi": 6758,
+    "haritaya_eklenen_yeni_kayit": 1,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,46 @@
     }
   },
   "haberler": [
+    {
+      "id": "e97a87458a61",
+      "baslik": "Ertuğrul Doğan Richarlison transferi sonrası bombayı patlattı! 'Yalnızca bir başlangıç'",
+      "ozet": "Ertuğrul Doğan Richarlison transferi sonrası bombayı patlattı! 'Yalnızca bir başlangıç'",
+      "url": "https://www.sozcu.com.tr/ertugrul-dogan-richarlison-transferi-sonrasi-bombayi-patlatti-yalnizca-bir-baslangic-p393631",
+      "tarih": "2026-12-25T09:42:55+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "7eac86726be0",
+      "baslik": "Brezilya'daki İsa heykelinden daha yüksek olacak: Akdeniz'in karşı kıyısından bile görülecek",
+      "ozet": "Brezilya'daki İsa heykelinden daha yüksek olacak: Akdeniz'in karşı kıyısından bile görülecek",
+      "url": "https://www.sozcu.com.tr/brezilya-daki-isa-heykelinden-daha-yuksek-olacak-akdeniz-in-karsi-kiyisindan-bile-gorulecek-p393608",
+      "tarih": "2026-12-25T08:40:51+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "b9b4640703d0",
+      "baslik": "Florya Metin Oktay Tesisleri'nde yıkım sürüyor",
+      "ozet": "Florya Metin Oktay Tesisleri'nde yıkım sürüyor",
+      "url": "https://www.sozcu.com.tr/florya-metin-oktay-tesisleri-nde-yikim-suruyor-p393603",
+      "tarih": "2026-12-25T08:28:56+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "494c9e0e61dc",
+      "baslik": "Akdeniz Hızla Isınıyor: Yüzyıl Sonunda 20 Milyon Kişi Yerinden Edilebilir",
+      "ozet": "İklim krizi göçe ve silahlı çatışmaya doğrudan yol açmıyor, ama toplumlardaki mevcut kırılganlıkları büyüten bir “risk çarpanı” işlevi görüyor. UfM ve MedECC’nin 2026 raporuna göre Akdeniz Havzası’ndaki sıcaklık artışı şimdiden 1,5 dereceyi geçti ve yüzyıl sonuna kadar 6 dereceye",
+      "url": "https://www.iklimhaber.org/akdeniz-hizla-isiniyor-yuzyil-sonunda-20-milyon-kisi-yerinden-edilebilir/",
+      "tarih": "2026-12-25T07:04:49+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "1c2ac11366b1",
       "baslik": "110 milyon metrekarelik alanda hem tarım hem elektrik üretimi yapacaklar",
@@ -1002,6 +1042,16 @@
       "kaynak_turu": "rss"
     },
     {
+      "id": "666b2b63617f",
+      "baslik": "Çevre Bakanlığı'ndan 'imar affı' iddiasına ilişkin açıklama - Cumhuriyet",
+      "ozet": "Çevre Bakanlığı'ndan 'imar affı' iddiasına ilişkin açıklama Cumhuriyet",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ2stV3VQZG1BTC1RTFVpVFYtTWNidllBdlFlN0JhQlBiQ1N4b0R2aVFQZGJrOVU0WndrdVpialo5R21oTVBkandvSU5UeGs3Y1pZNFdnbXhveTgxMkY2aWtiZ0tRZ1ZhYjZtajZ6ekgtTTZIM1YzeDdHVDFhbXJTTl9iRzBETUFvVnBTaXZpSk9lWkt4cnVMUFdmMTNYTEVXcnFBZXhR?oc=5",
+      "tarih": "2026-12-12T08:00:00+00:00",
+      "kaynak": "Google News",
+      "kategori": "Çevre İhlali",
+      "kaynak_turu": "rss"
+    },
+    {
       "id": "9ffa3f642eda",
       "baslik": "Okullarda güvenlik tedbirleri artırılacak! Yeni düzenleme Resmi Gazete'de",
       "ozet": "Okullarda güvenlik tedbirleri artırılacak! Yeni düzenleme Resmi Gazete'de",
@@ -1957,56 +2007,6 @@
       "ozet": "Manchester United evinde paramparça oldu: Düşme hattına demir attılar, 89 yıl sonra bir ilk!",
       "url": "https://www.sozcu.com.tr/manchester-united-evinde-paramparca-oldu-dusme-hattina-demir-attilar-89-yil-sonra-bir-ilk-p385166",
       "tarih": "2026-11-28T17:14:12+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "67cf44a9e163",
-      "baslik": "Maden ve enerji izinleri yangınları dörde katladı: Ormanlar kararnamelerle eriyor - Evrensel",
-      "ozet": "Maden ve enerji izinleri yangınları dörde katladı: Ormanlar kararnamelerle eriyor Evrensel",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTUIwa0NFZHJVUFRIVjhGcmxpSjhabXRlNlVpZkczQ2xzaW5rbWVwb3lzUmFHTkloRG4tb2x4aXVOQ2hnVFgycmNqdE03OFRQaGtDYkVhWlhNclRSY214ZmpBZHJERkJ6cHdQVXNCR05PdzdDOGI2eF9JOXJNelJFT1NId0Y0Nkd2bmNHbTZPUDJ3ZmFRSkNTYlVmbWNUWEZPT2tZQXo1MDBHbEpNZm05VHdXRER6a3BrS0xR?oc=5",
-      "tarih": "2026-11-28T09:40:00+00:00",
-      "kaynak": "Google News",
-      "kategori": "Orman / Maden",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "668cf12f6894",
-      "baslik": "Maden ve enerji izinleri yangınları dörde katladı: Ormanlar kararnamelerle eriyor- Evrensel - Evrensel",
-      "ozet": "Maden ve enerji izinleri yangınları dörde katladı: Ormanlar kararnamelerle eriyor- Evrensel Evrensel",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOUXdWeVUxYUJDQm9rYk5lUWdHYTFPMzFlMnQ2N0xfQUc0dGhUd3gzcEtZUW11S1Z6dkpERjVvb29lSVo5dDhYZ0pWZHFQU2U1N0RZU091eWt3ODA3RGxfcFFrWXp2dllFT0gzemVGdFhrVWphVHhjWW1ZYWhXTXpBTHp2cHhQTUFvd0VJS0ZDTVdzZlJJc0U5ajdfSzczZWVlLXo3T3d5YXRURFh3VWJoMFBhVlVkN2kwQWRoZWlncUhiM0QxTnkwYWZiS2FwSjM0ckFmdTV0d2t3NTF5ek5FeUM2YjZkQTNXRjlFMEpIbmFDSnF3RkRkQlJjZjlUdWRhTm9YbnJqNFpCVHRGaTlyQw?oc=5",
-      "tarih": "2026-11-28T09:40:00+00:00",
-      "kaynak": "Google News",
-      "kategori": "Orman / Maden",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "f56161d181c3",
-      "baslik": "Turistik Erzurum-Kars Bölgesel Treni için bilet satışları başlıyor",
-      "ozet": "Turistik Erzurum-Kars Bölgesel Treni için bilet satışları başlıyor",
-      "url": "https://www.sozcu.com.tr/turistik-erzurum-kars-bolgesel-treni-icin-bilet-satislari-basliyor-p385067",
-      "tarih": "2026-11-28T08:27:47+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "280df373f61f",
-      "baslik": "Ünlülere uyuşturucu soruşturması! Özcan Deniz, Deniz Çakır ve Burcu Özberk'in test sonucu belli oldu",
-      "ozet": "Ünlülere uyuşturucu soruşturması! Özcan Deniz, Deniz Çakır ve Burcu Özberk'in test sonucu belli oldu",
-      "url": "https://www.sozcu.com.tr/unlu-sorusturmasinda-yeni-pozitifler-27-kasim-2026-p384977",
-      "tarih": "2026-11-27T19:26:22+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "994314de9dd8",
-      "baslik": "Cumhurbaşkanı Erdoğan yarın Yunanistan Cumhurbaşkanı Tasulas ile görüşecek",
-      "ozet": "Cumhurbaşkanı Erdoğan yarın Yunanistan Cumhurbaşkanı Tasulas ile görüşecek",
-      "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-tasulas-ile-gorusecek-p384983",
-      "tarih": "2026-11-27T18:11:08+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
@@ -96608,6 +96608,20 @@
       "ozet": "Muğla orman yangını söndü mü? 29 Temmuz Çarşamba Muğla yangın devam ediyor mu? Cumhuriyet",
       "lat": 37.2434,
       "lng": 28.2557,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-62780c944548",
+      "baslik": "Antalya’nın turizm ilçelerinde acele kamulaştırma kararı - Haberiniz",
+      "konum": "Antalya",
+      "kategori": "Acele Kamulaştırma",
+      "siddet": "Takip Ediliyor",
+      "tarih": "25.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMTlNM2FWdHR3cEhiampuVVAxZmtONS1vOG5mRjFqY25DRnBBQTJja05hanN1S09sZHphWjFpNzhwVjZUOUw4LTJ4Ml8xOFNjNkZkdXlwbEZLaGpJekR3N1ZORGdna0FDLVBuZzg4LVAyYUlTdG9uRFVfYkZZd3pkNnYyZW5mYWM?oc=5",
+      "ozet": "Antalya’nın turizm ilçelerinde acele kamulaştırma kararı Haberiniz",
+      "lat": 36.848,
+      "lng": 30.7513,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
