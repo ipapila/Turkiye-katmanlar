@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-25T18:09:44.418621+00:00",
+    "guncelleme": "2026-12-26T09:17:24.843971+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6759,
-    "haritaya_eklenen_yeni_kayit": 1,
+    "haritaya_eklenen_yeni_kayit": 0,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,26 @@
     }
   },
   "haberler": [
+    {
+      "id": "d087a65c9d1e",
+      "baslik": "Restoran ve kahve devlerine Rekabet Kurumu’ndan soruşturma!",
+      "ozet": "Restoran ve kahve devlerine Rekabet Kurumu’ndan soruşturma!",
+      "url": "https://www.sozcu.com.tr/restoran-ve-kahve-devlerine-rekabet-kurumu-ndan-sorusturma-p393813",
+      "tarih": "2026-12-26T08:31:33+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "b24696d55431",
+      "baslik": "Faciada acı bilanço ağırlaşıyor: Hayatını kaybedenlerin sayısı 5'e yükseldi",
+      "ozet": "Faciada acı bilanço ağırlaşıyor: Hayatını kaybedenlerin sayısı 5'e yükseldi",
+      "url": "https://www.sozcu.com.tr/faciada-aci-bilanco-agirlasiyor-hayatini-kaybedenlerin-sayisi-5-e-yukseldi-p393801",
+      "tarih": "2026-12-26T07:33:17+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "8e946bb31fe8",
       "baslik": "Özcan Deniz’in sözlerine abisinden yanıt: Çok konuşulacak iddia",
@@ -1989,26 +2009,6 @@
       "tarih": "2026-11-29T15:51:00+00:00",
       "kaynak": "Google News",
       "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "425734e776a1",
-      "baslik": "Trakya’da acele kamulaştırma uyarısı: Tarım, su kaynakları ve halk sağlığı risk altında - dokuz8HABER",
-      "ozet": "Trakya’da acele kamulaştırma uyarısı: Tarım, su kaynakları ve halk sağlığı risk altında dokuz8HABER",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYUc4N21BQkd1Slk0NDNVSVBDTlBndllOWndkVnRRNERuMENHeFNPMW9GWERVUGxHcFVvYWlnRDZncGNQNkxnNlJPVk53UUJ1RmFzejhLMm9jNWdaRDEtd0RUWHlpWUpSanUtb1VvbGJ4bUVyX0wxSDFDTzJ5UEpZN0tMZGVUelR4Zkxua0FKYlNKY3B4cGF4ZlpQMGE2WDk0OThnT1p0Y0oxb0ZyZkU4LUFn0gGyAUFVX3lxTE5hRzg3bUFCR3VKWTQ0M1VJUENOUGd2WU5ad2RWdFE0RG4wQ0d4U08xb0ZYRFVQbEdwVW9haWdENmdwY1A2TGc2Uk9WTndRQnVGYXN6OEsyb2M1Z1pEMS13RFRYeWlZSlJqdS1vVW9sYnhtRXJfTDFIMUNPMnlQSlk3S0xkZVR6VHhmTG5rQUpiU0pjcHhwYXhmWlAwYTZYOTQ5OGdPWnRjSjFvRnJmRTgtQWc?oc=5",
-      "tarih": "2026-11-29T14:53:34+00:00",
-      "kaynak": "Google News",
-      "kategori": "Kamulaştırma",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "7472a230558d",
-      "baslik": "Zehir tacirleri Akdeniz'de karaya oturdu: 600 milyon TL'lik kokain operasyonu!",
-      "ozet": "Zehir tacirleri Akdeniz'de karaya oturdu: 600 milyon TL'lik kokain operasyonu!",
-      "url": "https://www.sozcu.com.tr/zehir-tacirleri-akdeniz-de-karaya-oturdu-600-milyon-tl-lik-kokain-operasyonu-p385308",
-      "tarih": "2026-11-29T10:35:09+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
       "kaynak_turu": "rss"
     }
   ],
