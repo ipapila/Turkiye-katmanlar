@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-26T09:17:24.843971+00:00",
+    "guncelleme": "2026-12-26T17:11:56.792045+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6759,
-    "haritaya_eklenen_yeni_kayit": 0,
+    "harita_kayit_sayisi": 6760,
+    "haritaya_eklenen_yeni_kayit": 1,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,16 @@
     }
   },
   "haberler": [
+    {
+      "id": "27385f6abcba",
+      "baslik": "Baltık Denizi’nde Rus keşif uçağı alarmı: Polonya savaş uçakları havalandı",
+      "ozet": "Baltık Denizi’nde Rus keşif uçağı alarmı: Polonya savaş uçakları havalandı",
+      "url": "https://www.sozcu.com.tr/baltik-denizi-nde-rus-kesif-ucagi-alarmi-polonya-savas-ucaklari-havalandi-p393903",
+      "tarih": "2026-12-26T15:38:22+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "d087a65c9d1e",
       "baslik": "Restoran ve kahve devlerine Rekabet Kurumu’ndan soruşturma!",
@@ -1999,16 +2009,6 @@
       "tarih": "2026-11-29T16:42:20+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "96e409e15215",
-      "baslik": "TPAO’dan çevre kirliliği iddialarına ilişkin açıklama: Çevre güvenliği ve temizliği önceliğimizdir - Batman Gazetesi",
-      "ozet": "TPAO’dan çevre kirliliği iddialarına ilişkin açıklama: Çevre güvenliği ve temizliği önceliğimizdir Batman Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTk96OS1YTEFZMExmbVlXdjlTOUMtU0JhVndNWXpuc1lzMmVfQ2FFTUNWZVV4TmdHMTh4M3puNUtQaWNxRXpYYXdhX05UejR3eFhkN0hPenJNTGtvalBRZ3hNRl83a1dyLS1RZHpCcWFHS09tQ29RUHdPYXJkaEh1T3QyWFVocXllY0x4MTk4VW9CeTF4QzlEdUF1MmI1UGJlQUoxX1pzRjFQSUE3aUZxNTZ1MUxwZ05DZHFCUEZaWTJqV2FRYmQyVER4YnozcjJrRDlCclkwUW8tTmpDRTVyOEF3?oc=5",
-      "tarih": "2026-11-29T15:51:00+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
       "kaynak_turu": "rss"
     }
   ],
@@ -96636,6 +96636,20 @@
       "ozet": "Bilecik’te otomobil sürücüsünün ters yön ve durak ihlali tepki çekti dikGAZETE.com",
       "lat": 40.1854,
       "lng": 29.9548,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-bd08483525b8",
+      "baslik": "Kahramanmaraş’a Dev Ulaşım Hamlesi! Kuzey Çevre Yolu İçin Acele Kamulaştırma Kararı - Aksu TV Haber",
+      "konum": "Kahramanmaraş",
+      "kategori": "Acele Kamulaştırma",
+      "siddet": "Takip Ediliyor",
+      "tarih": "26.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLTlaUzdBT2gxbW5LV00xcnZXeGxscEhCRGdnaHV2SzlnRWxmVkd6WmFqYUxnLXFLT212LUlJaXhyLU5iN0xubkJwRjlpUlYwOE9fRWhBNGExS0ViOVlKa3djM25Hd2I4MWZHOXZneFptV1NKOUk0eFlzNW92bmxwdWw0UHk3X3llaWljMUZIVGFPbVdJWjdON2RrZmRTQ2dvV1FoSEx2M1pWT2tvNnc?oc=5",
+      "ozet": "Kahramanmaraş’a Dev Ulaşım Hamlesi! Kuzey Çevre Yolu İçin Acele Kamulaştırma Kararı Aksu TV Haber",
+      "lat": 37.6417,
+      "lng": 36.9005,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
