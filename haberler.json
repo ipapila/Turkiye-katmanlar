@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-26T17:11:56.792045+00:00",
+    "guncelleme": "2026-12-26T21:15:51.559758+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6760,
-    "haritaya_eklenen_yeni_kayit": 1,
+    "haritaya_eklenen_yeni_kayit": 0,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,46 @@
     }
   },
   "haberler": [
+    {
+      "id": "914b5c82d5d1",
+      "baslik": "ABD'de apartman dairesinde korkunç olay: Çocuklar hayatını kaybetti",
+      "ozet": "ABD'de apartman dairesinde korkunç olay: Çocuklar hayatını kaybetti",
+      "url": "https://www.sozcu.com.tr/abd-de-apartman-dairesinde-korkunc-olay-cocuklar-hayatini-kaybetti-p393928",
+      "tarih": "2026-12-26T20:46:30+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "3a22db5e49c4",
+      "baslik": "Bebeğin suda çırpındığını gördü, canını hiçe sayarak denize atlayıp kurtardı",
+      "ozet": "Bebeğin suda çırpındığını gördü, canını hiçe sayarak denize atlayıp kurtardı",
+      "url": "https://www.sozcu.com.tr/bebegin-suda-cirpindigini-gordu-canini-hice-sayarak-denize-atlayip-kurtardi-p393927",
+      "tarih": "2026-12-26T20:45:28+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "91be731917f6",
+      "baslik": "Doğaya salınan 4 kızıl geyik Gölcük’te görüntülendi",
+      "ozet": "Doğaya salınan 4 kızıl geyik Gölcük’te görüntülendi",
+      "url": "https://www.sozcu.com.tr/dogaya-salinan-4-kizil-geyik-golcuk-te-goruntulendi-p393910",
+      "tarih": "2026-12-26T16:53:55+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "cda8f20e3052",
+      "baslik": "Balıkçıların ağına takılan yavru fok denize bırakıldı",
+      "ozet": "Balıkçıların ağına takılan yavru fok denize bırakıldı",
+      "url": "https://www.sozcu.com.tr/balikcilarin-agina-takilan-yavru-fok-denize-birakildi-p393905",
+      "tarih": "2026-12-26T16:02:53+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "27385f6abcba",
       "baslik": "Baltık Denizi’nde Rus keşif uçağı alarmı: Polonya savaş uçakları havalandı",
@@ -1967,46 +2007,6 @@
       "ozet": "Borsa günün ilk yarısında pozitif seyretti -30 Kasım 2026",
       "url": "https://www.sozcu.com.tr/borsa-gunun-ilk-yarisinda-pozitif-seyretti-30-kasim-2026-p385588",
       "tarih": "2026-11-30T10:56:45+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "c20d2e040da5",
-      "baslik": "“COP31’deki Başarısızlık Aslında Bir Başarıdır”",
-      "ozet": "İsviçreli kâşif ve çevre aktivisti Bertrand Piccard, Antalya’daki COP31’in nihai metin üzerinde uzlaşma sağlanamadan bitmesini enerji dönüşümü için “olumlu bir dönüm noktası” olarak yorumladı. Fosil yakıtlara yer verilmeyen içi boşaltılmış metnin reddedilmesini başarı sayan Picca",
-      "url": "https://www.iklimhaber.org/cop31deki-basarisizlik-aslinda-bir-basaridir/",
-      "tarih": "2026-11-30T09:46:00+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "c221ffc03f90",
-      "baslik": "BM: Açlık Yaşanan Noktalar Arttı, Kıtlık Riski Yükseldi",
-      "ozet": "FAO’nun acil durumlar ve dayanıklılık ofisinde üst düzey bir yetkili olan Conor Elliott, en ağır açlık tehditleriyle karşı karşıya olan beş ülkeye yapılan yardımların 2022 ile 2025 yılları arasında üçte iki oranında düştüğünü söyledi. İki Birleşmiş Milletler kuruluşu, önümüzdeki ",
-      "url": "https://www.iklimhaber.org/bm-aclik-yasanan-noktalar-artti-kitlik-riski-yukseldi/",
-      "tarih": "2026-11-30T09:01:33+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "caf51e087c00",
-      "baslik": "İngiltere'de haftanın maçında kazanan çıkmadı! Arsenal ve Manchester City puanları paylaştı",
-      "ozet": "İngiltere'de haftanın maçında kazanan çıkmadı! Arsenal ve Manchester City puanları paylaştı",
-      "url": "https://www.sozcu.com.tr/ingiltere-de-haftanin-macinda-kazanan-cikmadi-arsenal-ve-manchester-city-puanlari-paylasti-p385385",
-      "tarih": "2026-11-29T18:33:59+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "e46ed1782918",
-      "baslik": "Soğuk iklimiyle bilinen ülkede muz üretimi başladı: Karadeniz kıyısında ilk hasat yapıldı",
-      "ozet": "Soğuk iklimiyle bilinen ülkede muz üretimi başladı: Karadeniz kıyısında ilk hasat yapıldı",
-      "url": "https://www.sozcu.com.tr/soguk-iklimiyle-bilinen-ulkede-muz-uretimi-basladi-karadeniz-kiyisinda-ilk-hasat-yapildi-p385367",
-      "tarih": "2026-11-29T16:42:20+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
