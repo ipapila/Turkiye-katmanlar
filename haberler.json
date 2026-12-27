@@ -1,6 +1,6 @@
 {
   "meta": {
-    "guncelleme": "2026-12-27T17:40:26.682759+00:00",
+    "guncelleme": "2026-12-27T21:45:09.010033+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6761,
     "haritaya_eklenen_yeni_kayit": 0,
@@ -11,6 +11,46 @@
     }
   },
   "haberler": [
+    {
+      "id": "db8537221d6e",
+      "baslik": "Eğitime kar engeli: 5 ilçede okullar tatil",
+      "ozet": "Eğitime kar engeli: 5 ilçede okullar tatil",
+      "url": "https://www.sozcu.com.tr/egitime-kar-engeli-5-ilcede-okullar-tatil-p394179",
+      "tarih": "2026-12-27T21:39:55+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "b19e5e934fd2",
+      "baslik": "79 yıllık barajı yıkmak için anlaşmaya vardılar",
+      "ozet": "79 yıllık barajı yıkmak için anlaşmaya vardılar",
+      "url": "https://www.sozcu.com.tr/79-yillik-baraji-yikmak-icin-anlasmaya-vardilar-p394170",
+      "tarih": "2026-12-27T20:34:01+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "ca7595c82cae",
+      "baslik": "Bu sezon 6 kez hata yaptı! Enzo Maresca dayanamadı",
+      "ozet": "Bu sezon 6 kez hata yaptı! Enzo Maresca dayanamadı",
+      "url": "https://www.sozcu.com.tr/bu-sezon-6-kez-hata-yapti-enzo-maresca-dayanamadi-p394166",
+      "tarih": "2026-12-27T19:51:21+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "0415bc52a7e7",
+      "baslik": "Manchester United, Premier Lig’de nefes aldı! Son sıradan kurtuldu",
+      "ozet": "Manchester United, Premier Lig’de nefes aldı! Son sıradan kurtuldu",
+      "url": "https://www.sozcu.com.tr/manchester-united-premier-lig-de-nefes-aldi-son-siradan-kurtuldu-p394159",
+      "tarih": "2026-12-27T18:50:39+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "d4ed105f1d24",
       "baslik": "Doğaya bırakılan 130 bizon 12 yıl sonra büyük sürpriz yaptı",
@@ -1969,46 +2009,6 @@
       "tarih": "2026-12-01T10:43:41+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "492246d9bc2d",
-      "baslik": "İspanya’daki Seçimler İklim Politikalarını Tehlikeye Attı",
-      "ozet": "İspanya’da pazar günü gerçekleşen genel seçimlerden sağ blok zaferle ayrıldı. Muhafazakâr Halk Partisi en az 132, aşırı sağcı Vox ise 52 milletvekilliği kazandı. İki parti parlamentoda çoğunluğu sağlayacak sayıya ulaştı. İki parti de iklim politikalarına karşı duruşlarıyla dikkat",
-      "url": "https://www.iklimhaber.org/ispanyadaki-secimler-iklim-politikalarini-tehlikeye-atti/",
-      "tarih": "2026-12-01T08:01:19+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "71e8d1531921",
-      "baslik": "57 Barselona büyüklüğünde buzdağı koptu: 1000 tanesi altından çıktı",
-      "ozet": "57 Barselona büyüklüğünde buzdağı koptu: 1000 tanesi altından çıktı",
-      "url": "https://www.sozcu.com.tr/57-barselona-buyuklugunde-buzdagi-koptu-1000-tanesi-altindan-cikti-p385734",
-      "tarih": "2026-12-01T05:12:59+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "298f6bf3a3cb",
-      "baslik": "Borsada yukarı yönlü devre kesici dönemi 6 yıl sonra yeniden başladı",
-      "ozet": "Borsada yukarı yönlü devre kesici dönemi 6 yıl sonra yeniden başladı",
-      "url": "https://www.sozcu.com.tr/borsada-yukari-yonlu-devre-kesici-donemi-6-yil-sonra-yeniden-basladi-p385729",
-      "tarih": "2026-12-01T04:56:53+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "6fecf5f52a26",
-      "baslik": "Peru'da doğal gaz kazısında bin yıllık iki mezar bulundu",
-      "ozet": "Peru'da doğal gaz kazısında bin yıllık iki mezar bulundu",
-      "url": "https://www.sozcu.com.tr/dogal-gaz-kazisinda-bin-yillik-iki-mezar-bulundu-p385723",
-      "tarih": "2026-12-01T02:38:51+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
       "kaynak_turu": "rss"
     }
   ],
