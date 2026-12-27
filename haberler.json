@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-26T21:15:51.559758+00:00",
+    "guncelleme": "2026-12-27T09:42:04.869506+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6760,
-    "haritaya_eklenen_yeni_kayit": 0,
+    "harita_kayit_sayisi": 6761,
+    "haritaya_eklenen_yeni_kayit": 1,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,46 @@
     }
   },
   "haberler": [
+    {
+      "id": "9148bfebf6c1",
+      "baslik": "Özcan Deniz'den abisine zehir zemberek yanıt:  “Seni affedeni toprak kabul etmesin”",
+      "ozet": "Özcan Deniz'den abisine zehir zemberek yanıt:  “Seni affedeni toprak kabul etmesin”",
+      "url": "https://www.sozcu.com.tr/ozcan-deniz-den-abisine-zehir-zemberek-yanit-seni-affedeni-toprak-kabul-etmesin-p394055",
+      "tarih": "2026-12-27T09:39:49+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "45d00999fc33",
+      "baslik": "Bir aylık aşk sona erdi: Cemre Baysel ayrılığı bu sözlerle duyurdu",
+      "ozet": "Bir aylık aşk sona erdi: Cemre Baysel ayrılığı bu sözlerle duyurdu",
+      "url": "https://www.sozcu.com.tr/bir-aylik-ask-sona-erdi-cemre-baysel-ayriligi-bu-sozlerle-duyurdu-p394018",
+      "tarih": "2026-12-27T08:03:24+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "75807049403a",
+      "baslik": "Flagg'in tarihi performansı Suns'ı devirdi",
+      "ozet": "Flagg'in tarihi performansı Suns'ı devirdi",
+      "url": "https://www.sozcu.com.tr/flagg-in-tarihi-performansi-suns-i-devirdi-p394009",
+      "tarih": "2026-12-27T07:46:51+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "0ad75eeebe0a",
+      "baslik": "Doğadan tek tek toplanıp 3 bin liradan satılıyor: Talep arttı",
+      "ozet": "Doğadan tek tek toplanıp 3 bin liradan satılıyor: Talep arttı",
+      "url": "https://www.sozcu.com.tr/dogadan-tek-tek-toplanip-3-bin-liradan-satiliyor-talep-artti-p394001",
+      "tarih": "2026-12-27T07:25:27+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "914b5c82d5d1",
       "baslik": "ABD'de apartman dairesinde korkunç olay: Çocuklar hayatını kaybetti",
@@ -99,6 +139,16 @@
       "tarih": "2026-12-25T15:40:04+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "bb48f0fcd9ed",
+      "baslik": "Burdur’da Çevreyi Kirletenlere Ağır Ceza! Tutarlar 1 Milyon TL’yi Aşıyor - Bomba 15",
+      "ozet": "Burdur’da Çevreyi Kirletenlere Ağır Ceza! Tutarlar 1 Milyon TL’yi Aşıyor Bomba 15",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUm9DUGE2WllwYmtkbndWdzVYTUVVTk9nRXR0Vk9Xb2JLX3RBLU5CQUphay1rdTNxaEJKTHp5NDhUdFZPbG5GY1MxR2lXTGl0ajN4ZWk5V0dTWHpUSWwtTWs0cl9qYmFwRWpKN1VWdllMaUlqRktndEx0ZEluZlU2ekFNdnE3QTV4NndhSHd3TWZIc2trcVpmTg?oc=5",
+      "tarih": "2026-12-25T11:21:00+00:00",
+      "kaynak": "Google News",
+      "kategori": "Çevre İhlali",
       "kaynak_turu": "rss"
     },
     {
@@ -1957,56 +2007,6 @@
       "ozet": "İspanya’da olası koalisyonun gündemi: Göç, Ukrayna ve Brüksel",
       "url": "https://www.sozcu.com.tr/ispanyada-olasi-koalisyonun-gundemi-goc-ukrayna-ve-bruksel-p385721",
       "tarih": "2026-12-01T00:45:08+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "ce04e6fc7b57",
-      "baslik": "Ece Üner'e ev hapsi, Deniz Bayramoğlu'na imza yükümlülüğü",
-      "ozet": "Ece Üner'e ev hapsi, Deniz Bayramoğlu'na imza yükümlülüğü",
-      "url": "https://www.sozcu.com.tr/ece-unere-ev-hapsi-deniz-bayramogluna-imza-yukumlulugu-p385719",
-      "tarih": "2026-11-30T23:27:57+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "b21b6cacfab8",
-      "baslik": "Depremle sarsılan Los Angeles'ta sel alarmı: Zorunlu tahliye başladı",
-      "ozet": "Depremle sarsılan Los Angeles'ta sel alarmı: Zorunlu tahliye başladı",
-      "url": "https://www.sozcu.com.tr/depremle-sarsilan-los-angelesta-sel-alarmi-zorunlu-tahliye-basladi-p385716",
-      "tarih": "2026-11-30T23:10:35+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "7e3b3a25285b",
-      "baslik": "Akaryakıta vergi zammı: Motorinin litresi bazı şehirlerde 90 lirayı aştı",
-      "ozet": "Akaryakıta vergi zammı: Motorinin litresi bazı şehirlerde 90 lirayı aştı",
-      "url": "https://www.sozcu.com.tr/akaryakita-vergi-zammi-motorinin-litresi-bazi-sehirlerde-90-lirayi-asti-p385717",
-      "tarih": "2026-11-30T22:53:08+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "f2eba279f0bc",
-      "baslik": "Küresel salgın Türkiye'ye de sıçradı! Vakalarda ilk 10 ayda patlama yaşandı",
-      "ozet": "Küresel salgın Türkiye'ye de sıçradı! Vakalarda ilk 10 ayda patlama yaşandı",
-      "url": "https://www.sozcu.com.tr/kuresel-salgin-turkiye-ye-de-sicradi-vakalarda-ilk-10-ayda-patlama-yasandi-p385591",
-      "tarih": "2026-11-30T11:11:05+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "9cb1b97c9aef",
-      "baslik": "Borsa günün ilk yarısında pozitif seyretti -30 Kasım 2026",
-      "ozet": "Borsa günün ilk yarısında pozitif seyretti -30 Kasım 2026",
-      "url": "https://www.sozcu.com.tr/borsa-gunun-ilk-yarisinda-pozitif-seyretti-30-kasim-2026-p385588",
-      "tarih": "2026-11-30T10:56:45+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
@@ -96650,6 +96650,20 @@
       "ozet": "Kahramanmaraş’a Dev Ulaşım Hamlesi! Kuzey Çevre Yolu İçin Acele Kamulaştırma Kararı Aksu TV Haber",
       "lat": 37.6417,
       "lng": 36.9005,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-bb48f0fcd9ed",
+      "baslik": "Burdur’da Çevreyi Kirletenlere Ağır Ceza! Tutarlar 1 Milyon TL’yi Aşıyor - Bomba 15",
+      "konum": "Burdur",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "27.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUm9DUGE2WllwYmtkbndWdzVYTUVVTk9nRXR0Vk9Xb2JLX3RBLU5CQUphay1rdTNxaEJKTHp5NDhUdFZPbG5GY1MxR2lXTGl0ajN4ZWk5V0dTWHpUSWwtTWs0cl9qYmFwRWpKN1VWdllMaUlqRktndEx0ZEluZlU2ekFNdnE3QTV4NndhSHd3TWZIc2trcVpmTg?oc=5",
+      "ozet": "Burdur’da Çevreyi Kirletenlere Ağır Ceza! Tutarlar 1 Milyon TL’yi Aşıyor Bomba 15",
+      "lat": 37.6174,
+      "lng": 30.3496,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
