@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-27T09:42:04.869506+00:00",
+    "guncelleme": "2026-12-27T17:40:26.682759+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6761,
-    "haritaya_eklenen_yeni_kayit": 1,
+    "haritaya_eklenen_yeni_kayit": 0,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,16 @@
     }
   },
   "haberler": [
+    {
+      "id": "d4ed105f1d24",
+      "baslik": "Doğaya bırakılan 130 bizon 12 yıl sonra büyük sürpriz yaptı",
+      "ozet": "Doğaya bırakılan 130 bizon 12 yıl sonra büyük sürpriz yaptı",
+      "url": "https://www.sozcu.com.tr/dogaya-birakilan-130-bizon-12-yil-sonra-buyuk-surpriz-yapti-p394134",
+      "tarih": "2026-12-27T15:42:05+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "9148bfebf6c1",
       "baslik": "Özcan Deniz'den abisine zehir zemberek yanıt:  “Seni affedeni toprak kabul etmesin”",
@@ -1997,16 +2007,6 @@
       "ozet": "Peru'da doğal gaz kazısında bin yıllık iki mezar bulundu",
       "url": "https://www.sozcu.com.tr/dogal-gaz-kazisinda-bin-yillik-iki-mezar-bulundu-p385723",
       "tarih": "2026-12-01T02:38:51+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "fd323cd4f133",
-      "baslik": "İspanya’da olası koalisyonun gündemi: Göç, Ukrayna ve Brüksel",
-      "ozet": "İspanya’da olası koalisyonun gündemi: Göç, Ukrayna ve Brüksel",
-      "url": "https://www.sozcu.com.tr/ispanyada-olasi-koalisyonun-gundemi-goc-ukrayna-ve-bruksel-p385721",
-      "tarih": "2026-12-01T00:45:08+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
