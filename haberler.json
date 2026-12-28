@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-27T21:45:09.010033+00:00",
+    "guncelleme": "2026-12-28T10:41:27.400214+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6761,
-    "haritaya_eklenen_yeni_kayit": 0,
+    "harita_kayit_sayisi": 6762,
+    "haritaya_eklenen_yeni_kayit": 1,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,56 @@
     }
   },
   "haberler": [
+    {
+      "id": "a6f257bbb5a2",
+      "baslik": "Cumhurbaşkanı Erdoğan: \"Sağlık alanında 24 senede devrim yaptık\"",
+      "ozet": "Cumhurbaşkanı Erdoğan: \"Sağlık alanında 24 senede devrim yaptık\"",
+      "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-saglik-alaninda-24-senede-devrim-yaptik-p394346",
+      "tarih": "2026-12-28T10:34:24+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "8e02ad93c410",
+      "baslik": "KKTC'de hava sahası ihlali: Türk F-16 savaş uçakları havalandı",
+      "ozet": "KKTC'de hava sahası ihlali: Türk F-16 savaş uçakları havalandı",
+      "url": "https://www.sozcu.com.tr/kktc-de-hava-sahasi-ihlali-turk-f-16-savas-ucaklari-havalandi-p394343",
+      "tarih": "2026-12-28T10:16:32+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "742ccc83a2f5",
+      "baslik": "Türkiye’nin 2026 Çevre Bilançosu: Baskı ve Tehdit Büyüyor, Halk ve Doğa Direniyor",
+      "ozet": "Türkiye’nin 2026 yılında ev sahipliği yaptığı küresel iklim zirvesi COP31, fosil yakıtlardan çıkış konusunda uzlaşma sağlanamadan sona erdi. Bununla beraber yurt içinde ormanlar, su havzaları ve verimli tarım arazileri üzerindeki madencilik, enerji ve mega proje baskısı yıl boyun",
+      "url": "https://www.iklimhaber.org/turkiyenin-2026-cevre-bilancosu-baski-ve-tehdit-buyuyor-halk-ve-doga-direniyor/",
+      "tarih": "2026-12-28T08:51:30+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "a8b80d9cec5d",
+      "baslik": "Paraguay 120 Günlük “İklim Felaketi” İlan Etti",
+      "ozet": "El Nino’nun etkisiyle şiddetlenen yağışlar ve taşan nehirlerin onlarca can aldığı Paraguay’da hükümet 120 günlük “iklim felaketi” ilan etti. Paraguay’da El Nino’nun etkisiyle şiddetlenen yağışların yol açtığı sel felaketi giderek büyüyor. Ülkede yaşanan taşkınlar nedeniyle çok sa",
+      "url": "https://www.iklimhaber.org/paraguay-120-gunluk-iklim-felaketi-ilan-etti/",
+      "tarih": "2026-12-28T07:40:26+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "89ff36baa670",
+      "baslik": "El Nino ABD’nin İklim Politikalarını Yeniden Şekillendirebilir mi?",
+      "ozet": "Uzmanlar, aşırı sıcak ve kuraklıkla en ağır faturayı yoksul ülkelere çıkaracak El Nino’nun, ABD’de geri plana atılan iklim krizini tekrar gündeme getirebileceği görüşünde. Bugüne kadar kaydedilen en güçlü El Niño olaylarından biri, ABD, Kaliforniya’da şimdiden olağanüstü sellere ",
+      "url": "https://www.iklimhaber.org/el-nino-abdnin-iklim-politikalarini-yeniden-sekillendirebilir-mi/",
+      "tarih": "2026-12-28T06:30:29+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "db8537221d6e",
       "baslik": "Eğitime kar engeli: 5 ilçede okullar tatil",
@@ -59,6 +109,16 @@
       "tarih": "2026-12-27T15:42:05+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "45957470bc7a",
+      "baslik": "Eskişehir yollarındaki iki tehlikeli ihlal cep telefonu görüntülerine yansıdı - dikGAZETE.com",
+      "ozet": "Eskişehir yollarındaki iki tehlikeli ihlal cep telefonu görüntülerine yansıdı dikGAZETE.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVmlFa3pJcEhoaGZUbFZNdEowckV6RUxwSnYtVE9Cb3RqUGhTWVpsSUQ3bWFWZUg3T1BiaEFNanU1Y1RtYmpUSE1EZTZmd3hYbEYzWFFiZjlMd1FFLWQ5UkFzZVI2bC1mMzNVV2lXcGlHWTNkWUlqOHhLZko4NjlrY0U0SFh0RWFvTW5yNGVlQ0oyck9MX3paWXhSbUxyLTZ6eENqZTVsZmZwdXZ1R0U4X0p6TDN5czhRZzVKeHZobw?oc=5",
+      "tarih": "2026-12-27T10:36:31+00:00",
+      "kaynak": "Google News",
+      "kategori": "Çevre İhlali",
       "kaynak_turu": "rss"
     },
     {
@@ -1949,66 +2009,6 @@
       "tarih": "2026-12-02T18:35:12+00:00",
       "kaynak": "Google News",
       "kategori": "Kamulaştırma",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "60fcd2d037d8",
-      "baslik": "Trakya’da Acele Kamulaştırma Kararına uzmanlardan kaya gazı ve deprem uyarısı - Medya Keşan",
-      "ozet": "Trakya’da Acele Kamulaştırma Kararına uzmanlardan kaya gazı ve deprem uyarısı Medya Keşan",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHVXeDZoSTYxVDlwWER0ZXhfUFpTUVFIWkZqNEF0OFE5Y194QWplWUF3RDZBOE01WTR6aE9UeVJBSGJXclk5dU5MaVhKTkVfaVlua1YwWXhCNHpLck9VdXh3ZEJWbXdRVnhNU3JiN2xsTGk0M1hBVWp3b0I5Z0FsYWhnWEFqZGRNNHhLczVZMTFBbTJpbEFTWEtxX3VwbzdrcGlv?oc=5",
-      "tarih": "2026-12-02T18:25:00+00:00",
-      "kaynak": "Google News",
-      "kategori": "Kamulaştırma",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "43fbf5627ca9",
-      "baslik": "Küresel Isınma El Niño’yu 6 Kat Daha Olası ve Şiddetli Hale Getirdi",
-      "ozet": "Yeni araştırmaya göre, sanayi öncesi dönemde yaklaşık 2 bin yılda bir görülmesi beklenen mevcut El Nino benzeri bir olay, küresel ısınma nedeniyle bugün yaklaşık 300 yılda bir gerçekleşebilir ve daha şiddetli bir hal alıyor. Yeni bir araştırmaya göre iklim krizi, El Nino hava ola",
-      "url": "https://www.iklimhaber.org/kuresel-isinma-el-ninoyu-6-kat-daha-olasi-ve-siddetli-hale-getirdi/",
-      "tarih": "2026-12-02T10:18:01+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "1bb1d75e75ca",
-      "baslik": "Denizcilikte Karbon Vergisi Çıkmazı: ABD Karşı Çıkıyor, AB Zorunlu Vergi İstiyor",
-      "ozet": "ABD IMO’ya sunduğu bildiri ile küresel ölçekteki herhangi bir karbon vergisini reddettiğini belirtirken, AB üyeleri ve bazı Pasifik Adaları’nın da aralarında bulunduğu diğer ülkeler ise denizcilik sektörünün enerji dönüşümünü ve iklim değişikliğinden en çok etkilenen ülkeleri des",
-      "url": "https://www.iklimhaber.org/denizcilikte-karbon-vergisi-cikmazi-abd-karsi-cikiyor-ab-zorunlu-vergi-istiyor/",
-      "tarih": "2026-12-02T08:42:27+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "c9fa5c9c433b",
-      "baslik": "Olumsuz kurum görüşüyle ÇED süreci sonlandırılan maden projesi yeniden gündemde: Kazdağlarına hamle - Cumhuriyet",
-      "ozet": "Olumsuz kurum görüşüyle ÇED süreci sonlandırılan maden projesi yeniden gündemde: Kazdağlarına hamle Cumhuriyet",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM185OXdoWWU4TTZXSGplOEZzTUhWdjhWSzVJZXpaU2dtV2IycTlfaGtraVNmNTUtSDQ5ZW0zdnVMa3B4cEpCOWVERS1LY253Z2tXT2hxeUQzcUR3Um9ELTQ1M1d6eWdfUTA0UWdjVkc2VHR0eUc1OUx0b3lDclNFa3JRamF1S24tRG5QZnlseUgxWWpMazRKRUcyY1VtOWM3Z3NLOTE5VmJMOWo3ZzN2N2tXd1FQQ0FsSDVYMEM4Zm9oLTNOMzJNalhHeFIwMWh6TFpPejFlaVN2NVJ2?oc=5",
-      "tarih": "2026-12-02T08:00:00+00:00",
-      "kaynak": "Google News",
-      "kategori": "ÇED Kararları",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "3d5defb2aa88",
-      "baslik": "Mahkeme Marmara Gölü’nün Tarıma Açılmasına “Dur” Dedi",
-      "ozet": "Manisa 1. İdare Mahkemesi, Marmara Gölü’nün TİGEM eliyle tarıma açılması için verilen “ÇED Gerekli Değildir” kararını iptal etti. Ulusal Öneme Haiz Sulak Alan statüsünde bulunan ve hatalı su politikaları sebebiyle kuruyan Marmara Gölü’nün, Tarım İşletmeleri Genel Müdürlüğü (TİGEM",
-      "url": "https://www.iklimhaber.org/mahkeme-marmara-golunun-tarima-acilmasina-dur-dedi/",
-      "tarih": "2026-12-02T07:52:21+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "8e1f53db49ae",
-      "baslik": "İklim Mücadelesinin Bilimsel Rehberi Gecikme Riskiyle Karşı Karşıya",
-      "ozet": "Hükümetlerarası İklim Değişikliği Paneli’nin Yedinci Değerlendirme Raporu’nun yayımlanma takvimi konusunda ülkeler arasında yaşanan görüş ayrılığı, küresel iklim mücadelesinin bilimsel yol haritasını belirsizliğe sürüklüyor. Onlarca ülke raporların 2028’deki Küresel Durum Değerle",
-      "url": "https://www.iklimhaber.org/iklim-mucadelesinin-bilimsel-rehberi-gecikme-riskiyle-karsi-karsiya/",
-      "tarih": "2026-12-01T10:43:41+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
       "kaynak_turu": "rss"
     }
   ],
@@ -96664,6 +96664,20 @@
       "ozet": "Burdur’da Çevreyi Kirletenlere Ağır Ceza! Tutarlar 1 Milyon TL’yi Aşıyor Bomba 15",
       "lat": 37.6174,
       "lng": 30.3496,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-45957470bc7a",
+      "baslik": "Eskişehir yollarındaki iki tehlikeli ihlal cep telefonu görüntülerine yansıdı - dikGAZETE.com",
+      "konum": "Eskişehir",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "28.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVmlFa3pJcEhoaGZUbFZNdEowckV6RUxwSnYtVE9Cb3RqUGhTWVpsSUQ3bWFWZUg3T1BiaEFNanU1Y1RtYmpUSE1EZTZmd3hYbEYzWFFiZjlMd1FFLWQ5UkFzZVI2bC1mMzNVV2lXcGlHWTNkWUlqOHhLZko4NjlrY0U0SFh0RWFvTW5yNGVlQ0oyck9MX3paWXhSbUxyLTZ6eENqZTVsZmZwdXZ1R0U4X0p6TDN5czhRZzVKeHZobw?oc=5",
+      "ozet": "Eskişehir yollarındaki iki tehlikeli ihlal cep telefonu görüntülerine yansıdı dikGAZETE.com",
+      "lat": 39.744,
+      "lng": 30.5303,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
