@@ -1,8 +1,8 @@
 {
   "meta": {
-    "guncelleme": "2026-12-28T10:41:27.400214+00:00",
+    "guncelleme": "2026-12-28T21:52:13.327397+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6762,
+    "harita_kayit_sayisi": 6763,
     "haritaya_eklenen_yeni_kayit": 1,
     "kaynaklar": {
       "rss": 9,
@@ -11,6 +11,36 @@
     }
   },
   "haberler": [
+    {
+      "id": "a164adb64d67",
+      "baslik": "Esenyurt'taki yıkımda kolonlar mı kesildi, hesap mı yanlış yapıldı? Uzman isim yorumladı",
+      "ozet": "Esenyurt'taki yıkımda kolonlar mı kesildi, hesap mı yanlış yapıldı? Uzman isim yorumladı",
+      "url": "https://www.sozcu.com.tr/uzman-isim-esenyurt-bina-yikimini-degerlendirdi-p394469",
+      "tarih": "2026-12-28T21:20:42+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "b89f9dcd912b",
+      "baslik": "Sakarya'da İHA kıyıya vurdu, ekipler harekete geçti",
+      "ozet": "Sakarya'da İHA kıyıya vurdu, ekipler harekete geçti",
+      "url": "https://www.sozcu.com.tr/sakarya-da-iha-kiyiya-vurdu-p394453",
+      "tarih": "2026-12-28T20:41:12+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "1a98d0703fa2",
+      "baslik": "KKTC’de hava sahası ihlali: Türk F-16’ları havalandı - Haber Ekspres",
+      "ozet": "KKTC’de hava sahası ihlali: Türk F-16’ları havalandı Haber Ekspres",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeEtsZ2x0N2MycmJTOVp4X3ZDTF95RUl2azNEemJBWnJualIwcUxERGZKU205UVBDVlFRR3VQaDFMOE9UU19XTWt3R3R1OHhuaS1UZnBEM0NmTTZyVHc4WlUxNHVyYnA4S0NPdU5uVlpzeEt2cUJPLUQtWDFSMWZYRUEwRW5NYVl6?oc=5",
+      "tarih": "2026-12-28T10:39:00+00:00",
+      "kaynak": "Google News",
+      "kategori": "Çevre İhlali",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "a6f257bbb5a2",
       "baslik": "Cumhurbaşkanı Erdoğan: \"Sağlık alanında 24 senede devrim yaptık\"",
@@ -1979,36 +2009,6 @@
       "tarih": "2026-12-02T22:26:57+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "e7d157ced286",
-      "baslik": "Suriye’den İran ve Rusya’ya rest: Ortalığı karıştıracak karar",
-      "ozet": "Suriye’den İran ve Rusya’ya rest: Ortalığı karıştıracak karar",
-      "url": "https://www.sozcu.com.tr/suriye-den-iran-ve-rusya-ya-rest-ortaligi-karistiracak-karar-p386266",
-      "tarih": "2026-12-02T21:56:24+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "ce0d25dfefa1",
-      "baslik": "Hull City sahasında Nottingham Forest ile berabere kaldı: Yenilmezlik serisi 3 maça çıktı",
-      "ozet": "Hull City sahasında Nottingham Forest ile berabere kaldı: Yenilmezlik serisi 3 maça çıktı",
-      "url": "https://www.sozcu.com.tr/hull-city-sahasinda-nottingham-forest-ile-berabere-kaldi-yenilmezlik-serisi-3-maca-cikti-p386263",
-      "tarih": "2026-12-02T21:43:07+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "684668176849",
-      "baslik": "Acele Kamulaştırma Sempozyumu yapıldı - Keşan Postası",
-      "ozet": "Acele Kamulaştırma Sempozyumu yapıldı Keşan Postası",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95Qk8tamlFeXNRTkF2a1daaUY1azd3UnVnSHBpLXhFVXVuay15eGpsS0E1RG5tY2N1UVVYZ3RtM0ZhNUw4V0ZCUWxhLUdvbndmazhlclZpdlhIMmRxZ2VBLWJOQmpGZGRzcDlJTFNhdWVIMDB0aWpIZQ?oc=5",
-      "tarih": "2026-12-02T18:35:12+00:00",
-      "kaynak": "Google News",
-      "kategori": "Kamulaştırma",
       "kaynak_turu": "rss"
     }
   ],
@@ -96678,6 +96678,20 @@
       "ozet": "Eskişehir yollarındaki iki tehlikeli ihlal cep telefonu görüntülerine yansıdı dikGAZETE.com",
       "lat": 39.744,
       "lng": 30.5303,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-b89f9dcd912b",
+      "baslik": "Sakarya'da İHA kıyıya vurdu, ekipler harekete geçti",
+      "konum": "Sakarya",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "28.12.2026",
+      "url": "https://www.sozcu.com.tr/sakarya-da-iha-kiyiya-vurdu-p394453",
+      "ozet": "Sakarya'da İHA kıyıya vurdu, ekipler harekete geçti",
+      "lat": 40.8112,
+      "lng": 30.3114,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }

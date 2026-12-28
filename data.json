@@ -123029,5 +123029,24 @@
     "kaynak": "Google News",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVmlFa3pJcEhoaGZUbFZNdEowckV6RUxwSnYtVE9Cb3RqUGhTWVpsSUQ3bWFWZUg3T1BiaEFNanU1Y1RtYmpUSE1EZTZmd3hYbEYzWFFiZjlMd1FFLWQ5UkFzZVI2bC1mMzNVV2lXcGlHWTNkWUlqOHhLZko4NjlrY0U0SFh0RWFvTW5yNGVlQ0oyck9MX3paWXhSbUxyLTZ6eENqZTVsZmZwdXZ1R0U4X0p6TDN5czhRZzVKeHZobw?oc=5"
+  },
+  {
+    "id": "tarayici-b89f9dcd912b",
+    "tip": "Ekolojik İhlal",
+    "ad": "Sakarya'da İHA kıyıya vurdu, ekipler harekete geçti",
+    "il": "Sakarya",
+    "ilce": "",
+    "aciklama": "Sakarya'da İHA kıyıya vurdu, ekipler harekete geçti",
+    "koordinatlar": {
+      "lat": 40.8112,
+      "lng": 30.3114
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "28.12.2026",
+    "kaynak": "Sözcü",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://www.sozcu.com.tr/sakarya-da-iha-kiyiya-vurdu-p394453"
   }
 ]
