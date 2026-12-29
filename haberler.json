@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-28T21:52:13.327397+00:00",
+    "guncelleme": "2026-12-29T10:18:13.454550+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6763,
-    "haritaya_eklenen_yeni_kayit": 1,
+    "haritaya_eklenen_yeni_kayit": 0,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,76 @@
     }
   },
   "haberler": [
+    {
+      "id": "ce8e469d90fb",
+      "baslik": "Boşanma sürecinde ortaya çıkan sağlık belgesi hak ihlali sayıldı",
+      "ozet": "Boşanma sürecinde ortaya çıkan sağlık belgesi hak ihlali sayıldı",
+      "url": "https://www.sozcu.com.tr/bosanma-surecinde-ortaya-cikan-saglik-belgesi-hak-ihlali-sayildi-p394631",
+      "tarih": "2026-12-29T10:03:18+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "80a55381972b",
+      "baslik": "1 Ocak’tan itibaren artık zorunlu: Market raflarından restoran menülerine kadar her şey değişiyor",
+      "ozet": "1 Ocak’tan itibaren artık zorunlu: Market raflarından restoran menülerine kadar her şey değişiyor",
+      "url": "https://www.sozcu.com.tr/2027-de-uygulanmaya-baslayacak-kurala-uymayan-urunler-satilamayacak-p394603",
+      "tarih": "2026-12-29T10:01:53+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "4b39f28eed0a",
+      "baslik": "28 Aralık reyting sonuçları açıklandı: Bir dizi zirveyi bırakmadı, Evlilik Güzeldir'den dikkat çeken yükseliş",
+      "ozet": "28 Aralık reyting sonuçları açıklandı: Bir dizi zirveyi bırakmadı, Evlilik Güzeldir'den dikkat çeken yükseliş",
+      "url": "https://www.sozcu.com.tr/28-aralik-reyting-sonuclari-aciklandi-bir-dizi-zirveyi-birakmadi-evlilik-guzeldir-den-dikkat-ceken-p394633",
+      "tarih": "2026-12-29T09:49:28+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "867faf51251f",
+      "baslik": "Görgü tanığı oyuncu Selim Erdoğan'ın yaralandığı kazayı anlattı: \"Kafasında ciddi bir kan kaybı vardı\"",
+      "ozet": "Görgü tanığı oyuncu Selim Erdoğan'ın yaralandığı kazayı anlattı: \"Kafasında ciddi bir kan kaybı vardı\"",
+      "url": "https://www.sozcu.com.tr/gorgu-tanigi-oyuncu-selim-erdogan-in-yaralandigi-kazayi-anlatti-kafasinda-ciddi-bir-kan-kaybi-vardi-p394629",
+      "tarih": "2026-12-29T09:42:07+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "0fe9f4482e83",
+      "baslik": "İklim Değişikliği 2026’da En Az 19 Büyük Aşırı Hava Olayını Şiddetlendirdi",
+      "ozet": "World Weather Attribution’ın yayımladığı analiz, 2026’daki aşırı hava olaylarının boyutunu gözler önüne serdi. İncelenen 24 aşırı hava olayının 19’unda insan kaynaklı iklim değişikliğinin doğrudan izine rastlandı. Yeni yapılan bir analize göre, insan kaynaklı iklim değişikliği 20",
+      "url": "https://www.iklimhaber.org/iklim-degisikligi-2026da-en-az-19-buyuk-asiri-hava-olayini-siddetlendirdi/",
+      "tarih": "2026-12-29T08:07:49+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "5bbf8c637f80",
+      "baslik": "2026’nın İklim Faturası: Sadece 10 Aşırı Hava Olayı 136 Milyar Dolara Mâl Oldu",
+      "ozet": "Raporda belirlenen en maliyetli 10 iklim afetinin her biri, en az 2,5 milyar dolar hasara sebep oldu. Listenin başında ise ABD’de büyük hasara neden olan konvektif fırtınalar var. Maliyetlerinin 54 milyar doları aştığı hesaplanıyor. Christian Aid’in iklim değişikliğiyle bağlantıl",
+      "url": "https://www.iklimhaber.org/2026nin-iklim-faturasi-sadece-10-asiri-hava-olayi-136-milyar-dolara-mal-oldu/",
+      "tarih": "2026-12-29T07:22:07+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "553aea4ac06f",
+      "baslik": "2026’da topraklarımız nasıl delik deşik edildi? - Evrensel",
+      "ozet": "2026’da topraklarımız nasıl delik deşik edildi? Evrensel",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTEJZX1BKdzNPZGxNRFMxR05kMWpxRkZmWDV5dmlpWEE1aHFWUDdicG5lUE5NcGVKMUFFOWpoQjBvX0h0WUN4ZjNjZ2kzNHpyX0xEQ0lIbVIwOG5md0lFSUlleGpUa1lhR29CX0JPOG85RUJNajN6eDBSRHRnbGJ6Y2s0WHBxaFlGYXlNTHZn?oc=5",
+      "tarih": "2026-12-28T21:28:00+00:00",
+      "kaynak": "Google News",
+      "kategori": "ÇED Kararları",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "a164adb64d67",
       "baslik": "Esenyurt'taki yıkımda kolonlar mı kesildi, hesap mı yanlış yapıldı? Uzman isim yorumladı",
@@ -29,6 +99,16 @@
       "tarih": "2026-12-28T20:41:12+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "db54b5822a0a",
+      "baslik": "TEMA Vakfı'ndan 2026 Yılı Çevre ve Orman Koruma Raporu - siyasalbirikim.com.tr",
+      "ozet": "TEMA Vakfı'ndan 2026 Yılı Çevre ve Orman Koruma Raporu siyasalbirikim.com.tr",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNFJ0ai0wTUpNb1FwSjV0T1RCcnpwVFVHUHVRX1dpanpOOW9EYThhUzV3bGt6WWNrMVRpb2lLQk5adHB1WmFYc3k0bUkwZDR1R0JURUkwQVd0WF8zZDgwQmlYcWY4UzliV0R0ZFBrSVp1dy0yUGIwM0FTUUJEeXdBZ3pTb3ZqQnQtTW4taFlILS0zVU1YbFFzQXFoRDBmZG9w0gGgAUFVX3lxTE00UnRqLTBNSk1vUXBKNXRPVEJyenBUVUdQdVFfV2lqek45b0RhOGFTNXdsa3pZY2sxVGlvaUtCTlp0cHVaYVhzeTRtSTBkNHVHQlRFSTBBV3RYXzNkODBCaVhxZjhTOWJXRHRkUGtJWnV3LTJQYjAzQVNRQkR5d0FnelNvdmpCdC1Nbi1oWUgtLTNVTVhsUXNBcWhEMGZkb3A?oc=5",
+      "tarih": "2026-12-28T14:55:51+00:00",
+      "kaynak": "Google News",
+      "kategori": "Orman / Maden",
       "kaynak_turu": "rss"
     },
     {
@@ -1927,86 +2007,6 @@
       "ozet": "Site yönetiminden akılalmaz ceza yöntemi: Ödemeyene doğal gaz yok!",
       "url": "https://www.sozcu.com.tr/site-yonetiminden-akilalmaz-ceza-p386552",
       "tarih": "2026-12-03T19:35:17+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "3a080db33dee",
-      "baslik": "Plastik Anlaşması Taslağı Plastik Lobisinden Yana",
-      "ozet": "Plastik kirliliğine son vermeyi amaçlayan küresel anlaşma için hazırlanan yeni müzakere belgesi, plastik üretiminin ve plastiklerin büyük bölümünü oluşturan hidrokarbon türevlerinin kapsam dışında bırakılması nedeniyle çevre kuruluşlarının tepkisini çekti. Taslak, plastik kirlili",
-      "url": "https://www.iklimhaber.org/plastik-anlasmasi-taslagi-plastik-lobisinden-yana/",
-      "tarih": "2026-12-03T11:15:37+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "546ac3a60e28",
-      "baslik": "Türkiye’de Toprak Erozyon Nedeniyle Doğal Oluşumundan 48 Kat Daha Hızlı Kayboluyor",
-      "ozet": "Günümüzde topraklar erozyon, kirlilik ve kontrolsüz yapılaşma nedeniyle yok oluyor. Türkiye’de erozyonla kaybedilen toprağın yaklaşık %40’ı ekili tarım arazilerinden gidiyor. Dünyada da tablo farklı değil; erozyon yüzünden her yıl kaybedilen ürün miktarı, 60 milyondan fazla insan",
-      "url": "https://www.iklimhaber.org/turkiyede-toprak-erozyon-nedeniyle-dogal-olusumundan-48-kat-daha-hizli-kayboluyor/",
-      "tarih": "2026-12-03T10:19:10+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "6ae817eaf986",
-      "baslik": "Kasım 2026 2 Derece Eşiğinin Aşıldığı İlk Ay Oldu",
-      "ozet": "Kasım 2026, küresel ısınmanın sanayi öncesi dönem ortalamasına göre 2 dereceyi aştığı ilk ay olarak kayıtlara geçti. Copernicus İklim Değişikliği Servisi’nin öncü verilerine göre, geçen ay küresel sıcaklık artışı sanayi öncesi dönem ortalamasına göre 2,05 dereceyi gördü. Böylece,",
-      "url": "https://www.iklimhaber.org/kasim-2026-2-derece-esiginin-asildigi-ilk-ay-oldu/",
-      "tarih": "2026-12-03T09:01:25+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "2d30151cdcc2",
-      "baslik": "OpenAI hakkında BM'ye ilk iklim şikâyeti: insan hakları ihlali iddiası - Euronews",
-      "ozet": "OpenAI hakkında BM'ye ilk iklim şikâyeti: insan hakları ihlali iddiası Euronews",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWkc1SWJBeG9qQm5aXzE2WlFtWmtDYVQtc1Y0dlgwb0gtUjBtMGNWT1dFSXVWcXlBWkFXUWpvZVNubXJPMjY2cExfRks2NUpnWXdiZS1QM1RYaUEtQk5WTEtTVzFaNnhmRklVajBuNmlXZjlONXVTY3VsTFBZWlplY181Zi15aXhVOWRZdl95Y1o3RW5iaHhXYW1hTkRLcHc3eXhKNFdB?oc=5",
-      "tarih": "2026-12-03T05:02:12+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "c79ea45b282b",
-      "baslik": "OpenAI hakkında BM'ye ilk iklim şikâyeti: insan hakları ihlali iddiası - Euronews.com",
-      "ozet": "OpenAI hakkında BM'ye ilk iklim şikâyeti: insan hakları ihlali iddiası Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWkc1SWJBeG9qQm5aXzE2WlFtWmtDYVQtc1Y0dlgwb0gtUjBtMGNWT1dFSXVWcXlBWkFXUWpvZVNubXJPMjY2cExfRks2NUpnWXdiZS1QM1RYaUEtQk5WTEtTVzFaNnhmRklVajBuNmlXZjlONXVTY3VsTFBZWlplY181Zi15aXhVOWRZdl95Y1o3RW5iaHhXYW1hTkRLcHc3eXhKNFdB?oc=5",
-      "tarih": "2026-12-03T05:02:12+00:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "02fe59ddcf59",
-      "baslik": "Kerkük'te sel: Evler, iş yerleri ve araçlar sular altında",
-      "ozet": "Kerkük'te sel: Evler, iş yerleri ve araçlar sular altında",
-      "url": "https://www.sozcu.com.tr/kerkukte-sel-evler-is-yerleri-ve-araclar-sular-altinda-p386278",
-      "tarih": "2026-12-02T23:33:55+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "66aa83cfea42",
-      "baslik": "Vergi borçlarına 72 aya kadar taksit: Son başvuru 5 Şubat",
-      "ozet": "Vergi borçlarına 72 aya kadar taksit: Son başvuru 5 Şubat",
-      "url": "https://www.sozcu.com.tr/vergi-borclarina-72-aya-kadar-taksit-son-basvuru-5-subat-p386274",
-      "tarih": "2026-12-02T22:58:24+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "434ed1402e1f",
-      "baslik": "Manchester United yine kazanamadı! Hasret 11 maça çıktı",
-      "ozet": "Manchester United yine kazanamadı! Hasret 11 maça çıktı",
-      "url": "https://www.sozcu.com.tr/manchester-united-yine-kazanamadi-hasret-11-maca-cikti-p386268",
-      "tarih": "2026-12-02T22:26:57+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
