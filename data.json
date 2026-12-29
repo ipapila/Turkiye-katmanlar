@@ -123048,5 +123048,43 @@
     "kaynak": "Sözcü",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://www.sozcu.com.tr/sakarya-da-iha-kiyiya-vurdu-p394453"
+  },
+  {
+    "id": "tarayici-223e22e07840",
+    "tip": "İklim Olayları",
+    "ad": "Isparta'da orman yangını: Kontrol altına alındı - Son Dakika Türkiye Haberleri - Cumhuriyet",
+    "il": "Isparta",
+    "ilce": "",
+    "aciklama": "Isparta'da orman yangını: Kontrol altına alındı - Son Dakika Türkiye Haberleri Cumhuriyet",
+    "koordinatlar": {
+      "lat": 37.8002,
+      "lng": 30.5611
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "29.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT2lNRHZ3ejV1bUF2c3JKOVVjdjlfQVR0Y3JDbnRtQjJOM3lUR29EcDA5dnYybHhYeVVqTHNPQ202ZThOeE5tcjRid2ZUcGpkazJnQUoyU3MteWpSVFAwUHZNRUZVZ0hET19DTHo0cy1IWTM0SGh1bnpEbC1LREw4ZkNaQVdycTl6TmlFeGJyRUhzLVhQLXJRVGtYeVp5aUdTQ0NZTzZVZGJSQUQyWUxPbS1FSlA?oc=5"
+  },
+  {
+    "id": "tarayici-7cbf8b27cc55",
+    "tip": "Ekolojik İhlal",
+    "ad": "Mustafa Denizli'den Galatasaray'ın yıldızı için şok eleştiri: Kalp krizi geçirtir",
+    "il": "Denizli",
+    "ilce": "",
+    "aciklama": "Mustafa Denizli'den Galatasaray'ın yıldızı için şok eleştiri: Kalp krizi geçirtir",
+    "koordinatlar": {
+      "lat": 37.69,
+      "lng": 29.1252
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "29.12.2026",
+    "kaynak": "Sözcü",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://www.sozcu.com.tr/mustafa-denizli-den-galatasaray-in-yildizi-icin-sok-elestiri-kalp-krizi-gecirtir-p394737"
   }
 ]

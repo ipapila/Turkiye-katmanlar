@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-29T10:18:13.454550+00:00",
+    "guncelleme": "2026-12-29T19:28:37.382384+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6763,
-    "haritaya_eklenen_yeni_kayit": 0,
+    "harita_kayit_sayisi": 6765,
+    "haritaya_eklenen_yeni_kayit": 2,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,36 @@
     }
   },
   "haberler": [
+    {
+      "id": "7cbf8b27cc55",
+      "baslik": "Mustafa Denizli'den Galatasaray'ın yıldızı için şok eleştiri: Kalp krizi geçirtir",
+      "ozet": "Mustafa Denizli'den Galatasaray'ın yıldızı için şok eleştiri: Kalp krizi geçirtir",
+      "url": "https://www.sozcu.com.tr/mustafa-denizli-den-galatasaray-in-yildizi-icin-sok-elestiri-kalp-krizi-gecirtir-p394737",
+      "tarih": "2026-12-29T18:37:11+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "83f74e3c9cf1",
+      "baslik": "Acun Ilıcalı Fenerbahçe'ye başkan adayı olacak mı? Resmen açıkladı",
+      "ozet": "Acun Ilıcalı Fenerbahçe'ye başkan adayı olacak mı? Resmen açıkladı",
+      "url": "https://www.sozcu.com.tr/acun-ilicali-fenerbahce-ye-baskan-adayi-olacak-mi-resmen-acikladi-p394722",
+      "tarih": "2026-12-29T16:26:34+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "a032e3e5ba98",
+      "baslik": "İklim Modelleri Aşırı Hava Olayı Risklerini Düşük Tahmin Ediyor",
+      "ozet": "Sıcak hava dalgaları, seller ve kuraklıklar gibi aşırı hava olayları yalnızca daha sık yaşanmıyor, aynı zamanda daha uzun süre etkili olabiliyor. Yeni bir araştırmaya göre, küresel ısınmanın değiştirdiği atmosferik örüntüler, aşırı hava olaylarının şiddetini artırırken, iklim mod",
+      "url": "https://www.iklimhaber.org/iklim-modelleri-asiri-hava-olayi-risklerini-dusuk-tahmin-ediyor/",
+      "tarih": "2026-12-29T11:03:15+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "ce8e469d90fb",
       "baslik": "Boşanma sürecinde ortaya çıkan sağlık belgesi hak ihlali sayıldı",
@@ -1977,36 +2007,6 @@
       "ozet": "DKMP 406 personel alacak: Bazı kadrolarda KPSS barajı 50",
       "url": "https://www.sozcu.com.tr/dkmp-406-personel-alacak-bazi-kadrolarda-kpss-baraji-50-p386574",
       "tarih": "2026-12-03T23:16:23+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "d9edaa7fc911",
-      "baslik": "Hakim ve savcı atamaları Resmi Gazete'de",
-      "ozet": "Hakim ve savcı atamaları Resmi Gazete'de",
-      "url": "https://www.sozcu.com.tr/101-hakim-ve-savci-adayinin-atama-kararlari-resmi-gazetede-p386569",
-      "tarih": "2026-12-03T21:54:11+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "05978de67600",
-      "baslik": "Kış öncesi doğal gaz kriziyle karşı karşıyalar: Açtıkları ihaleye teklif veren bile olmadı",
-      "ozet": "Kış öncesi doğal gaz kriziyle karşı karşıyalar: Açtıkları ihaleye teklif veren bile olmadı",
-      "url": "https://www.sozcu.com.tr/kis-oncesi-dogal-gaz-kriziyle-karsi-karsiyalar-actiklari-ihaleye-teklif-veren-bile-olmadi-p386565",
-      "tarih": "2026-12-03T21:18:47+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "1ef247adc72a",
-      "baslik": "Site yönetiminden akılalmaz ceza yöntemi: Ödemeyene doğal gaz yok!",
-      "ozet": "Site yönetiminden akılalmaz ceza yöntemi: Ödemeyene doğal gaz yok!",
-      "url": "https://www.sozcu.com.tr/site-yonetiminden-akilalmaz-ceza-p386552",
-      "tarih": "2026-12-03T19:35:17+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
@@ -96692,6 +96692,34 @@
       "ozet": "Sakarya'da İHA kıyıya vurdu, ekipler harekete geçti",
       "lat": 40.8112,
       "lng": 30.3114,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-223e22e07840",
+      "baslik": "Isparta'da orman yangını: Kontrol altına alındı - Son Dakika Türkiye Haberleri - Cumhuriyet",
+      "konum": "Isparta",
+      "kategori": "İklim Olayları",
+      "siddet": "Takip Ediliyor",
+      "tarih": "29.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT2lNRHZ3ejV1bUF2c3JKOVVjdjlfQVR0Y3JDbnRtQjJOM3lUR29EcDA5dnYybHhYeVVqTHNPQ202ZThOeE5tcjRid2ZUcGpkazJnQUoyU3MteWpSVFAwUHZNRUZVZ0hET19DTHo0cy1IWTM0SGh1bnpEbC1LREw4ZkNaQVdycTl6TmlFeGJyRUhzLVhQLXJRVGtYeVp5aUdTQ0NZTzZVZGJSQUQyWUxPbS1FSlA?oc=5",
+      "ozet": "Isparta'da orman yangını: Kontrol altına alındı - Son Dakika Türkiye Haberleri Cumhuriyet",
+      "lat": 37.8002,
+      "lng": 30.5611,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-7cbf8b27cc55",
+      "baslik": "Mustafa Denizli'den Galatasaray'ın yıldızı için şok eleştiri: Kalp krizi geçirtir",
+      "konum": "Denizli",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "29.12.2026",
+      "url": "https://www.sozcu.com.tr/mustafa-denizli-den-galatasaray-in-yildizi-icin-sok-elestiri-kalp-krizi-gecirtir-p394737",
+      "ozet": "Mustafa Denizli'den Galatasaray'ın yıldızı için şok eleştiri: Kalp krizi geçirtir",
+      "lat": 37.69,
+      "lng": 29.1252,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
