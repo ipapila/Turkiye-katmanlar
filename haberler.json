@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-30T10:10:06.453314+00:00",
+    "guncelleme": "2026-12-30T18:55:30.907086+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6767,
-    "haritaya_eklenen_yeni_kayit": 2,
+    "haritaya_eklenen_yeni_kayit": 0,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -12,6 +12,56 @@
   },
   "haberler": [
     {
+      "id": "3a7582652689",
+      "baslik": "Bankacılıkta limitler sil baştan! Gayrimenkul ve kredi limitleri yükseltildi",
+      "ozet": "Bankacılıkta limitler sil baştan! Gayrimenkul ve kredi limitleri yükseltildi",
+      "url": "https://www.sozcu.com.tr/bankacilikta-limitler-sil-bastan-p395019",
+      "tarih": "2026-12-30T18:43:02+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "7f4728fc6c2a",
+      "baslik": "Zihinsel engelli vatandaşı öldüren muhtar tutuklandı",
+      "ozet": "Zihinsel engelli vatandaşı öldüren muhtar tutuklandı",
+      "url": "https://www.sozcu.com.tr/zihinsel-engelli-vatandasi-olduren-muhtar-tutuklandi-p395022",
+      "tarih": "2026-12-30T18:22:38+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "0927021e4495",
+      "baslik": "Uçaklar denize düşmesin diye pistin sonuna kapan kurdular",
+      "ozet": "Uçaklar denize düşmesin diye pistin sonuna kapan kurdular",
+      "url": "https://www.sozcu.com.tr/ucaklar-denize-dusmesin-diye-pistin-sonuna-kapan-kurdular-p395016",
+      "tarih": "2026-12-30T17:46:16+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "a6694be7c9ee",
+      "baslik": "Cumhurbaşkanı Erdoğan ve Bahçeli'den Ahmet Türk'e taziye telefonu",
+      "ozet": "Cumhurbaşkanı Erdoğan ve Bahçeli'den Ahmet Türk'e taziye telefonu",
+      "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-ve-bahceli-den-ahmet-turk-e-bassagligi-mesaji-p395010",
+      "tarih": "2026-12-30T17:33:57+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "c7cd923f6b3d",
+      "baslik": "30 tonluk dev balina kıyıya vurdu",
+      "ozet": "30 tonluk dev balina kıyıya vurdu",
+      "url": "https://www.sozcu.com.tr/30-tonluk-dev-balina-kiyiya-vurdu-p395007",
+      "tarih": "2026-12-30T16:37:38+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
       "id": "5b5878bed309",
       "baslik": "Denizin ortasındaki adaya inşa ettikleri askeri üs komşu ülkeleri çıldırttı",
       "ozet": "Denizin ortasındaki adaya inşa ettikleri askeri üs komşu ülkeleri çıldırttı",
@@ -19,6 +69,26 @@
       "tarih": "2026-12-30T09:25:20+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "f67de68f8c28",
+      "baslik": "İklim Ağı: “Türkiye’nin Ulusal Çıkarı Yenilenebilir Enerjiyle Fosilden Çıkışta”",
+      "ozet": "COP Başkanlığı bir yıl daha sürecek Türkiye’nin 2026 İklim Karnesini yayımlayan İklim Ağı, güçlü bir iklim politikasına ve fosil yakıtlardan çıkış takvimine duyulan ihtiyacı vurguladı. İklim alanında çalışan 17 sivil toplum kuruluşundan oluşan İklim Ağı, COP Başkanlığı bir yıl da",
+      "url": "https://www.iklimhaber.org/iklim-agi-turkiyenin-ulusal-cikari-yenilenebilir-enerjiyle-fosilden-cikista/",
+      "tarih": "2026-12-30T07:31:55+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "533231604d30",
+      "baslik": "İklim Değişikliği Toprağın Karbon Dengesini Değiştiriyor",
+      "ozet": "Toplam toprak organik karbonundaki değişim sınırlı kalsa da, küresel ısınma, karbonun farklı bileşenlerini zıt yönde etkiliyor. Yeni yayımlanan bir çalışmaya göre, uzun süreli ısınma nedeniyle partikül organik karbon kayıpları artarken, minerallere bağlı organik karbonun bir bölü",
+      "url": "https://www.iklimhaber.org/iklim-degisikligi-topragin-karbon-dengesini-degistiriyor/",
+      "tarih": "2026-12-30T06:30:26+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
       "kaynak_turu": "rss"
     },
     {
@@ -109,6 +179,16 @@
       "tarih": "2026-12-29T08:07:49+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "4ab45ba9c2d5",
+      "baslik": "Çorlu'da tartışmalı maden projesine ruhsat engeli - Bianet",
+      "ozet": "Çorlu'da tartışmalı maden projesine ruhsat engeli Bianet",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdTlPNFVPekN1QWtnMzU0ZVQ1aEtFcUU0VDZlMGFZY0NUUFpLSkFoZU0zRVdlNG9qTlFfRWNRa3E2bjl1Z3pENFRqV3BaaVlkZXRBVXFPWGMzcnJpTTVybGlNa2NFRzRqLXNMZGZacXpPc3NhN0ZxSUN0OWZuOGE1MVdzUWdyajRJ?oc=5",
+      "tarih": "2026-12-29T07:45:00+00:00",
+      "kaynak": "Google News",
+      "kategori": "ÇED Kararları",
       "kaynak_turu": "rss"
     },
     {
@@ -1929,86 +2009,6 @@
       "tarih": "2026-12-05T11:22:11+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "f46ae802c984",
-      "baslik": "Cumhurbaşkanı Erdoğan’ı duygulandıran Meryem’in hikayesi",
-      "ozet": "Cumhurbaşkanı Erdoğan’ı duygulandıran Meryem’in hikayesi",
-      "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-i-duygulandiran-meryem-in-hikayesi-p386960",
-      "tarih": "2026-12-05T10:22:56+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "1295bb58ad20",
-      "baslik": "Kanadalı maden devine şok saldırı: 30 işçi rehin alındı... Yerin altından ilk görüntüler",
-      "ozet": "Kanadalı maden devine şok saldırı: 30 işçi rehin alındı... Yerin altından ilk görüntüler",
-      "url": "https://www.sozcu.com.tr/kanadali-maden-devine-sok-saldiri-30-isci-rehin-alindi-yerin-altindan-ilk-goruntuler-p386961",
-      "tarih": "2026-12-05T10:14:11+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "dc7a47ab34df",
-      "baslik": "Cumhurbaşkanı Erdoğan: \"Türkiye küresel ekonominin aktörlerinden biri olacak\"",
-      "ozet": "Cumhurbaşkanı Erdoğan: \"Türkiye küresel ekonominin aktörlerinden biri olacak\"",
-      "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-turkiye-kuresel-ekonominin-aktorlerinden-biri-olacak-p386958",
-      "tarih": "2026-12-05T09:50:27+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "1a87a65e04c0",
-      "baslik": "İstanbul'daki baraj tamamen doldu: Kontrollü tahliye ve uzak durun uyarısı",
-      "ozet": "İstanbul'daki baraj tamamen doldu: Kontrollü tahliye ve uzak durun uyarısı",
-      "url": "https://www.sozcu.com.tr/istanbuldaki-baraj-tamamen-doldu-kontrollu-tahliye-ve-uzak-durun-uyarisi-p386941",
-      "tarih": "2026-12-05T09:09:11+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "943547263126",
-      "baslik": "Avrupa Yakası'nda yıllar sonra başlayan tartışma: Gülse Birsel'den Peker Açıkalın'ın sözlerine tek cümlelik yanıt",
-      "ozet": "Avrupa Yakası'nda yıllar sonra başlayan tartışma: Gülse Birsel'den Peker Açıkalın'ın sözlerine tek cümlelik yanıt",
-      "url": "https://www.sozcu.com.tr/avrupa-yakasi-nda-yillar-sonra-baslayan-tartisma-gulse-birsel-den-peker-acikalin-in-sozlerine-tek-p386804",
-      "tarih": "2026-12-04T13:53:36+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "bc8b06d84e94",
-      "baslik": "Somer Sivrioğlu restoranındaki Adana kebabının fiyatını açıkladı: Sokak dönercisiyle kıyaslaması dikkat çekti",
-      "ozet": "Somer Sivrioğlu restoranındaki Adana kebabının fiyatını açıkladı: Sokak dönercisiyle kıyaslaması dikkat çekti",
-      "url": "https://www.sozcu.com.tr/somer-sivrioglu-restoranindaki-adana-kebabinin-fiyatini-acikladi-sokak-donercisiyle-kiyaslamasi-p386795",
-      "tarih": "2026-12-04T13:19:02+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "acc638f912d7",
-      "baslik": "Avrupa’da 2026 Yazının Ekonomik Bilançosu Çıktı: Yaklaşık 112 Milyar Euro’luk Kayıp",
-      "ozet": "2026 yazında yaşanan aşırı hava olayları, Avrupa Birliği’nde yıllık ekonomik üretimi 112 milyar euro azaltmış olabilir. 2025’e kıyasla %160’lık bir artış ifade eden bu miktarın başlıca nedeni olarak sıcak hava dalgaları işaret ediliyor. Mannheim Üniversitesi’nden ekonomist Dr. Se",
-      "url": "https://www.iklimhaber.org/avrupada-2026-yazinin-ekonomik-bilancosu-cikti-yaklasik-112-milyar-euroluk-kayip/",
-      "tarih": "2026-12-04T07:57:26+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "b624b0229fe4",
-      "baslik": "AB’nin Veri Merkezlerini Genişletme Planı Fosil Yakıtlara Bağımlılığını Derinleştirebilir",
-      "ozet": "AB’nin veri merkezi kapasitesini üç katına çıkarma planı 2027-2032 yılları arasında elektrik şebekesi maliyetlerinde 28,8 milyar avro, fosil gaz maliyetlerinde ise 44,76 milyar avro ek yük yaratabilir. Analiz, bu genişlemenin yaratacağı enerji talebini karşılamanın Avrupa’nın fos",
-      "url": "https://www.iklimhaber.org/abnin-veri-merkezlerini-genisletme-plani-fosil-yakitlara-bagimliligini-derinlestirebilir/",
-      "tarih": "2026-12-04T07:37:13+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
       "kaynak_turu": "rss"
     }
   ],
