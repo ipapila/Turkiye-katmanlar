@@ -123086,5 +123086,43 @@
     "kaynak": "Sözcü",
     "alt_kategori": "Otomatik Tarama",
     "kaynak_link": "https://www.sozcu.com.tr/mustafa-denizli-den-galatasaray-in-yildizi-icin-sok-elestiri-kalp-krizi-gecirtir-p394737"
+  },
+  {
+    "id": "tarayici-8dc4f74479e6",
+    "tip": "İklim Olayları",
+    "ad": "Antalya'da orman yangını 2'nci gününde: 2 bini aşkın hane elektriksiz kaldı - Cumhuriyet",
+    "il": "Antalya",
+    "ilce": "",
+    "aciklama": "Antalya'da orman yangını 2'nci gününde: 2 bini aşkın hane elektriksiz kaldı Cumhuriyet",
+    "koordinatlar": {
+      "lat": 36.988,
+      "lng": 30.6343
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "30.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1oyZ2NkekppSmpXdWNnNVh1WURlUUdJRzZ3dk1lTUlOVkxiT252MWtyZWd0RmZ6N2JRdmgyM1BPZGRNcnlqb2ZXWElRUnQxcEVZM0I0NXpkR1FvRmVFUFpaOU5nZ1hhbHpYSkd0M0xvb1AySmVyQzNNV1c1SmdpUWhyd0cxNXlPUS1ZZ3I5QlBHOEY3eU4tQVFBbzRCckV6ZFljaGJmVG5PczRqRXZ2N3hlR1QwN1AtcDFVMw?oc=5"
+  },
+  {
+    "id": "tarayici-f7cf7d926579",
+    "tip": "Ekolojik İhlal",
+    "ad": "Burdur'da ormanlık alanda bulunan krom madeni kapasite artışına 'ÇED Olumlu' kararı: Bölgede 132 bin ağaç bulunuyor - Cumhuriyet",
+    "il": "Burdur",
+    "ilce": "",
+    "aciklama": "Burdur'da ormanlık alanda bulunan krom madeni kapasite artışına 'ÇED Olumlu' kararı: Bölgede 132 bin ağaç bulunuyor Cumhuriyet",
+    "koordinatlar": {
+      "lat": 37.615,
+      "lng": 30.3774
+    },
+    "alan_ha": 0,
+    "durum": "Takip Ediliyor",
+    "belge_no": "",
+    "eklenme": "30.12.2026",
+    "kaynak": "Google News",
+    "alt_kategori": "Otomatik Tarama",
+    "kaynak_link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQa0pURTVSMlFiRUktUFllRGNabVdweHN6LS1qOVFnaUF0Y2ZSVkFCRDdOZ0s4Zi1pUFFjVmhBRnZCSm5ZOFloMTlsbDVVejZBMUtiOUtwVjFtZHJlcGtPS3FuTVdfY09jZWVQU3Z1TldvNmVkU2RmdTUwNzQ3QV9nOW14bjZkUXh0eHlfWmlBcjFEektvRGVPdE1FakU0UGhUY1VtLTFUS0Iwb3dsOGZxMmdwd1pYSWFYZktpQXdQOE5Id1Jucy1PQTNGM3gxc25JTjNmbXZCYTlSd1JSR0NOdERnc2hVOXVESFhfRUs0Zw?oc=5"
   }
 ]

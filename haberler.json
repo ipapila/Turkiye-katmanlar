@@ -1,8 +1,8 @@
 {
   "meta": {
-    "guncelleme": "2026-12-29T19:28:37.382384+00:00",
+    "guncelleme": "2026-12-30T10:10:06.453314+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6765,
+    "harita_kayit_sayisi": 6767,
     "haritaya_eklenen_yeni_kayit": 2,
     "kaynaklar": {
       "rss": 9,
@@ -11,6 +11,26 @@
     }
   },
   "haberler": [
+    {
+      "id": "5b5878bed309",
+      "baslik": "Denizin ortasındaki adaya inşa ettikleri askeri üs komşu ülkeleri çıldırttı",
+      "ozet": "Denizin ortasındaki adaya inşa ettikleri askeri üs komşu ülkeleri çıldırttı",
+      "url": "https://www.sozcu.com.tr/denizin-ortasindaki-adaya-insa-ettikleri-askeri-us-komsu-ulkeleri-cildirtti-p394902",
+      "tarih": "2026-12-30T09:25:20+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "3af8a5b1373f",
+      "baslik": "2026’nın çevre bilançosu: Yanan ormanlar, genişleyen maden sahaları ve kirlenen doğa - Kısa Dalga",
+      "ozet": "2026’nın çevre bilançosu: Yanan ormanlar, genişleyen maden sahaları ve kirlenen doğa Kısa Dalga",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMlItaVZVdHJLTmIzQnhvLW9KbUU3VHFjZFU5Q0hpemNGSXRpQndpNGxKd1dMV2ZnblpZazFaYllvTDM4cjZGd1FfRm5YbDBTVTktQlo5ZFF2eXJUczhMVXlGUVJBZHJ3d1g2M3hLLXppUU9ac3JPckM3RVVsVENyT3ppNlhpZHFkcUFEeC1ES3NJWFk1Z2ozbnl5UElDMV9zWkpXbHNEcE9HeTVzSlBYV3dOSDUyQWvSAbwBQVVfeXFMTXUxM0hjYzZ3NnplakRJUHNxWjUtUDhWMWZQTGhRRGZpTHRsRUplX0dTbWtseDFTa2dUT0Q0TWs0TWI3cllZZDVrQ1pfYmNQUG00V082c2x1eGplY0tBbXItQUE1aGVjR0cxU2lCRzRseW4tWnJNUk5yX2VJcV9CbkJ5NkZiQnBLZzhmeFlTajNNb2pobDhRdnJOOTNYXzI2Wk1BS0x1SWxVTDNSaDM2RExVTlVMa1hITGZmM3Q?oc=5",
+      "tarih": "2026-12-30T05:19:31+00:00",
+      "kaynak": "Google News",
+      "kategori": "Orman / Maden",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "7cbf8b27cc55",
       "baslik": "Mustafa Denizli'den Galatasaray'ın yıldızı için şok eleştiri: Kalp krizi geçirtir",
@@ -1989,26 +2009,6 @@
       "tarih": "2026-12-04T07:37:13+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "8f98a286fc96",
-      "baslik": "COP31 Krizinin Ardından BM İklim Müzakerelerinde Reforma Gidiyor",
-      "ozet": "COP31’in başarısızlıkla sonlanmasının ardından BM, COP sürecinde reforma gidiyor. UNFCCC sekreteryası başkanlıklara danışmanlık yapma konusunda daha güçlü bir rol üstlenecek. BM İklim Değişikliği Çerçeve Sözleşmesi (UNFCCC) İcra Sekreteri Simon Stiell, küresel ısınmanın etkileri ",
-      "url": "https://www.iklimhaber.org/cop31-krizinin-ardindan-bm-iklim-muzakerelerinde-reforma-gidiyor/",
-      "tarih": "2026-12-04T07:10:31+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "96143f94103a",
-      "baslik": "DKMP 406 personel alacak: Bazı kadrolarda KPSS barajı 50",
-      "ozet": "DKMP 406 personel alacak: Bazı kadrolarda KPSS barajı 50",
-      "url": "https://www.sozcu.com.tr/dkmp-406-personel-alacak-bazi-kadrolarda-kpss-baraji-50-p386574",
-      "tarih": "2026-12-03T23:16:23+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
       "kaynak_turu": "rss"
     }
   ],
@@ -96720,6 +96720,34 @@
       "ozet": "Mustafa Denizli'den Galatasaray'ın yıldızı için şok eleştiri: Kalp krizi geçirtir",
       "lat": 37.69,
       "lng": 29.1252,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-8dc4f74479e6",
+      "baslik": "Antalya'da orman yangını 2'nci gününde: 2 bini aşkın hane elektriksiz kaldı - Cumhuriyet",
+      "konum": "Antalya",
+      "kategori": "İklim Olayları",
+      "siddet": "Takip Ediliyor",
+      "tarih": "30.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1oyZ2NkekppSmpXdWNnNVh1WURlUUdJRzZ3dk1lTUlOVkxiT252MWtyZWd0RmZ6N2JRdmgyM1BPZGRNcnlqb2ZXWElRUnQxcEVZM0I0NXpkR1FvRmVFUFpaOU5nZ1hhbHpYSkd0M0xvb1AySmVyQzNNV1c1SmdpUWhyd0cxNXlPUS1ZZ3I5QlBHOEY3eU4tQVFBbzRCckV6ZFljaGJmVG5PczRqRXZ2N3hlR1QwN1AtcDFVMw?oc=5",
+      "ozet": "Antalya'da orman yangını 2'nci gününde: 2 bini aşkın hane elektriksiz kaldı Cumhuriyet",
+      "lat": 36.988,
+      "lng": 30.6343,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-f7cf7d926579",
+      "baslik": "Burdur'da ormanlık alanda bulunan krom madeni kapasite artışına 'ÇED Olumlu' kararı: Bölgede 132 bin ağaç bulunuyor - Cumhuriyet",
+      "konum": "Burdur",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "30.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQa0pURTVSMlFiRUktUFllRGNabVdweHN6LS1qOVFnaUF0Y2ZSVkFCRDdOZ0s4Zi1pUFFjVmhBRnZCSm5ZOFloMTlsbDVVejZBMUtiOUtwVjFtZHJlcGtPS3FuTVdfY09jZWVQU3Z1TldvNmVkU2RmdTUwNzQ3QV9nOW14bjZkUXh0eHlfWmlBcjFEektvRGVPdE1FakU0UGhUY1VtLTFUS0Iwb3dsOGZxMmdwd1pYSWFYZktpQXdQOE5Id1Jucy1PQTNGM3gxc25JTjNmbXZCYTlSd1JSR0NOdERnc2hVOXVESFhfRUs0Zw?oc=5",
+      "ozet": "Burdur'da ormanlık alanda bulunan krom madeni kapasite artışına 'ÇED Olumlu' kararı: Bölgede 132 bin ağaç bulunuyor Cumhuriyet",
+      "lat": 37.615,
+      "lng": 30.3774,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
