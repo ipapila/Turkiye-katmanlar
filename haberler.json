@@ -1,6 +1,6 @@
 {
   "meta": {
-    "guncelleme": "2026-12-30T18:55:30.907086+00:00",
+    "guncelleme": "2026-12-31T10:00:40.941310+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6767,
     "haritaya_eklenen_yeni_kayit": 0,
@@ -11,6 +11,36 @@
     }
   },
   "haberler": [
+    {
+      "id": "d2f4d8156da9",
+      "baslik": "MSB: S-400'ün yeni adresi şimdilik açıklanmayacak",
+      "ozet": "MSB: S-400'ün yeni adresi şimdilik açıklanmayacak",
+      "url": "https://www.sozcu.com.tr/msb-s-400-un-yeni-adresi-aciklanmayacak-p395180",
+      "tarih": "2026-12-31T09:48:14+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "3180f9e8544f",
+      "baslik": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı: 2027'de fırtına durulacak",
+      "ozet": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı: 2027'de fırtına durulacak",
+      "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-dan-yeni-yil-mesaji-p395176",
+      "tarih": "2026-12-31T09:18:19+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "629bcaf0498a",
+      "baslik": "Küresel Sıcaklıklar Rekora Koşuyor; El Nino Pasifikleri Vuruyor",
+      "ozet": "El Nino hava olayının da etkisiyle küresel sıcaklıklar rekora koşuyor. Ortalama sıcaklık sanayi öncesi döneme göre 2 derecenin üzerine çıkarken, El Nino en çok Pasifik bölgesini etkiliyor. Bölgenin bir yanı aşırı yağış nedeniyle seller ve toprak kaymalarına, bir diğer yanı ise ağ",
+      "url": "https://www.iklimhaber.org/kuresel-sicakliklar-rekora-kosuyor-el-nino-pasifikleri-vuruyor/",
+      "tarih": "2026-12-31T09:07:10+00:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "3a7582652689",
       "baslik": "Bankacılıkta limitler sil baştan! Gayrimenkul ve kredi limitleri yükseltildi",
@@ -1977,36 +2007,6 @@
       "ozet": "Manchester United aylar sonra kazandı! Derin bir nefes aldı",
       "url": "https://www.sozcu.com.tr/manchester-united-aylar-sonra-kazandi-derin-bir-nefes-aldi-p387043",
       "tarih": "2026-12-05T18:45:25+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "e223043cb99a",
-      "baslik": "Hull City durdurulamıyor! Acun Ilıcalı’nın takımı yükselişe geçti",
-      "ozet": "Hull City durdurulamıyor! Acun Ilıcalı’nın takımı yükselişe geçti",
-      "url": "https://www.sozcu.com.tr/hull-city-durdurulamiyor-acun-ilicali-nin-takimi-yukselise-gecti-p387032",
-      "tarih": "2026-12-05T17:00:58+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "c8b70cf78b30",
-      "baslik": "Ev sahibinin şüphesi doğru çıktı: Gizli kamera her şeyi ortaya çıkardı",
-      "ozet": "Ev sahibinin şüphesi doğru çıktı: Gizli kamera her şeyi ortaya çıkardı",
-      "url": "https://www.sozcu.com.tr/ev-sahibinin-suphesi-dogru-cikti-gizli-kamera-her-seyi-ortaya-cikardi-p387026",
-      "tarih": "2026-12-05T16:31:01+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "c0051b9c70ae",
-      "baslik": "Devran dönünce tüm borçları reddetmişlerdi: Türkiye'nin iki komşusu birbirine girdi",
-      "ozet": "Devran dönünce tüm borçları reddetmişlerdi: Türkiye'nin iki komşusu birbirine girdi",
-      "url": "https://www.sozcu.com.tr/devran-donunce-tum-borclari-reddetmislerdi-turkiye-nin-iki-komsusu-birbirine-girdi-p386957",
-      "tarih": "2026-12-05T11:22:11+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
