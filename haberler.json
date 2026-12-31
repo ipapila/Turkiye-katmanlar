@@ -1,6 +1,6 @@
 {
   "meta": {
-    "guncelleme": "2026-12-31T10:00:40.941310+00:00",
+    "guncelleme": "2026-12-31T19:19:22.722679+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6767,
     "haritaya_eklenen_yeni_kayit": 0,
@@ -11,6 +11,46 @@
     }
   },
   "haberler": [
+    {
+      "id": "a41bb6a8be58",
+      "baslik": "Trump'tan dikkat çeken Doğu Akdeniz hamlesi",
+      "ozet": "Trump'tan dikkat çeken Doğu Akdeniz hamlesi",
+      "url": "https://www.sozcu.com.tr/trump-tan-dikkat-ceken-dogu-akdeniz-hamlesi-p395299",
+      "tarih": "2026-12-31T18:10:28+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "49ee8a133e60",
+      "baslik": "Doğaya bırakılan 36 yaban kedisi 100 yıl sonra bir ilki başardı",
+      "ozet": "Doğaya bırakılan 36 yaban kedisi 100 yıl sonra bir ilki başardı",
+      "url": "https://www.sozcu.com.tr/dogaya-birakilan-36-yaban-kedisi-100-yil-sonra-bir-ilki-basardi-p395295",
+      "tarih": "2026-12-31T17:43:25+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "ac9881dab285",
+      "baslik": "Resmi Gazete'de yayınlandı: Yurt dışı çıkış harcı, imei kayıt ücreti, Özel İletişim Vergisine yeni zam",
+      "ozet": "Resmi Gazete'de yayınlandı: Yurt dışı çıkış harcı, imei kayıt ücreti, Özel İletişim Vergisine yeni zam",
+      "url": "https://www.sozcu.com.tr/yurtdisi-cikis-harcina-zam-geldi-p395287",
+      "tarih": "2026-12-31T17:07:21+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "f2bac32f54d6",
+      "baslik": "Yükselen nehir suları zehirli yılanları kıyıya sürüklemeye başladı",
+      "ozet": "Yükselen nehir suları zehirli yılanları kıyıya sürüklemeye başladı",
+      "url": "https://www.sozcu.com.tr/yukselen-nehir-sulari-zehirli-yilanlari-kiyiya-suruklemeye-basladi-p395289",
+      "tarih": "2026-12-31T16:50:54+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "d2f4d8156da9",
       "baslik": "MSB: S-400'ün yeni adresi şimdilik açıklanmayacak",
@@ -1967,46 +2007,6 @@
       "ozet": "Borsa günün ilk yarısında negatif seyretti - 7Aralık 2026",
       "url": "https://www.sozcu.com.tr/borsa-gunun-ilk-yarisinda-negatif-seyretti-7aralik-2026-p387502",
       "tarih": "2026-12-07T10:47:06+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "072b62e15b70",
-      "baslik": "Petrol Üreticisi Ülkeler Yine Sahnede: Denizcilikte İklim Kuralları Hem Zayıfladı Hem de Ertelendi",
-      "ozet": "Suudi Arabistan, BAE, ABD ve Rusya’nın süreci baltalamasıyla BM denizcilik iklim müzakereleri anlaşma sağlanamadan sona erdi. Panama ve Türkiye’nin pozisyonları da Net Sıfır Çerçevesi’nin zayıflatılmasına neden oldu. BM Uluslararası Denizcilik Örgütü (IMO) zirvesinde; aralarında ",
-      "url": "https://www.iklimhaber.org/petrol-ureticisi-ulkeler-yine-sahnede-denizcilikte-iklim-kurallari-hem-zayifladi-hem-de-ertelendi/",
-      "tarih": "2026-12-07T08:17:19+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "ef1c96bb7a8b",
-      "baslik": "İstanbul'da yangın paniği! 4 katlı binada mahsur kalan 17 kişi kurtarıldı",
-      "ozet": "İstanbul'da yangın paniği! 4 katlı binada mahsur kalan 17 kişi kurtarıldı",
-      "url": "https://www.sozcu.com.tr/avcilar-da-yangin-panigi-4-katli-binada-mahsur-kalan-17-kisi-kurtarildi-p387199",
-      "tarih": "2026-12-06T10:56:56+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "e9c65d9493c3",
-      "baslik": "Sahilde koşturulan at bir anda durunca binicisi denize uçtu!",
-      "ozet": "Sahilde koşturulan at bir anda durunca binicisi denize uçtu!",
-      "url": "https://www.sozcu.com.tr/sahilde-kosturulan-at-bir-anda-durunca-binicisi-denize-uctu-p387185",
-      "tarih": "2026-12-06T10:30:05+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "76cbde4e3202",
-      "baslik": "Manchester United aylar sonra kazandı! Derin bir nefes aldı",
-      "ozet": "Manchester United aylar sonra kazandı! Derin bir nefes aldı",
-      "url": "https://www.sozcu.com.tr/manchester-united-aylar-sonra-kazandi-derin-bir-nefes-aldi-p387043",
-      "tarih": "2026-12-05T18:45:25+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
