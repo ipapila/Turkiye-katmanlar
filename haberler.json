@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2026-12-31T19:19:22.722679+00:00",
+    "guncelleme": "2027-01-01T10:31:29.616413+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6767,
-    "haritaya_eklenen_yeni_kayit": 0,
+    "harita_kayit_sayisi": 6769,
+    "haritaya_eklenen_yeni_kayit": 2,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,26 @@
     }
   },
   "haberler": [
+    {
+      "id": "7a3551b76418",
+      "baslik": "Liseli kızın burnunu kırmıştı: Mahkemeden karar çıktı",
+      "ozet": "Liseli kızın burnunu kırmıştı: Mahkemeden karar çıktı",
+      "url": "https://www.sozcu.com.tr/liseli-kizin-burnunu-kirmisti-mahkemeden-karar-cikti-p395440",
+      "tarih": "2027-01-01T10:28:25+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "9b7bf110e9af",
+      "baslik": "Atıklarını araziye döküp gittiler, kameralar ele verdi",
+      "ozet": "Atıklarını araziye döküp gittiler, kameralar ele verdi",
+      "url": "https://www.sozcu.com.tr/atiklarini-araziye-dokup-gittiler-plakalari-yakalandi-p395438",
+      "tarih": "2027-01-01T10:13:20+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "a41bb6a8be58",
       "baslik": "Trump'tan dikkat çeken Doğu Akdeniz hamlesi",
@@ -307,6 +327,16 @@
       "ozet": "TEMA Vakfı'ndan 2026 Yılı Çevre ve Orman Koruma Raporu siyasalbirikim.com.tr",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNFJ0ai0wTUpNb1FwSjV0T1RCcnpwVFVHUHVRX1dpanpOOW9EYThhUzV3bGt6WWNrMVRpb2lLQk5adHB1WmFYc3k0bUkwZDR1R0JURUkwQVd0WF8zZDgwQmlYcWY4UzliV0R0ZFBrSVp1dy0yUGIwM0FTUUJEeXdBZ3pTb3ZqQnQtTW4taFlILS0zVU1YbFFzQXFoRDBmZG9w0gGgAUFVX3lxTE00UnRqLTBNSk1vUXBKNXRPVEJyenBUVUdQdVFfV2lqek45b0RhOGFTNXdsa3pZY2sxVGlvaUtCTlp0cHVaYVhzeTRtSTBkNHVHQlRFSTBBV3RYXzNkODBCaVhxZjhTOWJXRHRkUGtJWnV3LTJQYjAzQVNRQkR5d0FnelNvdmpCdC1Nbi1oWUgtLTNVTVhsUXNBcWhEMGZkb3A?oc=5",
       "tarih": "2026-12-28T14:55:51+00:00",
+      "kaynak": "Google News",
+      "kategori": "Orman / Maden",
+      "kaynak_turu": "rss"
+    },
+    {
+      "id": "fd283a489cb0",
+      "baslik": "İşte TEMA gözüyle 2026'nın çevre olayları... Orman kaybı bir yılda ikiye katlandı - Yenigün Manisa",
+      "ozet": "İşte TEMA gözüyle 2026'nın çevre olayları... Orman kaybı bir yılda ikiye katlandı Yenigün Manisa",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2liLURIMVdoVTlZVk1YSDV5cGwyMW5sVFlXY29DRXE0NXV6dTNIeWF2Ukc2VWZrbi1URzh6NVNQSXNJZExOUjRQYjNCN3FEa2VDUkk2bi13bV9aaUZtMGdzSWItM3R4bWxHaEtsc3hYZFo2M0gzbG5KWmFWcmF3aHY3b1Y2NzhUV0MxMkpabk5fV3RrX1NwTzg2MFhxSE5qd19EdDZXZ0t0ZUs2RTZNXzRBeUZVUQ?oc=5",
+      "tarih": "2026-12-28T14:49:49+00:00",
       "kaynak": "Google News",
       "kategori": "Orman / Maden",
       "kaynak_turu": "rss"
@@ -1977,36 +2007,6 @@
       "ozet": "Mercedes’in sendikayla anlaşması otomotiv hisselerini yükseltti",
       "url": "https://www.sozcu.com.tr/mercedesin-sendikayla-anlasmasi-otomotiv-hisselerini-yukseltti-p387512",
       "tarih": "2026-12-07T11:40:29+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "4962ce544a5f",
-      "baslik": "Süper Kupa’da yarı final maçlarının adresleri belli oldu",
-      "ozet": "Süper Kupa’da yarı final maçlarının adresleri belli oldu",
-      "url": "https://www.sozcu.com.tr/super-kupa-da-yari-final-maclarinin-adresleri-belli-oldu-p387510",
-      "tarih": "2026-12-07T11:28:37+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "0ea19f55e06d",
-      "baslik": "IPCC’nin 2027 Bütçesi Onaylandı Ancak Yeni Rapor Takvimi Konusu Hâlâ Masada",
-      "ozet": "Hükümetler, BM iklim bilimi panelinin faaliyetlerini sürdürmesini sağladı ancak yeni raporların 2028’deki ikinci küresel durum değerlendirmesinden önce yayımlanıp yayımlanmayacağı hala belirsiz. BM Hükümetlerarası İklim Değişikliği Paneli (IPCC), önerilen 2027 bütçesini onaylayar",
-      "url": "https://www.iklimhaber.org/ipccnin-2027-butcesi-onaylandi-ancak-yeni-rapor-takvimi-konusu-hala-masada/",
-      "tarih": "2026-12-07T11:06:25+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "8886237098c0",
-      "baslik": "Borsa günün ilk yarısında negatif seyretti - 7Aralık 2026",
-      "ozet": "Borsa günün ilk yarısında negatif seyretti - 7Aralık 2026",
-      "url": "https://www.sozcu.com.tr/borsa-gunun-ilk-yarisinda-negatif-seyretti-7aralik-2026-p387502",
-      "tarih": "2026-12-07T10:47:06+00:00",
       "kaynak": "Sözcü",
       "kategori": "Haber",
       "kaynak_turu": "rss"
@@ -96748,6 +96748,34 @@
       "ozet": "Burdur'da ormanlık alanda bulunan krom madeni kapasite artışına 'ÇED Olumlu' kararı: Bölgede 132 bin ağaç bulunuyor Cumhuriyet",
       "lat": 37.615,
       "lng": 30.3774,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-d1aeb8d07cb8",
+      "baslik": "Çevre Kanunu’nu ihlal eden kişiye 699 bin TL idari para cezası - Kars Manşet",
+      "konum": "Kars",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "01.01.2027",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUpZZGI3YlgwTXZLUTNWRVFXZUExZ0FwaVp5cDJSNVp3Mk55T01kZENlejZvUUpDalBTa3hKSFFLendWMXljZWhwblBra29mZE9GMVJmMDBqOU5ocFl2WDJFd3E1cWFLM0hiRkx1OTNSLV9HUGpoMFBnc3dvVDNWcTlUNTdwYjN5M1RQclJsNWI3ZUxXdGFhS3U3MEJGcnNWSzh6OWxMN0FWQdIBugFBVV95cUxNbl82NFNPSHhhczdtLXZveXRET25hX3EwbEE4Mk8ycWQ4aEhfam5nTTlVb3MyUkZ0SVZWSEhwTk5KVzNDZWY3QXU4UWVkRTRPOFZGRmpubDVrMFhjenBOenlTZnhwcjZldGpmWVlSOWRlMFFhb2ViRVl5MS1lTER4RjdVNUhqRXJ1SldwM2hiTFpOT2RIZkZ3TWdTQzFhWFlZcVNhWGtzSHdOdGlPSGlJVWd5emtHZzU0cUE?oc=5",
+      "ozet": "Çevre Kanunu’nu ihlal eden kişiye 699 bin TL idari para cezası Kars Manşet",
+      "lat": 40.6129,
+      "lng": 43.1455,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-fd283a489cb0",
+      "baslik": "İşte TEMA gözüyle 2026'nın çevre olayları... Orman kaybı bir yılda ikiye katlandı - Yenigün Manisa",
+      "konum": "Manisa",
+      "kategori": "Ekolojik İhlal",
+      "siddet": "Takip Ediliyor",
+      "tarih": "01.01.2027",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2liLURIMVdoVTlZVk1YSDV5cGwyMW5sVFlXY29DRXE0NXV6dTNIeWF2Ukc2VWZrbi1URzh6NVNQSXNJZExOUjRQYjNCN3FEa2VDUkk2bi13bV9aaUZtMGdzSWItM3R4bWxHaEtsc3hYZFo2M0gzbG5KWmFWcmF3aHY3b1Y2NzhUV0MxMkpabk5fV3RrX1NwTzg2MFhxSE5qd19EdDZXZ0t0ZUs2RTZNXzRBeUZVUQ?oc=5",
+      "ozet": "İşte TEMA gözüyle 2026'nın çevre olayları... Orman kaybı bir yılda ikiye katlandı Yenigün Manisa",
+      "lat": 38.5828,
+      "lng": 27.5143,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
