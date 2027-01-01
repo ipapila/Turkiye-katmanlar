@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2027-01-01T10:31:29.616413+00:00",
+    "guncelleme": "2027-01-01T19:17:20.454226+00:00",
     "toplam": 200,
     "harita_kayit_sayisi": 6769,
-    "haritaya_eklenen_yeni_kayit": 2,
+    "haritaya_eklenen_yeni_kayit": 0,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,16 @@
     }
   },
   "haberler": [
+    {
+      "id": "6c30d71d4d50",
+      "baslik": "Fenerbahçe’den kiralık gitti, başka birine dönüştü! Performansıyla İngiltere’yi salladı",
+      "ozet": "Fenerbahçe’den kiralık gitti, başka birine dönüştü! Performansıyla İngiltere’yi salladı",
+      "url": "https://www.sozcu.com.tr/fenerbahce-den-kiralik-gitti-baska-birine-donustu-performansiyla-ingiltere-yi-salladi-p395532",
+      "tarih": "2027-01-01T17:54:08+00:00",
+      "kaynak": "Sözcü",
+      "kategori": "Haber",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "7a3551b76418",
       "baslik": "Liseli kızın burnunu kırmıştı: Mahkemeden karar çıktı",
@@ -1999,16 +2009,6 @@
       "tarih": "2026-12-08T06:15:44+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "88fb0118916b",
-      "baslik": "Mercedes’in sendikayla anlaşması otomotiv hisselerini yükseltti",
-      "ozet": "Mercedes’in sendikayla anlaşması otomotiv hisselerini yükseltti",
-      "url": "https://www.sozcu.com.tr/mercedesin-sendikayla-anlasmasi-otomotiv-hisselerini-yukseltti-p387512",
-      "tarih": "2026-12-07T11:40:29+00:00",
-      "kaynak": "Sözcü",
-      "kategori": "Haber",
       "kaynak_turu": "rss"
     }
   ],
