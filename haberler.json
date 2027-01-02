@@ -1,9 +1,9 @@
 {
   "meta": {
-    "guncelleme": "2027-01-01T19:17:20.454226+00:00",
+    "guncelleme": "2027-01-02T09:48:02.006697+00:00",
     "toplam": 200,
-    "harita_kayit_sayisi": 6769,
-    "haritaya_eklenen_yeni_kayit": 0,
+    "harita_kayit_sayisi": 6770,
+    "haritaya_eklenen_yeni_kayit": 1,
     "kaynaklar": {
       "rss": 9,
       "web": 6,
@@ -11,6 +11,16 @@
     }
   },
   "haberler": [
+    {
+      "id": "89d66d451e1c",
+      "baslik": "1 yılda 156 siyanürlü maden projesine ÇED onayı - açık gazete",
+      "ozet": "1 yılda 156 siyanürlü maden projesine ÇED onayı açık gazete",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc1ZkbHhQQTV2cDRoWWhMZUlPLU5OTVAzaTJ1TVhjcVdrMU9BYnpndUZZdnF3a28zYmd1eC1QNklzZGF1clFUeXpVWDhwY05XYUhzRHVyTzZOeDd5ZUlsb1pSaEpNaG85US11bEhoUEpiR0tiS0JQdjc5VmJZZ3NiSUhCRHpndw?oc=5",
+      "tarih": "2027-01-02T07:09:00+00:00",
+      "kaynak": "Google News",
+      "kategori": "ÇED Kararları",
+      "kaynak_turu": "rss"
+    },
     {
       "id": "6c30d71d4d50",
       "baslik": "Fenerbahçe’den kiralık gitti, başka birine dönüştü! Performansıyla İngiltere’yi salladı",
@@ -1997,16 +2007,6 @@
       "ozet": "Çalışmaya göre, şu andan itibaren başlayacak hızlı ve sürdürülebilir emisyon azaltımları yüzyılın ikinci yarısında fayda sağlayarak 2100 yılına kadar kaybedilecek kara alanını %45’ten %35’e düşürebilir. Yeni bir araştırmaya göre, Pasifik ve Hint Okyanuslarındaki mercan adalarının",
       "url": "https://www.iklimhaber.org/fosil-yakitlar-mercan-ada-ulkelerinin-tum-yasanabilir-topraklarini-yok-edebilir/",
       "tarih": "2026-12-08T06:54:53+00:00",
-      "kaynak": "İklim Haber",
-      "kategori": "İklim",
-      "kaynak_turu": "rss"
-    },
-    {
-      "id": "b2ca7e8ee5db",
-      "baslik": "Denizciliğin Net Sıfır Çerçevesi Bir Yıl Daha Ertelendi",
-      "ozet": "Uzlaşma olmadan sona eren COP31’in ardından, denizcilik emisyonlarının azaltılması için kritik önemdeki IMO toplantısı da sonuçsuz kaldı. Nisan 2025’te onaylanan Net Sıfır Çerçevesi’nin onaylanması bir sene daha ertelenerek 2027’ye bırakıldı. ABD ve petrol üreticisi Körfez ülkele",
-      "url": "https://www.iklimhaber.org/denizciligin-net-sifir-cercevesi-bir-yil-daha-ertelendi/",
-      "tarih": "2026-12-08T06:15:44+00:00",
       "kaynak": "İklim Haber",
       "kategori": "İklim",
       "kaynak_turu": "rss"
@@ -96776,6 +96776,20 @@
       "ozet": "İşte TEMA gözüyle 2026'nın çevre olayları... Orman kaybı bir yılda ikiye katlandı Yenigün Manisa",
       "lat": 38.5828,
       "lng": 27.5143,
+      "kaynak": "harita",
+      "kaynak_url": "data.json"
+    },
+    {
+      "id": "tarayici-00a1138e05e3",
+      "baslik": "Balıkesir'deki orman yangını ikinci gününde: 9 mahalle etkilendi, 5 kişi yaralandı - Cumhuriyet",
+      "konum": "Balıkesir",
+      "kategori": "İklim Olayları",
+      "siddet": "Takip Ediliyor",
+      "tarih": "02.01.2027",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOWdZWEJjLVc2QnhuWW5uN1h3dVoyOEphSDRyN1BZVXl1WUhRNUxwQnhfRkd5ZHlHLV9wZTh1OFB6SGhlNkxTMnZTbGpDa3pGbm91OHRmYll5V3czeWE4WXZOanBhSTlPQmExaFhTdnBVZmRCM3lvbWZtXzhjX3pZNjd1TmYwUWpYeW5obU5ORHY0NGRaWGdGS3FyU1ZtZnA3ZXdSVzNGbFp6Ulp1ODZsd1VOcXVnR0FQMGlGd0FNalpxU192?oc=5",
+      "ozet": "Balıkesir'deki orman yangını ikinci gününde: 9 mahalle etkilendi, 5 kişi yaralandı Cumhuriyet",
+      "lat": 39.7465,
+      "lng": 27.8652,
       "kaynak": "harita",
       "kaynak_url": "data.json"
     }
